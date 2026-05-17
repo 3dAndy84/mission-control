@@ -2843,13 +2843,15 @@
       "id": "fix-case-screening-app-review-findings",
       "title": "Fix case screening app review findings",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-17T23:41:30Z",
-      "updated": "2026-05-17T23:41:30Z",
-      "started_at": "2026-05-17T23:41:30Z"
+      "updated": "2026-05-17T23:46:41Z",
+      "started_at": "2026-05-17T23:41:30Z",
+      "completed_at": "2026-05-17T23:46:41Z",
+      "proof": "Fixed case screening review findings. Proof: npm test passed; npm audit --omit=dev found 0 vulnerabilities; ship-check --automatexm-gate exited 0 with tests passed and no hardcoded secrets."
     }
   ]
 }
