@@ -2782,6 +2782,18 @@
       "started_at": "2026-05-17T06:04:10Z",
       "completed_at": "2026-05-17T06:04:31Z",
       "proof": "Scanner command completed at 2026-05-17 06:04 UTC: 0 binary alerts, 2 medium event-basket candidates; latest report shows both execution readiness NO."
+    },
+    {
+      "id": "fix-telegram-acknowledgment-reactions-across-all-m",
+      "title": "Fix Telegram acknowledgment reactions across all Max Workspace topics",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-17T09:51:54Z",
+      "updated": "2026-05-17T09:51:54Z",
+      "started_at": "2026-05-17T09:51:54Z"
     }
   ]
 }
