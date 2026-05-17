@@ -2815,13 +2815,15 @@
       "id": "fix-codex-cli-auth-on-vps",
       "title": "Fix Codex CLI auth on VPS",
       "description": "",
-      "status": "blocked",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-17T23:00:16Z",
-      "updated": "2026-05-17T23:03:10Z",
-      "started_at": "2026-05-17T23:00:16Z"
+      "updated": "2026-05-17T23:06:49Z",
+      "started_at": "2026-05-17T23:00:16Z",
+      "completed_at": "2026-05-17T23:06:49Z",
+      "proof": "ChatGPT device login completed in managed CODEX_HOME; codex login status reports Logged in using ChatGPT; smoke test with gpt-5.4 returned CODEX_SMOKE_OK."
     }
   ]
 }
