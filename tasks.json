@@ -2838,6 +2838,18 @@
       "started_at": "2026-05-17T23:38:39Z",
       "completed_at": "2026-05-17T23:40:22Z",
       "proof": "Review completed: npm test passed; npm audit --omit=dev found 0 vulnerabilities; findings reported with file/line references"
+    },
+    {
+      "id": "fix-case-screening-app-review-findings",
+      "title": "Fix case screening app review findings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-17T23:41:30Z",
+      "updated": "2026-05-17T23:41:30Z",
+      "started_at": "2026-05-17T23:41:30Z"
     }
   ]
 }
