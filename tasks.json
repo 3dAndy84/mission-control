@@ -2768,6 +2768,18 @@
       "started_at": "2026-05-16T16:01:09Z",
       "completed_at": "2026-05-16T16:01:34Z",
       "proof": "Scanner run at 2026-05-16 16:01 UTC: 2 medium event basket candidates; no binary YES/NO alerts; ledger repeats World Cup #89 and BTC #107; no executable paper P&L improvement logged."
+    },
+    {
+      "id": "run-read-only-polymarket-paper-scanner-scheduled-c",
+      "title": "Run read-only Polymarket paper scanner scheduled check",
+      "description": "",
+      "status": "in-progress",
+      "priority": "low",
+      "agent": "ops",
+      "project": "trading",
+      "created": "2026-05-17T06:04:10Z",
+      "updated": "2026-05-17T06:04:10Z",
+      "started_at": "2026-05-17T06:04:10Z"
     }
   ]
 }
