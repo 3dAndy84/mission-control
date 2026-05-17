@@ -2829,13 +2829,15 @@
       "id": "review-case-screening-app",
       "title": "Review case screening app",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-17T23:38:39Z",
-      "updated": "2026-05-17T23:38:39Z",
-      "started_at": "2026-05-17T23:38:39Z"
+      "updated": "2026-05-17T23:40:22Z",
+      "started_at": "2026-05-17T23:38:39Z",
+      "completed_at": "2026-05-17T23:40:22Z",
+      "proof": "Review completed: npm test passed; npm audit --omit=dev found 0 vulnerabilities; findings reported with file/line references"
     }
   ]
 }
