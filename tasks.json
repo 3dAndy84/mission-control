@@ -2787,13 +2787,15 @@
       "id": "fix-telegram-acknowledgment-reactions-across-all-m",
       "title": "Fix Telegram acknowledgment reactions across all Max Workspace topics",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-17T09:51:54Z",
-      "updated": "2026-05-17T09:51:54Z",
-      "started_at": "2026-05-17T09:51:54Z"
+      "updated": "2026-05-17T09:53:01Z",
+      "started_at": "2026-05-17T09:51:54Z",
+      "completed_at": "2026-05-17T09:53:01Z",
+      "proof": "Verified /home/clawd/.openclaw/openclaw.json has messages.ackReactionScope=group-all, channels.telegram.reactionLevel=ack, channels.telegram.ackReaction=👍; gateway config.patch returned noop true, confirming live desired values persisted for topics 1,3,5,7,9,11,61,66,102."
     }
   ]
 }
