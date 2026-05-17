@@ -2815,12 +2815,12 @@
       "id": "fix-codex-cli-auth-on-vps",
       "title": "Fix Codex CLI auth on VPS",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-17T23:00:16Z",
-      "updated": "2026-05-17T23:00:16Z",
+      "updated": "2026-05-17T23:03:10Z",
       "started_at": "2026-05-17T23:00:16Z"
     }
   ]
