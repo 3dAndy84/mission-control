@@ -2824,6 +2824,18 @@
       "started_at": "2026-05-17T23:00:16Z",
       "completed_at": "2026-05-17T23:06:49Z",
       "proof": "ChatGPT device login completed in managed CODEX_HOME; codex login status reports Logged in using ChatGPT; smoke test with gpt-5.4 returned CODEX_SMOKE_OK."
+    },
+    {
+      "id": "review-case-screening-app",
+      "title": "Review case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-17T23:38:39Z",
+      "updated": "2026-05-17T23:38:39Z",
+      "started_at": "2026-05-17T23:38:39Z"
     }
   ]
 }
