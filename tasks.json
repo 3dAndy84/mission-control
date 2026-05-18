@@ -3109,13 +3109,15 @@
       "id": "diagnose-unchanged-case-screening-deployment",
       "title": "Diagnose unchanged case screening deployment",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-18T22:43:39Z",
-      "updated": "2026-05-18T22:43:39Z",
-      "started_at": "2026-05-18T22:43:39Z"
+      "updated": "2026-05-18T22:44:59Z",
+      "started_at": "2026-05-18T22:43:39Z",
+      "completed_at": "2026-05-18T22:44:59Z",
+      "proof": "Rebuilt and restarted Docker Compose app/reverse-proxy. Verified running container now has taskBoardScopeWhere=true, afdelingText=true, oldBoard=false, agreementsList=false. npm test passed 72/72."
     }
   ]
 }
