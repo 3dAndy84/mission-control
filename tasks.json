@@ -3062,6 +3062,18 @@
       "started_at": "2026-05-18T21:46:25Z",
       "completed_at": "2026-05-18T21:51:08Z",
       "proof": "Commit cd828d0 pushed; Vercel production dpl_98Kf6auL1kQYRH6BLGoYBqPn9HnH deployed; npm run check and live Playwright public-copy flow passed"
+    },
+    {
+      "id": "incorporate-cura-ao-form-patterns-into-police-comp",
+      "title": "Incorporate Curaçao form patterns into police complaint portal",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T21:53:01Z",
+      "updated": "2026-05-18T21:53:01Z",
+      "started_at": "2026-05-18T21:53:01Z"
     }
   ]
 }
