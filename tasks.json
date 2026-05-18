@@ -2983,13 +2983,15 @@
       "id": "review-police-complaint-portal",
       "title": "Review police complaint portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T21:10:25Z",
-      "updated": "2026-05-18T21:10:25Z",
-      "started_at": "2026-05-18T21:10:25Z"
+      "updated": "2026-05-18T21:11:20Z",
+      "started_at": "2026-05-18T21:10:25Z",
+      "completed_at": "2026-05-18T21:11:20Z",
+      "proof": "Reviewed police-complaint-portal source, screenshots, and npm run check; findings reported in chat"
     }
   ]
 }
