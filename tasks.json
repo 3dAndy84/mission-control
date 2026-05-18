@@ -3158,6 +3158,18 @@
       "created": "2026-05-18T23:05:07Z",
       "updated": "2026-05-18T23:05:07Z",
       "started_at": "2026-05-18T23:05:07Z"
+    },
+    {
+      "id": "clean-up-zaakdossier-layout",
+      "title": "Clean up zaakdossier layout",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-18T23:07:08Z",
+      "updated": "2026-05-18T23:07:08Z",
+      "started_at": "2026-05-18T23:07:08Z"
     }
   ]
 }
