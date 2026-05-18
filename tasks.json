@@ -3137,13 +3137,15 @@
       "id": "enforce-role-selection-before-review",
       "title": "Enforce role selection before review",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T22:58:23Z",
-      "updated": "2026-05-18T22:58:23Z",
-      "started_at": "2026-05-18T22:58:23Z"
+      "updated": "2026-05-18T23:00:45Z",
+      "started_at": "2026-05-18T22:58:23Z",
+      "completed_at": "2026-05-18T23:00:45Z",
+      "proof": "Added required semantics to all role radio choices; added explicit role warning text; added hard guard in review-step click handler that returns before continuing when role is missing; npm run check passed; local and live browser checks confirm review stays disabled/on fill without role and enables after role; deployed dpl_2QyPWk69iqjMDxRDHSmCsJVy9Wf1 to https://police-complaint-portal.vercel.app; commit 90f464f."
     }
   ]
 }
