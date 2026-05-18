@@ -2936,6 +2936,18 @@
       "started_at": "2026-05-18T15:21:21Z",
       "completed_at": "2026-05-18T15:24:34Z",
       "proof": "Commit 3d4cf39; npm run check passed; local review URL http://127.0.0.1:5178"
+    },
+    {
+      "id": "refine-kpsm-complaint-portal-public-intake",
+      "title": "Refine KPSM complaint portal public intake",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "kpsm-complaint-portal",
+      "created": "2026-05-18T15:44:48Z",
+      "updated": "2026-05-18T15:44:48Z",
+      "started_at": "2026-05-18T15:44:48Z"
     }
   ]
 }
