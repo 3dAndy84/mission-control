@@ -3151,13 +3151,15 @@
       "id": "hide-form-until-role-selected",
       "title": "Hide form until role selected",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T23:05:07Z",
-      "updated": "2026-05-18T23:05:07Z",
-      "started_at": "2026-05-18T23:05:07Z"
+      "updated": "2026-05-18T23:07:14Z",
+      "started_at": "2026-05-18T23:05:07Z",
+      "completed_at": "2026-05-18T23:07:14Z",
+      "proof": "Added role-dependent hidden gate to all fill-form sections after the role choice; renderRoleDetails reveals the relevant sections after role selection and scrolls to the first revealed section; npm run check passed; local and live browser checks confirm contact/incident/review controls are hidden before role and visible after role; deployed dpl_Ft2st8mJUSr2g3m9m24bYMSKJ7Gx to https://police-complaint-portal.vercel.app; commit 5757e92."
     },
     {
       "id": "clean-up-zaakdossier-layout",
