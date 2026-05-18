@@ -2908,6 +2908,18 @@
       "started_at": "2026-05-18T00:56:02Z",
       "completed_at": "2026-05-18T01:01:41Z",
       "proof": "Refined case-screening afspraken/taken workflow. Proof: npm test passed; git diff --check -- case-screening-app passed; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; ship-check tests and critical checks passed with existing production warnings."
+    },
+    {
+      "id": "improve-teamtaken-scope-and-dossier-layout",
+      "title": "Improve teamtaken scope and dossier layout",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-18T01:17:40Z",
+      "updated": "2026-05-18T01:17:40Z",
+      "started_at": "2026-05-18T01:17:40Z"
     }
   ]
 }
