@@ -3179,13 +3179,15 @@
       "id": "update-emergency-and-jurisdiction-question-labels",
       "title": "Update emergency and jurisdiction question labels",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T23:35:00Z",
-      "updated": "2026-05-18T23:35:00Z",
-      "started_at": "2026-05-18T23:35:00Z"
+      "updated": "2026-05-18T23:35:51Z",
+      "started_at": "2026-05-18T23:35:00Z",
+      "completed_at": "2026-05-18T23:35:51Z",
+      "proof": "Changed initial safety labels to 'Is there any immediate danger?' and 'Did the incident happen on Sint Maarten, Dutch side?'; npm run check passed; deployed dpl_6TxdAYvSUGLkRaBmB48W9aaGjdyT to https://police-complaint-portal.vercel.app; live curl verified both labels; commit c7a4a73."
     }
   ]
 }
