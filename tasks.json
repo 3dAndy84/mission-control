@@ -3095,13 +3095,15 @@
       "id": "add-reporter-birth-nationality-gender-fields",
       "title": "Add reporter birth nationality gender fields",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T22:38:54Z",
-      "updated": "2026-05-18T22:38:54Z",
-      "started_at": "2026-05-18T22:38:54Z"
+      "updated": "2026-05-18T22:42:07Z",
+      "started_at": "2026-05-18T22:38:54Z",
+      "completed_at": "2026-05-18T22:42:07Z",
+      "proof": "Added required reporter Country of birth, Nationality, and Gender fields; removed 'Your' prefixes from public labels including Last name, First names, Date of birth, Residential address, role/review/signature/reference wording; wired new fields into validation and review; npm run check passed; local and live Playwright validation passed; deployed dpl_FEPDGVZT3R5kSbjasqxiWvMq42cR to https://police-complaint-portal.vercel.app; commit 36af678."
     }
   ]
 }
