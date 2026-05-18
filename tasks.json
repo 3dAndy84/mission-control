@@ -3053,13 +3053,15 @@
       "id": "public-copy-cleanup-for-police-complaint-portal",
       "title": "Public-copy cleanup for police complaint portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T21:46:25Z",
-      "updated": "2026-05-18T21:46:25Z",
-      "started_at": "2026-05-18T21:46:25Z"
+      "updated": "2026-05-18T21:51:08Z",
+      "started_at": "2026-05-18T21:46:25Z",
+      "completed_at": "2026-05-18T21:51:08Z",
+      "proof": "Commit cd828d0 pushed; Vercel production dpl_98Kf6auL1kQYRH6BLGoYBqPn9HnH deployed; npm run check and live Playwright public-copy flow passed"
     }
   ]
 }
