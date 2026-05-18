@@ -2922,6 +2922,18 @@
       "started_at": "2026-05-18T01:17:40Z",
       "completed_at": "2026-05-18T01:23:47Z",
       "proof": "Pushed case-screening-app commit 955c6a7. Proof: npm test passed, git diff --check passed, npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities."
+    },
+    {
+      "id": "build-kpsm-online-complaint-intake-portal-v1",
+      "title": "Build KPSM online complaint intake portal v1",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "kpsm-complaint-portal",
+      "created": "2026-05-18T15:21:21Z",
+      "updated": "2026-05-18T15:21:21Z",
+      "started_at": "2026-05-18T15:21:21Z"
     }
   ]
 }
