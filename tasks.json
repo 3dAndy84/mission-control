@@ -3020,6 +3020,18 @@
       "started_at": "2026-05-18T21:23:22Z",
       "completed_at": "2026-05-18T21:26:19Z",
       "proof": "Merged and pushed commit 531742e; npm run check passed; live Vercel still old; manual deploy blocked by invalid Vercel token"
+    },
+    {
+      "id": "review-live-vercel-police-complaint-portal",
+      "title": "Review live Vercel police complaint portal",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T21:26:33Z",
+      "updated": "2026-05-18T21:26:33Z",
+      "started_at": "2026-05-18T21:26:33Z"
     }
   ]
 }
