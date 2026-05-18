@@ -3076,6 +3076,18 @@
       "started_at": "2026-05-18T21:53:01Z",
       "completed_at": "2026-05-18T21:58:22Z",
       "proof": "Added Curaçao-style reporter role step to the public KPSM form, wired role into validation and review, fixed country review display, added tests, ran npm run check, local and live Playwright submit flows passed, deployed dpl_9RLuDSyWAivmcZ3aCCRaNVnAQNUW to https://police-complaint-portal.vercel.app, commit 7d6a609."
+    },
+    {
+      "id": "fix-role-based-victim-information-in-police-compla",
+      "title": "Fix role-based victim information in police complaint form",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T22:11:24Z",
+      "updated": "2026-05-18T22:11:24Z",
+      "started_at": "2026-05-18T22:11:24Z"
     }
   ]
 }
