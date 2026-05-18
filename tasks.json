@@ -3039,13 +3039,15 @@
       "id": "fix-live-vercel-police-complaint-portal",
       "title": "Fix live Vercel police complaint portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T21:32:45Z",
-      "updated": "2026-05-18T21:32:45Z",
-      "started_at": "2026-05-18T21:32:45Z"
+      "updated": "2026-05-18T21:36:39Z",
+      "started_at": "2026-05-18T21:32:45Z",
+      "completed_at": "2026-05-18T21:36:39Z",
+      "proof": "Production deployed dpl_CyAFS2S8zUz6eQvTeE9xyJ1zmwp4; alias https://police-complaint-portal.vercel.app verified with curl and Playwright; npm run check passed"
     }
   ]
 }
