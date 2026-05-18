@@ -3067,13 +3067,15 @@
       "id": "incorporate-cura-ao-form-patterns-into-police-comp",
       "title": "Incorporate Curaçao form patterns into police complaint portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T21:53:01Z",
-      "updated": "2026-05-18T21:53:01Z",
-      "started_at": "2026-05-18T21:53:01Z"
+      "updated": "2026-05-18T21:58:22Z",
+      "started_at": "2026-05-18T21:53:01Z",
+      "completed_at": "2026-05-18T21:58:22Z",
+      "proof": "Added Curaçao-style reporter role step to the public KPSM form, wired role into validation and review, fixed country review display, added tests, ran npm run check, local and live Playwright submit flows passed, deployed dpl_9RLuDSyWAivmcZ3aCCRaNVnAQNUW to https://police-complaint-portal.vercel.app, commit 7d6a609."
     }
   ]
 }
