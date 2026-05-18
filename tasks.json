@@ -2927,13 +2927,15 @@
       "id": "build-kpsm-online-complaint-intake-portal-v1",
       "title": "Build KPSM online complaint intake portal v1",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "kpsm-complaint-portal",
       "created": "2026-05-18T15:21:21Z",
-      "updated": "2026-05-18T15:21:21Z",
-      "started_at": "2026-05-18T15:21:21Z"
+      "updated": "2026-05-18T15:24:34Z",
+      "started_at": "2026-05-18T15:21:21Z",
+      "completed_at": "2026-05-18T15:24:34Z",
+      "proof": "Commit 3d4cf39; npm run check passed; local review URL http://127.0.0.1:5178"
     }
   ]
 }
