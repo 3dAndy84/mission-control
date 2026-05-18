@@ -3118,6 +3118,18 @@
       "started_at": "2026-05-18T22:43:39Z",
       "completed_at": "2026-05-18T22:44:59Z",
       "proof": "Rebuilt and restarted Docker Compose app/reverse-proxy. Verified running container now has taskBoardScopeWhere=true, afdelingText=true, oldBoard=false, agreementsList=false. npm test passed 72/72."
+    },
+    {
+      "id": "align-affected-victim-fields-with-reporter-fields",
+      "title": "Align affected victim fields with reporter fields",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T22:52:47Z",
+      "updated": "2026-05-18T22:52:47Z",
+      "started_at": "2026-05-18T22:52:47Z"
     }
   ]
 }
