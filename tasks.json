@@ -3174,6 +3174,18 @@
       "started_at": "2026-05-18T23:07:08Z",
       "completed_at": "2026-05-18T23:11:27Z",
       "proof": "Pushed commit f3f3900 and rebuilt Docker app. Proof: npm test passed 73/73, audit 0 vulnerabilities, container verifies dossierShell=true, oldWorkflow=false, agreementMini=true."
+    },
+    {
+      "id": "update-emergency-and-jurisdiction-question-labels",
+      "title": "Update emergency and jurisdiction question labels",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T23:35:00Z",
+      "updated": "2026-05-18T23:35:00Z",
+      "started_at": "2026-05-18T23:35:00Z"
     }
   ]
 }
