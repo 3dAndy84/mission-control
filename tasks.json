@@ -2894,6 +2894,18 @@
       "started_at": "2026-05-18T00:41:44Z",
       "completed_at": "2026-05-18T00:42:26Z",
       "proof": "Rebuilt/recreated Docker app container, ran migrations ok, verified /app/src/server.js contains Teamtaken/Afspraken routes, curl login ok, npm test passed 68/68"
+    },
+    {
+      "id": "refine-afspraken-and-taken-workflow",
+      "title": "Refine afspraken and taken workflow",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-18T00:56:02Z",
+      "updated": "2026-05-18T00:56:02Z",
+      "started_at": "2026-05-18T00:56:02Z"
     }
   ]
 }
