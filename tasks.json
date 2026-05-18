@@ -2941,13 +2941,15 @@
       "id": "refine-kpsm-complaint-portal-public-intake",
       "title": "Refine KPSM complaint portal public intake",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "kpsm-complaint-portal",
       "created": "2026-05-18T15:44:48Z",
-      "updated": "2026-05-18T15:44:48Z",
-      "started_at": "2026-05-18T15:44:48Z"
+      "updated": "2026-05-18T15:45:12Z",
+      "started_at": "2026-05-18T15:44:48Z",
+      "completed_at": "2026-05-18T15:45:12Z",
+      "proof": "Commit 24c78c8; production redeployed at https://police-complaint-portal.vercel.app; npm run check passed"
     }
   ]
 }
