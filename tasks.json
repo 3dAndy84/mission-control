@@ -2950,6 +2950,18 @@
       "started_at": "2026-05-18T15:44:48Z",
       "completed_at": "2026-05-18T15:45:12Z",
       "proof": "Commit 24c78c8; production redeployed at https://police-complaint-portal.vercel.app; npm run check passed"
+    },
+    {
+      "id": "convert-kpsm-legal-element-guidance-into-required-",
+      "title": "Convert KPSM legal element guidance into required questions",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "kpsm-complaint-portal",
+      "created": "2026-05-18T16:02:18Z",
+      "updated": "2026-05-18T16:02:18Z",
+      "started_at": "2026-05-18T16:02:18Z"
     }
   ]
 }
