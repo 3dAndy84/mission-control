@@ -2964,6 +2964,18 @@
       "started_at": "2026-05-18T16:02:18Z",
       "completed_at": "2026-05-18T16:02:31Z",
       "proof": "Commit c414ebe; production redeployed at https://police-complaint-portal.vercel.app; npm run check passed"
+    },
+    {
+      "id": "add-kpsm-abuse-threats-categories-and-ui-review",
+      "title": "Add KPSM abuse threats categories and UI review",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "kpsm-complaint-portal",
+      "created": "2026-05-18T16:14:49Z",
+      "updated": "2026-05-18T16:14:49Z",
+      "started_at": "2026-05-18T16:14:49Z"
     }
   ]
 }
