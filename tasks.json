@@ -2864,6 +2864,18 @@
       "created": "2026-05-18T00:04:00Z",
       "updated": "2026-05-18T00:04:00Z",
       "started_at": "2026-05-18T00:04:00Z"
+    },
+    {
+      "id": "add-separate-afspraken-and-taken-modules",
+      "title": "Add separate afspraken and taken modules",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-18T00:09:22Z",
+      "updated": "2026-05-18T00:09:22Z",
+      "started_at": "2026-05-18T00:09:22Z"
     }
   ]
 }
