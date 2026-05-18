@@ -2880,6 +2880,18 @@
       "started_at": "2026-05-18T00:09:22Z",
       "completed_at": "2026-05-18T00:19:08Z",
       "proof": "Implemented separate afspraken and taken modules in case-screening-app. Proof: npm test passed; git diff --check passed; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; ship-check critical checks passed with existing high/medium production warnings."
+    },
+    {
+      "id": "deploy-case-screening-app-latest-changes",
+      "title": "Deploy case screening app latest changes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "ops",
+      "project": "case-screening-app",
+      "created": "2026-05-18T00:41:44Z",
+      "updated": "2026-05-18T00:41:44Z",
+      "started_at": "2026-05-18T00:41:44Z"
     }
   ]
 }
