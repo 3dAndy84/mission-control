@@ -2857,13 +2857,15 @@
       "id": "build-digital-complaint-intake-web-app-mvp",
       "title": "Build digital complaint intake web app MVP",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "ops",
       "project": "police-complaint-portal",
       "created": "2026-05-18T00:04:00Z",
-      "updated": "2026-05-18T00:04:00Z",
-      "started_at": "2026-05-18T00:04:00Z"
+      "updated": "2026-05-18T00:11:40Z",
+      "started_at": "2026-05-18T00:04:00Z",
+      "completed_at": "2026-05-18T00:11:40Z",
+      "proof": "Prototype committed as 9482b59; validation: npm run check passed; screenshots: police-complaint-portal/desktop.png and mobile.png"
     },
     {
       "id": "add-separate-afspraken-and-taken-modules",
