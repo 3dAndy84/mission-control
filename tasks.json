@@ -2913,13 +2913,15 @@
       "id": "improve-teamtaken-scope-and-dossier-layout",
       "title": "Improve teamtaken scope and dossier layout",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-18T01:17:40Z",
-      "updated": "2026-05-18T01:17:40Z",
-      "started_at": "2026-05-18T01:17:40Z"
+      "updated": "2026-05-18T01:23:47Z",
+      "started_at": "2026-05-18T01:17:40Z",
+      "completed_at": "2026-05-18T01:23:47Z",
+      "proof": "Pushed case-screening-app commit 955c6a7. Proof: npm test passed, git diff --check passed, npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities."
     }
   ]
 }
