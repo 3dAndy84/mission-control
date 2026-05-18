@@ -3011,13 +3011,15 @@
       "id": "merge-police-complaint-portal-builds",
       "title": "Merge police complaint portal builds",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T21:23:22Z",
-      "updated": "2026-05-18T21:23:22Z",
-      "started_at": "2026-05-18T21:23:22Z"
+      "updated": "2026-05-18T21:26:19Z",
+      "started_at": "2026-05-18T21:23:22Z",
+      "completed_at": "2026-05-18T21:26:19Z",
+      "proof": "Merged and pushed commit 531742e; npm run check passed; live Vercel still old; manual deploy blocked by invalid Vercel token"
     }
   ]
 }
