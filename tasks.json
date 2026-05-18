@@ -2852,6 +2852,18 @@
       "started_at": "2026-05-17T23:41:30Z",
       "completed_at": "2026-05-17T23:46:41Z",
       "proof": "Fixed case screening review findings. Proof: npm test passed; npm audit --omit=dev found 0 vulnerabilities; ship-check --automatexm-gate exited 0 with tests passed and no hardcoded secrets."
+    },
+    {
+      "id": "build-digital-complaint-intake-web-app-mvp",
+      "title": "Build digital complaint intake web app MVP",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "ops",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T00:04:00Z",
+      "updated": "2026-05-18T00:04:00Z",
+      "started_at": "2026-05-18T00:04:00Z"
     }
   ]
 }
