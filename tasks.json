@@ -2885,13 +2885,15 @@
       "id": "deploy-case-screening-app-latest-changes",
       "title": "Deploy case screening app latest changes",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "ops",
       "project": "case-screening-app",
       "created": "2026-05-18T00:41:44Z",
-      "updated": "2026-05-18T00:41:44Z",
-      "started_at": "2026-05-18T00:41:44Z"
+      "updated": "2026-05-18T00:42:26Z",
+      "started_at": "2026-05-18T00:41:44Z",
+      "completed_at": "2026-05-18T00:42:26Z",
+      "proof": "Rebuilt/recreated Docker app container, ran migrations ok, verified /app/src/server.js contains Teamtaken/Afspraken routes, curl login ok, npm test passed 68/68"
     }
   ]
 }
