@@ -3025,13 +3025,15 @@
       "id": "review-live-vercel-police-complaint-portal",
       "title": "Review live Vercel police complaint portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T21:26:33Z",
-      "updated": "2026-05-18T21:26:33Z",
-      "started_at": "2026-05-18T21:26:33Z"
+      "updated": "2026-05-18T21:30:57Z",
+      "started_at": "2026-05-18T21:26:33Z",
+      "completed_at": "2026-05-18T21:30:57Z",
+      "proof": "Reviewed live https://police-complaint-portal.vercel.app HTML/JS/CSS and Playwright flows; findings reported in chat"
     }
   ]
 }
