@@ -3090,6 +3090,18 @@
       "started_at": "2026-05-18T22:11:24Z",
       "completed_at": "2026-05-18T22:14:41Z",
       "proof": "Separated reporter contact details from affected person/business details; added conditional affected-party section for on-behalf roles; made affected name and relationship required for those roles; updated review summary and ID copy; npm run check passed; local role-path Playwright checks passed; live production business-role submit flow passed with reference KPSM-20260518-CF-0RAM; deployed dpl_GQVVAWaAMV148CGmXiXFBZbdsZNs to https://police-complaint-portal.vercel.app; commit 5694c5f."
+    },
+    {
+      "id": "add-reporter-birth-nationality-gender-fields",
+      "title": "Add reporter birth nationality gender fields",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T22:38:54Z",
+      "updated": "2026-05-18T22:38:54Z",
+      "started_at": "2026-05-18T22:38:54Z"
     }
   ]
 }
