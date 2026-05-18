@@ -3006,6 +3006,18 @@
       "started_at": "2026-05-18T21:12:43Z",
       "completed_at": "2026-05-18T21:18:09Z",
       "proof": "npm run check passed; Playwright browser flow passed with generated reference KPSM-20260518-DD-04BK; diff reviewed"
+    },
+    {
+      "id": "merge-police-complaint-portal-builds",
+      "title": "Merge police complaint portal builds",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-18T21:23:22Z",
+      "updated": "2026-05-18T21:23:22Z",
+      "started_at": "2026-05-18T21:23:22Z"
     }
   ]
 }
