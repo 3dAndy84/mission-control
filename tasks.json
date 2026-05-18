@@ -3193,13 +3193,15 @@
       "id": "remove-safety-question-label-markers",
       "title": "Remove safety question label markers",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T23:37:12Z",
-      "updated": "2026-05-18T23:37:12Z",
-      "started_at": "2026-05-18T23:37:12Z"
+      "updated": "2026-05-18T23:38:05Z",
+      "started_at": "2026-05-18T23:37:12Z",
+      "completed_at": "2026-05-18T23:38:05Z",
+      "proof": "Removed the exclamation marker and PIN marker from the two initial safety question labels; npm run check passed; deployed dpl_C9PruwbiP1LUeqARrGSR1zGEB7Kb to https://police-complaint-portal.vercel.app; live curl confirmed labels remain and markers are absent; commit 4f0c6d0."
     }
   ]
 }
