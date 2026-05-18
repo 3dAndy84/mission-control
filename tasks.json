@@ -3123,13 +3123,15 @@
       "id": "align-affected-victim-fields-with-reporter-fields",
       "title": "Align affected victim fields with reporter fields",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-18T22:52:47Z",
-      "updated": "2026-05-18T22:52:47Z",
-      "started_at": "2026-05-18T22:52:47Z"
+      "updated": "2026-05-18T22:55:40Z",
+      "started_at": "2026-05-18T22:52:47Z",
+      "completed_at": "2026-05-18T22:55:40Z",
+      "proof": "Restricted reporter and affected person gender options to Male/Female; replaced the on-behalf-person affected victim block with the same identity/contact fields as the filer; kept business reports business-specific; updated validation and review output; npm run check passed; local browser role-path checks passed; live production affected-person flow passed; deployed dpl_BzjM58DPD1pef998dHBdaEjTwuMX to https://police-complaint-portal.vercel.app; commit e481759."
     }
   ]
 }
