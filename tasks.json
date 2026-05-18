@@ -2871,13 +2871,15 @@
       "id": "add-separate-afspraken-and-taken-modules",
       "title": "Add separate afspraken and taken modules",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-18T00:09:22Z",
-      "updated": "2026-05-18T00:09:22Z",
-      "started_at": "2026-05-18T00:09:22Z"
+      "updated": "2026-05-18T00:19:08Z",
+      "started_at": "2026-05-18T00:09:22Z",
+      "completed_at": "2026-05-18T00:19:08Z",
+      "proof": "Implemented separate afspraken and taken modules in case-screening-app. Proof: npm test passed; git diff --check passed; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; ship-check critical checks passed with existing high/medium production warnings."
     }
   ]
 }
