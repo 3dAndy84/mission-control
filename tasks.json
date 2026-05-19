@@ -3623,13 +3623,15 @@
       "id": "build-sxm-cams-automatic-camera-resolver-and-front",
       "title": "Build SXM cams automatic camera resolver and frontend feed",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T16:20:40Z",
-      "updated": "2026-05-19T16:20:40Z",
-      "started_at": "2026-05-19T16:20:40Z"
+      "updated": "2026-05-19T16:27:28Z",
+      "started_at": "2026-05-19T16:20:40Z",
+      "completed_at": "2026-05-19T16:27:28Z",
+      "proof": "commit 79721e3; cron installed */15 resolver; live Playwright check: /api/tokens has 8 YouTube live cams, grid has 13 items, 8/8 YouTube iframes loaded, 5 HLS started; tests run via python3 direct runner passed 3 files"
     }
   ]
 }
