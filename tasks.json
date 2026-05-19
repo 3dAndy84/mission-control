@@ -3345,13 +3345,15 @@
       "id": "add-preflight-reporting-guidance",
       "title": "add-preflight-reporting-guidance",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T11:55:22Z",
-      "updated": "2026-05-19T11:55:22Z",
-      "started_at": "2026-05-19T11:55:22Z"
+      "updated": "2026-05-19T12:02:13Z",
+      "started_at": "2026-05-19T11:55:22Z",
+      "completed_at": "2026-05-19T12:02:13Z",
+      "proof": "Commit 1da9391; deployed dpl_4Tw9t5YWfkD5SLmu1yxMUvKyi6hY to https://police-complaint-portal.vercel.app; npm run check passed; local and live Playwright verified pre-start guidance visible first, report workflow hidden until false-report acknowledgement is checked, Start opens role selection, and no mobile overflow."
     }
   ]
 }
