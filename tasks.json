@@ -3590,6 +3590,18 @@
       "started_at": "2026-05-19T16:08:02Z",
       "completed_at": "2026-05-19T16:13:00Z",
       "proof": "commit 64bed19; live Playwright check: 13 grid items, 0 YouTube grid iframes, 8 YouTube previews, 5 HLS videos readyState=4 with dimensions"
+    },
+    {
+      "id": "run-polymarket-polybot-check",
+      "title": "Run Polymarket polybot check",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T16:13:36Z",
+      "updated": "2026-05-19T16:13:36Z",
+      "started_at": "2026-05-19T16:13:36Z"
     }
   ]
 }
