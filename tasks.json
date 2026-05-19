@@ -3413,13 +3413,15 @@
       "id": "update-kpsm-review-and-incident-question-copy",
       "title": "update-kpsm-review-and-incident-question-copy",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T12:51:26Z",
-      "updated": "2026-05-19T12:51:26Z",
-      "started_at": "2026-05-19T12:51:26Z"
+      "updated": "2026-05-19T12:52:20Z",
+      "started_at": "2026-05-19T12:51:26Z",
+      "completed_at": "2026-05-19T12:52:20Z",
+      "proof": "Commit 6ebb704; deployed dpl_Ry3us3VS5fVf1WSbP9HQi49Dwkx2 to https://police-complaint-portal.vercel.app; npm run check passed; live curl verified KPSM review wording and incident question wording."
     }
   ]
 }
