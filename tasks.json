@@ -3786,6 +3786,18 @@
       "started_at": "2026-05-19T22:35:24Z",
       "completed_at": "2026-05-19T22:37:35Z",
       "proof": "Reviewed local AutomateXM site source, rendered fresh Playwright screenshots for desktop/mobile/site/one-pager, verified mobile scrollWidth == viewport, checked links/assets, noted live automatexm.com DNS resolution failure from environment."
+    },
+    {
+      "id": "tighten-automatexm-website-copy-and-contact-email",
+      "title": "Tighten AutomateXM website copy and contact email",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-05-19T22:44:17Z",
+      "updated": "2026-05-19T22:44:17Z",
+      "started_at": "2026-05-19T22:44:17Z"
     }
   ]
 }
