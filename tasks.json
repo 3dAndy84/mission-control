@@ -3749,13 +3749,15 @@
       "id": "replace-black-liveincam-iframes-with-first-party-p",
       "title": "Replace black LiveinCam iframes with first-party player",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T19:13:31Z",
-      "updated": "2026-05-19T19:13:31Z",
-      "started_at": "2026-05-19T19:13:31Z"
+      "updated": "2026-05-19T19:19:35Z",
+      "started_at": "2026-05-19T19:13:31Z",
+      "completed_at": "2026-05-19T19:19:35Z",
+      "proof": "commit 953734d; replaced black LiveinCam iframes with first-party hls.js playback; 45s Playwright proof: 0 LiveinCam iframes, Beacon/Runway 1920x1080 readyState=4 paused=false, non-black canvas samples avg 92/118, overlays hidden"
     }
   ]
 }
