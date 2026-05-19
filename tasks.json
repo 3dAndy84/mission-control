@@ -3873,12 +3873,12 @@
       "id": "authenticate-wrangler-and-deploy-automatexm-pages",
       "title": "Authenticate Wrangler and deploy AutomateXM Pages",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Codex",
       "project": "AutomateXM",
       "created": "2026-05-19T23:17:09Z",
-      "updated": "2026-05-19T23:17:09Z",
+      "updated": "2026-05-19T23:20:01Z",
       "started_at": "2026-05-19T23:17:09Z"
     }
   ]
