@@ -3674,6 +3674,18 @@
       "started_at": "2026-05-19T18:20:38Z",
       "completed_at": "2026-05-19T18:22:23Z",
       "proof": "commit a6ec41d; removed proxied LiveinCam page iframes, added HLS playlist validation before playback, clean preview/retry fallback; Playwright 22s check: 0 LiveinCam iframes, 5 HLS tiles, no branded page text/line overlay"
+    },
+    {
+      "id": "find-stable-fix-for-sxm-liveincam-reconnecting-cam",
+      "title": "Find stable fix for SXM LiveinCam reconnecting cameras",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T18:55:47Z",
+      "updated": "2026-05-19T18:55:47Z",
+      "started_at": "2026-05-19T18:55:47Z"
     }
   ]
 }
