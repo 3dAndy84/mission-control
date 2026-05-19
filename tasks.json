@@ -3401,13 +3401,15 @@
       "id": "fix-morning-briefing-cron-embeddedattemptsessionta",
       "title": "Fix morning-briefing cron EmbeddedAttemptSessionTakeoverError",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-19T12:46:07Z",
-      "updated": "2026-05-19T12:46:07Z",
-      "started_at": "2026-05-19T12:46:07Z"
+      "updated": "2026-05-19T12:58:04Z",
+      "started_at": "2026-05-19T12:46:07Z",
+      "completed_at": "2026-05-19T12:58:04Z",
+      "proof": "Cron job dafc366d-e8b0-4867-8657-5ee5e14b632d manual run manual:dafc366d-e8b0-4867-8657-5ee5e14b632d:1779195293238:4 finished status ok, deliveryStatus delivered, consecutiveErrors 0"
     },
     {
       "id": "update-kpsm-review-and-incident-question-copy",
