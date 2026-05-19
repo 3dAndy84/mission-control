@@ -3899,13 +3899,15 @@
       "id": "wake-up-automatexm-website-design-and-about-copy",
       "title": "Wake up AutomateXM website design and About copy",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "AutomateXM",
       "created": "2026-05-19T23:34:11Z",
-      "updated": "2026-05-19T23:34:11Z",
-      "started_at": "2026-05-19T23:34:11Z"
+      "updated": "2026-05-19T23:36:53Z",
+      "started_at": "2026-05-19T23:34:11Z",
+      "completed_at": "2026-05-19T23:36:53Z",
+      "proof": "Committed and pushed db61ae4 wake up AutomateXM website. Restored About personality/operator context; replaced static homepage hero artifact with workflow-lab UI and subtle animation; sharpened offer headings. Proof: node automatexm/chat-widget.test.js passed; Playwright mobile checks index/about/work scrollWidth==clientWidth, no broken images; screenshots rendered."
     }
   ]
 }
