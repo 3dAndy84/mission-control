@@ -3618,6 +3618,18 @@
       "started_at": "2026-05-19T16:16:36Z",
       "completed_at": "2026-05-19T16:18:22Z",
       "proof": "commit 1c471ad; live Playwright check: 13 grid items, 8/8 YouTube grid iframes loaded, 5 HLS videos playing"
+    },
+    {
+      "id": "build-sxm-cams-automatic-camera-resolver-and-front",
+      "title": "Build SXM cams automatic camera resolver and frontend feed",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T16:20:40Z",
+      "updated": "2026-05-19T16:20:40Z",
+      "started_at": "2026-05-19T16:20:40Z"
     }
   ]
 }
