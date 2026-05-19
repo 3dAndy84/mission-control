@@ -3646,6 +3646,18 @@
       "started_at": "2026-05-19T16:30:59Z",
       "completed_at": "2026-05-19T16:34:28Z",
       "proof": "commit a5efd4a; live Playwright check: 13 grid items fit viewport, 3x5 at 1440x1000, no page overflow, 8 YouTube iframes loaded, 5 HLS started"
+    },
+    {
+      "id": "diagnose-sxm-cams-reconnecting-hls-streams",
+      "title": "Diagnose SXM cams reconnecting HLS streams",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T18:15:32Z",
+      "updated": "2026-05-19T18:15:32Z",
+      "started_at": "2026-05-19T18:15:32Z"
     }
   ]
 }
