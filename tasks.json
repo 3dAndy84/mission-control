@@ -3908,6 +3908,18 @@
       "started_at": "2026-05-19T23:34:11Z",
       "completed_at": "2026-05-19T23:36:53Z",
       "proof": "Committed and pushed db61ae4 wake up AutomateXM website. Restored About personality/operator context; replaced static homepage hero artifact with workflow-lab UI and subtle animation; sharpened offer headings. Proof: node automatexm/chat-widget.test.js passed; Playwright mobile checks index/about/work scrollWidth==clientWidth, no broken images; screenshots rendered."
+    },
+    {
+      "id": "fix-automatexm-cloudflare-pages-auth-and-deploy",
+      "title": "fix AutomateXM Cloudflare Pages auth and deploy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T23:43:37Z",
+      "updated": "2026-05-19T23:43:37Z",
+      "started_at": "2026-05-19T23:43:37Z"
     }
   ]
 }
