@@ -3340,6 +3340,18 @@
       "created": "2026-05-19T10:23:49Z",
       "updated": "2026-05-19T10:23:49Z",
       "started_at": "2026-05-19T10:23:49Z"
+    },
+    {
+      "id": "add-preflight-reporting-guidance",
+      "title": "add-preflight-reporting-guidance",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T11:55:22Z",
+      "updated": "2026-05-19T11:55:22Z",
+      "started_at": "2026-05-19T11:55:22Z"
     }
   ]
 }
