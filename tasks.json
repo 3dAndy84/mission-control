@@ -3861,12 +3861,12 @@
       "id": "deploy-simplified-automatexm-site-to-cloudflare-pa",
       "title": "Deploy simplified AutomateXM site to Cloudflare Pages",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Codex",
       "project": "AutomateXM",
       "created": "2026-05-19T23:07:21Z",
-      "updated": "2026-05-19T23:07:21Z",
+      "updated": "2026-05-19T23:11:50Z",
       "started_at": "2026-05-19T23:07:21Z"
     }
   ]
