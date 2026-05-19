@@ -3686,6 +3686,18 @@
       "created": "2026-05-19T18:55:47Z",
       "updated": "2026-05-19T18:55:47Z",
       "started_at": "2026-05-19T18:55:47Z"
+    },
+    {
+      "id": "update-id-upload-requirement-copy",
+      "title": "Update ID upload requirement copy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T18:57:53Z",
+      "updated": "2026-05-19T18:57:53Z",
+      "started_at": "2026-05-19T18:57:53Z"
     }
   ]
 }
