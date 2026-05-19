@@ -3427,13 +3427,15 @@
       "id": "update-kpsm-form-requirement-wording",
       "title": "Update KPSM form requirement wording",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T12:55:58Z",
-      "updated": "2026-05-19T12:55:58Z",
-      "started_at": "2026-05-19T12:55:58Z"
+      "updated": "2026-05-19T12:56:39Z",
+      "started_at": "2026-05-19T12:55:58Z",
+      "completed_at": "2026-05-19T12:56:39Z",
+      "proof": "--proof"
     }
   ]
 }
