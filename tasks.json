@@ -3244,6 +3244,18 @@
       "started_at": "2026-05-19T00:19:12Z",
       "completed_at": "2026-05-19T00:24:18Z",
       "proof": "Commit a6c6579; deployed dpl_4dAFqwTQW3UDcpcJitQWZR7zRY45 to https://police-complaint-portal.vercel.app; npm run check passed; Playwright verified progress states fill/review/submit and live mobile has no horizontal overflow."
+    },
+    {
+      "id": "make-police-form-progress-bar-connected-sticky",
+      "title": "make-police-form-progress-bar-connected-sticky",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T00:27:47Z",
+      "updated": "2026-05-19T00:27:47Z",
+      "started_at": "2026-05-19T00:27:47Z"
     }
   ]
 }
