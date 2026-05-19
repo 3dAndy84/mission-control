@@ -3518,6 +3518,18 @@
       "started_at": "2026-05-19T14:46:41Z",
       "completed_at": "2026-05-19T14:51:29Z",
       "proof": "Implemented public CLOB enrichment, category filters, bounded CLOB request cap, docs, and tests. Proof: python3 -m unittest -q test_polymarket_scanner test_polymarket_edge_system test_polymarket_autonomous_bot test_polymarket_execution test_polymarket_weather_bins = OK; py_compile OK; live clob dry runs returned no executable candidates at thresholds."
+    },
+    {
+      "id": "test-recent-changes-in-trading-command-center",
+      "title": "Test recent changes in trading-command-center",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T14:58:15Z",
+      "updated": "2026-05-19T14:58:15Z",
+      "started_at": "2026-05-19T14:58:15Z"
     }
   ]
 }
