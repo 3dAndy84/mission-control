@@ -3581,13 +3581,15 @@
       "id": "review-and-structurally-fix-sxm-cams-app-broken-ca",
       "title": "Review and structurally fix SXM cams app broken camera embeds",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T16:08:02Z",
-      "updated": "2026-05-19T16:08:02Z",
-      "started_at": "2026-05-19T16:08:02Z"
+      "updated": "2026-05-19T16:13:00Z",
+      "started_at": "2026-05-19T16:08:02Z",
+      "completed_at": "2026-05-19T16:13:00Z",
+      "proof": "commit 64bed19; live Playwright check: 13 grid items, 0 YouTube grid iframes, 8 YouTube previews, 5 HLS videos readyState=4 with dimensions"
     }
   ]
 }
