@@ -3595,13 +3595,15 @@
       "id": "run-polymarket-polybot-check",
       "title": "Run Polymarket polybot check",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T16:13:36Z",
-      "updated": "2026-05-19T16:13:36Z",
-      "started_at": "2026-05-19T16:13:36Z"
+      "updated": "2026-05-19T16:15:38Z",
+      "started_at": "2026-05-19T16:13:36Z",
+      "completed_at": "2026-05-19T16:15:38Z",
+      "proof": "Ran /home/clawd/workspace/bin/polybot live read-only. It refreshed reports/polymarket-brief-latest.md and state/polymarket-brief-latest.json. Result: no useful candidates; do nothing. Sports had one watch-only candidate: 2026 FIFA World Cup Winner, score 49.1/watch, not execution-ready. py_compile OK; unittest bot+brief+scanner 66/66 OK."
     }
   ]
 }
