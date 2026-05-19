@@ -3707,13 +3707,15 @@
       "id": "fix-black-liveincam-screens-in-sxm-cams",
       "title": "Fix black LiveinCam screens in SXM cams",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T19:00:22Z",
-      "updated": "2026-05-19T19:00:22Z",
-      "started_at": "2026-05-19T19:00:22Z"
+      "updated": "2026-05-19T19:08:03Z",
+      "started_at": "2026-05-19T19:00:22Z",
+      "completed_at": "2026-05-19T19:08:03Z",
+      "proof": "commit 69c2e64; forced sanitized LiveinCam Clappr player muted/autoplay and injected video play loop; restarted sxm-cams container; Playwright canvas pixel proof: Beacon avg 91.5 brightness, Runway avg 118.2 brightness, both video readyState=4 1920x1080 paused=false muted=true"
     },
     {
       "id": "remove-preflight-helper-text",
