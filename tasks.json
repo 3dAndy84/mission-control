@@ -3537,13 +3537,15 @@
       "id": "fix-polymarket-paper-latest-report-output",
       "title": "Fix Polymarket paper latest report output",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "codex",
       "project": "ops",
       "created": "2026-05-19T15:03:23Z",
-      "updated": "2026-05-19T15:03:23Z",
-      "started_at": "2026-05-19T15:03:23Z"
+      "updated": "2026-05-19T15:07:04Z",
+      "started_at": "2026-05-19T15:03:23Z",
+      "completed_at": "2026-05-19T15:07:04Z",
+      "proof": "polymarket_scanner.py writes reports/polymarket-paper-latest.md for default paper ledger even during stdout; py_compile passed; unittest 54/54 passed; live read-only scanner created latest paper report"
     }
   ]
 }
