@@ -3679,13 +3679,15 @@
       "id": "find-stable-fix-for-sxm-liveincam-reconnecting-cam",
       "title": "Find stable fix for SXM LiveinCam reconnecting cameras",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T18:55:47Z",
-      "updated": "2026-05-19T18:55:47Z",
-      "started_at": "2026-05-19T18:55:47Z"
+      "updated": "2026-05-19T18:58:37Z",
+      "started_at": "2026-05-19T18:55:47Z",
+      "completed_at": "2026-05-19T18:58:37Z",
+      "proof": "commit d1fa7d7; stable fix uses sanitized LiveinCam Clappr embeds, strips disclaimer/grid/watermark, rewrites source to same-origin /proxy/skyline-hls; Playwright 22s: 2 LiveinCam frames playing 1920x1080, hidden disclaimer/grid/button, 0 watermark elements, no CORS/HLS logs"
     },
     {
       "id": "update-id-upload-requirement-copy",
