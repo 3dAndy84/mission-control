@@ -3758,6 +3758,18 @@
       "started_at": "2026-05-19T19:13:31Z",
       "completed_at": "2026-05-19T19:19:35Z",
       "proof": "commit 953734d; replaced black LiveinCam iframes with first-party hls.js playback; 45s Playwright proof: 0 LiveinCam iframes, Beacon/Runway 1920x1080 readyState=4 paused=false, non-black canvas samples avg 92/118, overlays hidden"
+    },
+    {
+      "id": "design-pass-on-case-screening-app-ui",
+      "title": "Design pass on case screening app UI",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T20:46:38Z",
+      "updated": "2026-05-19T20:46:38Z",
+      "started_at": "2026-05-19T20:46:38Z"
     }
   ]
 }
