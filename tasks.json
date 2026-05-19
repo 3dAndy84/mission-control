@@ -3314,6 +3314,18 @@
       "started_at": "2026-05-19T01:39:53Z",
       "completed_at": "2026-05-19T01:41:45Z",
       "proof": "Pushed commit 7824313 and rebuilt Docker app. Proof: node --check passed, npm test passed 75/75, npm audit found 0 vulnerabilities, container caseListScopeWhere investigator listHasDept=true listHasHandler=false sameDeptAccess=true otherDeptAccess=false, /login returns HTTP 200."
+    },
+    {
+      "id": "fix-iltt-sick-leave-day-counting-and-szv-day-3-rem",
+      "title": "Fix ILTT sick leave day counting and SZV day-3 reminder",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "ILTT",
+      "created": "2026-05-19T01:49:20Z",
+      "updated": "2026-05-19T01:49:20Z",
+      "started_at": "2026-05-19T01:49:20Z"
     }
   ]
 }
