@@ -3637,13 +3637,15 @@
       "id": "make-sxm-cams-grid-fit-all-cameras-on-screen",
       "title": "Make SXM cams grid fit all cameras on screen",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T16:30:59Z",
-      "updated": "2026-05-19T16:30:59Z",
-      "started_at": "2026-05-19T16:30:59Z"
+      "updated": "2026-05-19T16:34:28Z",
+      "started_at": "2026-05-19T16:30:59Z",
+      "completed_at": "2026-05-19T16:34:28Z",
+      "proof": "commit a5efd4a; live Playwright check: 13 grid items fit viewport, 3x5 at 1440x1000, no page overflow, 8 YouTube iframes loaded, 5 HLS started"
     }
   ]
 }
