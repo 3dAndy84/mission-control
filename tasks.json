@@ -3744,6 +3744,18 @@
       "started_at": "2026-05-19T19:05:44Z",
       "completed_at": "2026-05-19T19:06:23Z",
       "proof": "--proof"
+    },
+    {
+      "id": "replace-black-liveincam-iframes-with-first-party-p",
+      "title": "Replace black LiveinCam iframes with first-party player",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T19:13:31Z",
+      "updated": "2026-05-19T19:13:31Z",
+      "started_at": "2026-05-19T19:13:31Z"
     }
   ]
 }
