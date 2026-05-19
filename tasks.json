@@ -3532,6 +3532,18 @@
       "started_at": "2026-05-19T14:58:15Z",
       "completed_at": "2026-05-19T14:59:45Z",
       "proof": "Validated trading-command-center recent Polymarket changes: py_compile OK; unittest 53/53 OK; mock scanner/edge smoke OK; live read-only Gamma+CLOB smoke OK with no candidate signals; noted reports/polymarket-paper-latest.md absent while ledger exists."
+    },
+    {
+      "id": "fix-polymarket-paper-latest-report-output",
+      "title": "Fix Polymarket paper latest report output",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "codex",
+      "project": "ops",
+      "created": "2026-05-19T15:03:23Z",
+      "updated": "2026-05-19T15:03:23Z",
+      "started_at": "2026-05-19T15:03:23Z"
     }
   ]
 }
