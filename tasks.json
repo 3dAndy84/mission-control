@@ -3920,6 +3920,18 @@
       "created": "2026-05-19T23:43:37Z",
       "updated": "2026-05-19T23:45:02Z",
       "started_at": "2026-05-19T23:43:37Z"
+    },
+    {
+      "id": "deploy-updated-automatexm-website-after-auth",
+      "title": "Deploy updated AutomateXM website after auth",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-05-19T23:46:09Z",
+      "updated": "2026-05-19T23:46:09Z",
+      "started_at": "2026-05-19T23:46:09Z"
     }
   ]
 }
