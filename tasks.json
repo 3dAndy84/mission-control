@@ -3791,13 +3791,15 @@
       "id": "tighten-automatexm-website-copy-and-contact-email",
       "title": "Tighten AutomateXM website copy and contact email",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "AutomateXM",
       "created": "2026-05-19T22:44:17Z",
-      "updated": "2026-05-19T22:44:17Z",
-      "started_at": "2026-05-19T22:44:17Z"
+      "updated": "2026-05-19T22:47:09Z",
+      "started_at": "2026-05-19T22:44:17Z",
+      "completed_at": "2026-05-19T22:47:09Z",
+      "proof": "Edited index/work/about/sales-onepager/chat-widget: copy reduced by 12 net lines, info@automatexm.com standardized, one-pager CTA aligned to email, widget promise softened. Proof: node automatexm/chat-widget.test.js passed; Playwright mobile checks show scrollWidth==clientWidth for index/work/about and no broken images; screenshots rendered."
     },
     {
       "id": "add-ui-color-discipline-skill-guidance",
