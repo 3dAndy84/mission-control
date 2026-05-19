@@ -3277,13 +3277,15 @@
       "id": "de-template-case-screening-ui",
       "title": "De-template case screening UI",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-19T00:54:45Z",
-      "updated": "2026-05-19T00:54:45Z",
-      "started_at": "2026-05-19T00:54:45Z"
+      "updated": "2026-05-19T00:57:58Z",
+      "started_at": "2026-05-19T00:54:45Z",
+      "completed_at": "2026-05-19T00:57:58Z",
+      "proof": "Pushed commit 839dc3c and rebuilt case-screening Docker app. Proof: node --check passed, npm test passed 74/74, npm audit found 0 vulnerabilities, container check gradients=false bigShadow=false pill=false dashboard=true caseHero=true, /login returns HTTP 200."
     }
   ]
 }
