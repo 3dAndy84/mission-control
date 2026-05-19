@@ -3880,6 +3880,18 @@
       "created": "2026-05-19T23:17:09Z",
       "updated": "2026-05-19T23:20:01Z",
       "started_at": "2026-05-19T23:17:09Z"
+    },
+    {
+      "id": "diagnose-automate-website-stale-cloudflare-content",
+      "title": "Diagnose Automate website stale Cloudflare content",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T23:27:52Z",
+      "updated": "2026-05-19T23:27:52Z",
+      "started_at": "2026-05-19T23:27:52Z"
     }
   ]
 }
