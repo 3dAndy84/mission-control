@@ -3443,13 +3443,15 @@
       "id": "move-eligibility-checks-after-start-report",
       "title": "Move eligibility checks after start report",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T13:04:13Z",
-      "updated": "2026-05-19T13:04:13Z",
-      "started_at": "2026-05-19T13:04:13Z"
+      "updated": "2026-05-19T13:05:50Z",
+      "started_at": "2026-05-19T13:04:13Z",
+      "completed_at": "2026-05-19T13:05:50Z",
+      "proof": "--proof"
     }
   ]
 }
