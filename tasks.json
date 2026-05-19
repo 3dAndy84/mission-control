@@ -3497,13 +3497,15 @@
       "id": "enable-tokenjuice-and-clawpatch",
       "title": "Enable tokenjuice and clawpatch",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "ops",
       "project": "ops",
       "created": "2026-05-19T14:28:45Z",
-      "updated": "2026-05-19T14:28:45Z",
-      "started_at": "2026-05-19T14:28:45Z"
+      "updated": "2026-05-19T15:07:19Z",
+      "started_at": "2026-05-19T14:28:45Z",
+      "completed_at": "2026-05-19T15:07:19Z",
+      "proof": "tokenjuice config enabled; clawpatch upgraded to 0.3.0; verification: openclaw plugins list shows tokenjuice enabled"
     },
     {
       "id": "build-polymarket-clob-enrichment-and-category-pape",
