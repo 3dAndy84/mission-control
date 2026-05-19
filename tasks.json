@@ -3471,13 +3471,15 @@
       "id": "align-online-report-categories-with-netherlands-mo",
       "title": "Align online report categories with Netherlands model",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T13:31:35Z",
-      "updated": "2026-05-19T13:31:35Z",
-      "started_at": "2026-05-19T13:31:35Z"
+      "updated": "2026-05-19T13:33:30Z",
+      "started_at": "2026-05-19T13:31:35Z",
+      "completed_at": "2026-05-19T13:33:30Z",
+      "proof": "--proof"
     }
   ]
 }
