@@ -3249,13 +3249,15 @@
       "id": "make-police-form-progress-bar-connected-sticky",
       "title": "make-police-form-progress-bar-connected-sticky",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T00:27:47Z",
-      "updated": "2026-05-19T00:27:47Z",
-      "started_at": "2026-05-19T00:27:47Z"
+      "updated": "2026-05-19T00:31:19Z",
+      "started_at": "2026-05-19T00:27:47Z",
+      "completed_at": "2026-05-19T00:31:19Z",
+      "proof": "Commit 25559c7; deployed dpl_G47nktQXXhri1ZgdBNFLGa6Hpnzx to https://police-complaint-portal.vercel.app; npm run check passed; live Playwright verified sticky connected progress bar at y=0 after role selection on desktop/mobile and no horizontal overflow."
     }
   ]
 }
