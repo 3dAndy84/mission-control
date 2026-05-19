@@ -3733,13 +3733,15 @@
       "id": "update-dutch-side-incident-question",
       "title": "Update Dutch side incident question",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T19:05:44Z",
-      "updated": "2026-05-19T19:05:44Z",
-      "started_at": "2026-05-19T19:05:44Z"
+      "updated": "2026-05-19T19:06:23Z",
+      "started_at": "2026-05-19T19:05:44Z",
+      "completed_at": "2026-05-19T19:06:23Z",
+      "proof": "--proof"
     }
   ]
 }
