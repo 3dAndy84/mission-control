@@ -3216,6 +3216,18 @@
       "started_at": "2026-05-18T23:48:09Z",
       "completed_at": "2026-05-18T23:51:28Z",
       "proof": "Reworked visual shell to feel more like an official KPSM public-service form: official masthead, KPSM service metadata, flatter form surfaces, less rounded/shadowed styling, legal/reference notes, and official footer; kept form behavior intact; npm run check passed; local desktop/mobile render checks passed; local and live browser form flows passed; deployed dpl_EGeEv7jjbHo8hM9d6EmFcwLBMR6Q to https://police-complaint-portal.vercel.app; commit f33be00."
+    },
+    {
+      "id": "apply-kpsm-facebook-colors-and-crest",
+      "title": "apply-kpsm-facebook-colors-and-crest",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T00:03:15Z",
+      "updated": "2026-05-19T00:03:15Z",
+      "started_at": "2026-05-19T00:03:15Z"
     }
   ]
 }
