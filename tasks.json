@@ -3452,6 +3452,18 @@
       "started_at": "2026-05-19T13:04:13Z",
       "completed_at": "2026-05-19T13:05:50Z",
       "proof": "--proof"
+    },
+    {
+      "id": "move-suitable-openai-cron-jobs-to-gpt54-mini",
+      "title": "Move suitable OpenAI cron jobs to gpt54-mini",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-19T13:15:38Z",
+      "updated": "2026-05-19T13:15:38Z",
+      "started_at": "2026-05-19T13:15:38Z"
     }
   ]
 }
