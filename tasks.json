@@ -3422,6 +3422,18 @@
       "started_at": "2026-05-19T12:51:26Z",
       "completed_at": "2026-05-19T12:52:20Z",
       "proof": "Commit 6ebb704; deployed dpl_Ry3us3VS5fVf1WSbP9HQi49Dwkx2 to https://police-complaint-portal.vercel.app; npm run check passed; live curl verified KPSM review wording and incident question wording."
+    },
+    {
+      "id": "update-kpsm-form-requirement-wording",
+      "title": "Update KPSM form requirement wording",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T12:55:58Z",
+      "updated": "2026-05-19T12:55:58Z",
+      "started_at": "2026-05-19T12:55:58Z"
     }
   ]
 }
