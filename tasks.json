@@ -3763,13 +3763,15 @@
       "id": "design-pass-on-case-screening-app-ui",
       "title": "Design pass on case screening app UI",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T20:46:38Z",
-      "updated": "2026-05-19T20:46:38Z",
-      "started_at": "2026-05-19T20:46:38Z"
+      "updated": "2026-05-19T20:53:39Z",
+      "started_at": "2026-05-19T20:46:38Z",
+      "completed_at": "2026-05-19T20:53:39Z",
+      "proof": "Updated case-screening-app/src/server.js CSS skin; npm test passes 75/75; rebuilt Docker app/reverse-proxy; Playwright screenshot checked login, cases, and case detail pages."
     }
   ]
 }
