@@ -3609,13 +3609,15 @@
       "id": "make-sxm-cams-youtube-grid-videos-play-live-with-s",
       "title": "Make SXM cams YouTube grid videos play live with safer loading",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T16:16:36Z",
-      "updated": "2026-05-19T16:16:36Z",
-      "started_at": "2026-05-19T16:16:36Z"
+      "updated": "2026-05-19T16:18:22Z",
+      "started_at": "2026-05-19T16:16:36Z",
+      "completed_at": "2026-05-19T16:18:22Z",
+      "proof": "commit 1c471ad; live Playwright check: 13 grid items, 8/8 YouTube grid iframes loaded, 5 HLS videos playing"
     }
   ]
 }
