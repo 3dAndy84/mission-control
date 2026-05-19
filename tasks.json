@@ -3509,13 +3509,15 @@
       "id": "build-polymarket-clob-enrichment-and-category-pape",
       "title": "Build Polymarket CLOB enrichment and category paper testing",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T14:46:41Z",
-      "updated": "2026-05-19T14:46:41Z",
-      "started_at": "2026-05-19T14:46:41Z"
+      "updated": "2026-05-19T14:51:29Z",
+      "started_at": "2026-05-19T14:46:41Z",
+      "completed_at": "2026-05-19T14:51:29Z",
+      "proof": "Implemented public CLOB enrichment, category filters, bounded CLOB request cap, docs, and tests. Proof: python3 -m unittest -q test_polymarket_scanner test_polymarket_edge_system test_polymarket_autonomous_bot test_polymarket_execution test_polymarket_weather_bins = OK; py_compile OK; live clob dry runs returned no executable candidates at thresholds."
     }
   ]
 }
