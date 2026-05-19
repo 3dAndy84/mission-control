@@ -3651,13 +3651,15 @@
       "id": "diagnose-sxm-cams-reconnecting-hls-streams",
       "title": "Diagnose SXM cams reconnecting HLS streams",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "sxm-cams",
       "created": "2026-05-19T18:15:32Z",
-      "updated": "2026-05-19T18:15:32Z",
-      "started_at": "2026-05-19T18:15:32Z"
+      "updated": "2026-05-19T18:18:02Z",
+      "started_at": "2026-05-19T18:15:32Z",
+      "completed_at": "2026-05-19T18:18:02Z",
+      "proof": "commit c18e837; diagnosed Beacon Hill and Princess Juliana LiveinCam/Skyline HLS returning HTML instead of M3U8; changed both to proxied LiveinCam iframes; 16s Playwright grid check: 13 items, 10 iframes including both LiveinCam, 3 PTZ HLS videos playing, 0 HLS errors/reconnect overlays"
     }
   ]
 }
