@@ -3798,6 +3798,18 @@
       "created": "2026-05-19T22:44:17Z",
       "updated": "2026-05-19T22:44:17Z",
       "started_at": "2026-05-19T22:44:17Z"
+    },
+    {
+      "id": "add-ui-color-discipline-skill-guidance",
+      "title": "Add UI color discipline skill guidance",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "skills",
+      "created": "2026-05-19T22:45:39Z",
+      "updated": "2026-05-19T22:45:39Z",
+      "started_at": "2026-05-19T22:45:39Z"
     }
   ]
 }
