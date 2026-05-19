@@ -3368,6 +3368,18 @@
       "started_at": "2026-05-19T12:10:27Z",
       "completed_at": "2026-05-19T12:13:06Z",
       "proof": "Commit 98321e9; deployed dpl_7UH9rFvAnUCRfBwmzgjzKpaYhhCB to https://police-complaint-portal.vercel.app; npm run check passed; live curl verified required eligibility copy; live Playwright verified no mobile overflow, under-18 blocks review, invalid email blocks review, valid email enables review."
+    },
+    {
+      "id": "simplify-preflight-two-column-copy",
+      "title": "simplify-preflight-two-column-copy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T12:25:11Z",
+      "updated": "2026-05-19T12:25:11Z",
+      "started_at": "2026-05-19T12:25:11Z"
     }
   ]
 }
