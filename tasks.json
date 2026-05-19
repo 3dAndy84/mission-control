@@ -3719,13 +3719,15 @@
       "id": "remove-preflight-helper-text",
       "title": "Remove preflight helper text",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T19:01:58Z",
-      "updated": "2026-05-19T19:01:58Z",
-      "started_at": "2026-05-19T19:01:58Z"
+      "updated": "2026-05-19T19:02:40Z",
+      "started_at": "2026-05-19T19:01:58Z",
+      "completed_at": "2026-05-19T19:02:40Z",
+      "proof": "--proof"
     }
   ]
 }
