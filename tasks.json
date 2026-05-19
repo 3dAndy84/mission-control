@@ -3819,13 +3819,15 @@
       "id": "reduce-case-screening-color-noise",
       "title": "Reduce case screening color noise",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-19T22:48:33Z",
-      "updated": "2026-05-19T22:48:33Z",
-      "started_at": "2026-05-19T22:48:33Z"
+      "updated": "2026-05-19T22:50:27Z",
+      "started_at": "2026-05-19T22:48:33Z",
+      "completed_at": "2026-05-19T22:50:27Z",
+      "proof": "Pushed commit d1a9165 and rebuilt Docker app. Proof: node --check passed, npm test passed 76/76, npm audit found 0 vulnerabilities, container skin check hasSkin=true neutralStatuses=true noPurple=true noGreenBlueStatus=true, /login returns HTTP 200."
     }
   ]
 }
