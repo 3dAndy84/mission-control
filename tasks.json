@@ -3263,13 +3263,15 @@
       "id": "run-clawpatch-on-openclaw-setup",
       "title": "Run clawpatch on OpenClaw setup",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "codex",
       "project": "openclaw",
       "created": "2026-05-19T00:43:34Z",
-      "updated": "2026-05-19T00:43:34Z",
-      "started_at": "2026-05-19T00:43:34Z"
+      "updated": "2026-05-19T00:45:38Z",
+      "started_at": "2026-05-19T00:43:34Z",
+      "completed_at": "2026-05-19T00:45:38Z",
+      "proof": "clawpatch root=/home/clawd/.openclaw run=20260519T004503-52cda4 reviewed=0 findings=0; openclaw config validate valid=true; openclaw status gateway reachable/running"
     }
   ]
 }
