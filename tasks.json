@@ -3660,6 +3660,18 @@
       "started_at": "2026-05-19T18:15:32Z",
       "completed_at": "2026-05-19T18:18:02Z",
       "proof": "commit c18e837; diagnosed Beacon Hill and Princess Juliana LiveinCam/Skyline HLS returning HTML instead of M3U8; changed both to proxied LiveinCam iframes; 16s Playwright grid check: 13 items, 10 iframes including both LiveinCam, 3 PTZ HLS videos playing, 0 HLS errors/reconnect overlays"
+    },
+    {
+      "id": "clean-sxm-liveincam-fallback-overlays",
+      "title": "Clean SXM LiveinCam fallback overlays",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T18:20:38Z",
+      "updated": "2026-05-19T18:20:38Z",
+      "started_at": "2026-05-19T18:20:38Z"
     }
   ]
 }
