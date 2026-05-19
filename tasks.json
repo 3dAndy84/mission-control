@@ -3702,6 +3702,18 @@
       "started_at": "2026-05-19T18:57:53Z",
       "completed_at": "2026-05-19T18:58:41Z",
       "proof": "--proof"
+    },
+    {
+      "id": "fix-black-liveincam-screens-in-sxm-cams",
+      "title": "Fix black LiveinCam screens in SXM cams",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T19:00:22Z",
+      "updated": "2026-05-19T19:00:22Z",
+      "started_at": "2026-05-19T19:00:22Z"
     }
   ]
 }
