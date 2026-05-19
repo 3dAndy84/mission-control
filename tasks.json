@@ -3567,13 +3567,15 @@
       "id": "make-polymarket-bot-practical-to-use",
       "title": "Make Polymarket bot practical to use",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T16:06:00Z",
-      "updated": "2026-05-19T16:06:00Z",
-      "started_at": "2026-05-19T16:06:00Z"
+      "updated": "2026-05-19T16:08:29Z",
+      "started_at": "2026-05-19T16:06:00Z",
+      "completed_at": "2026-05-19T16:08:29Z",
+      "proof": "Added /home/clawd/workspace/bin/polybot and polymarket_brief.py one-command daily brief. Proof: ./bin/polybot --limit 30 --event-limit 10 --max-clob-requests 5 --no-write works; python3 -m unittest -q test_polymarket_brief test_polymarket_scanner test_polymarket_edge_system test_polymarket_autonomous_bot test_polymarket_execution test_polymarket_weather_bins = 147 tests OK."
     },
     {
       "id": "review-and-structurally-fix-sxm-cams-app-broken-ca",
