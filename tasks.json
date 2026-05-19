@@ -3604,6 +3604,18 @@
       "started_at": "2026-05-19T16:13:36Z",
       "completed_at": "2026-05-19T16:15:38Z",
       "proof": "Ran /home/clawd/workspace/bin/polybot live read-only. It refreshed reports/polymarket-brief-latest.md and state/polymarket-brief-latest.json. Result: no useful candidates; do nothing. Sports had one watch-only candidate: 2026 FIFA World Cup Winner, score 49.1/watch, not execution-ready. py_compile OK; unittest bot+brief+scanner 66/66 OK."
+    },
+    {
+      "id": "make-sxm-cams-youtube-grid-videos-play-live-with-s",
+      "title": "Make SXM cams YouTube grid videos play live with safer loading",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T16:16:36Z",
+      "updated": "2026-05-19T16:16:36Z",
+      "started_at": "2026-05-19T16:16:36Z"
     }
   ]
 }
