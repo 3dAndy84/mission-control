@@ -3805,13 +3805,15 @@
       "id": "add-ui-color-discipline-skill-guidance",
       "title": "Add UI color discipline skill guidance",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "skills",
       "created": "2026-05-19T22:45:39Z",
-      "updated": "2026-05-19T22:45:39Z",
-      "started_at": "2026-05-19T22:45:39Z"
+      "updated": "2026-05-19T22:47:28Z",
+      "started_at": "2026-05-19T22:45:39Z",
+      "completed_at": "2026-05-19T22:47:28Z",
+      "proof": "Added color-discipline reference to frontend-humanizer and committed in /home/clawd/.agents as e13c1c7. Proof: staged diff was limited to two trigger lines plus new references/color-discipline.md; unrelated pre-existing frontend-humanizer SKILL.md edits remain unstaged."
     }
   ]
 }
