@@ -3457,13 +3457,15 @@
       "id": "move-suitable-openai-cron-jobs-to-gpt54-mini",
       "title": "Move suitable OpenAI cron jobs to gpt54-mini",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-19T13:15:38Z",
-      "updated": "2026-05-19T13:15:38Z",
-      "started_at": "2026-05-19T13:15:38Z"
+      "updated": "2026-05-19T13:17:07Z",
+      "started_at": "2026-05-19T13:15:38Z",
+      "completed_at": "2026-05-19T13:17:07Z",
+      "proof": "All enabled agentTurn cron jobs now show model gpt54-mini in openclaw cron list; former cron-minimax jobs moved to infra, Polymarket stays ops; cron scheduler status enabled with 13 jobs"
     }
   ]
 }
