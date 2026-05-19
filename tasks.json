@@ -3714,6 +3714,18 @@
       "created": "2026-05-19T19:00:22Z",
       "updated": "2026-05-19T19:00:22Z",
       "started_at": "2026-05-19T19:00:22Z"
+    },
+    {
+      "id": "remove-preflight-helper-text",
+      "title": "Remove preflight helper text",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T19:01:58Z",
+      "updated": "2026-05-19T19:01:58Z",
+      "started_at": "2026-05-19T19:01:58Z"
     }
   ]
 }
