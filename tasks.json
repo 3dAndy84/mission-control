@@ -3466,6 +3466,18 @@
       "started_at": "2026-05-19T13:15:38Z",
       "completed_at": "2026-05-19T13:17:07Z",
       "proof": "All enabled agentTurn cron jobs now show model gpt54-mini in openclaw cron list; former cron-minimax jobs moved to infra, Polymarket stays ops; cron scheduler status enabled with 13 jobs"
+    },
+    {
+      "id": "align-online-report-categories-with-netherlands-mo",
+      "title": "Align online report categories with Netherlands model",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T13:31:35Z",
+      "updated": "2026-05-19T13:31:35Z",
+      "started_at": "2026-05-19T13:31:35Z"
     }
   ]
 }
