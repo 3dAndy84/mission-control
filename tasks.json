@@ -3504,6 +3504,18 @@
       "created": "2026-05-19T14:28:45Z",
       "updated": "2026-05-19T14:28:45Z",
       "started_at": "2026-05-19T14:28:45Z"
+    },
+    {
+      "id": "build-polymarket-clob-enrichment-and-category-pape",
+      "title": "Build Polymarket CLOB enrichment and category paper testing",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T14:46:41Z",
+      "updated": "2026-05-19T14:46:41Z",
+      "started_at": "2026-05-19T14:46:41Z"
     }
   ]
 }
