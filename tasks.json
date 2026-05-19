@@ -3305,13 +3305,15 @@
       "id": "allow-personnel-department-case-visibility",
       "title": "Allow personnel department case visibility",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-19T01:39:53Z",
-      "updated": "2026-05-19T01:39:53Z",
-      "started_at": "2026-05-19T01:39:53Z"
+      "updated": "2026-05-19T01:41:45Z",
+      "started_at": "2026-05-19T01:39:53Z",
+      "completed_at": "2026-05-19T01:41:45Z",
+      "proof": "Pushed commit 7824313 and rebuilt Docker app. Proof: node --check passed, npm test passed 75/75, npm audit found 0 vulnerabilities, container caseListScopeWhere investigator listHasDept=true listHasHandler=false sameDeptAccess=true otherDeptAccess=false, /login returns HTTP 200."
     }
   ]
 }
