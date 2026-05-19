@@ -3387,13 +3387,15 @@
       "id": "update-preflight-id-upload-and-checkbox-copy",
       "title": "update-preflight-id-upload-and-checkbox-copy",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T12:43:04Z",
-      "updated": "2026-05-19T12:43:04Z",
-      "started_at": "2026-05-19T12:43:04Z"
+      "updated": "2026-05-19T12:43:58Z",
+      "started_at": "2026-05-19T12:43:04Z",
+      "completed_at": "2026-05-19T12:43:58Z",
+      "proof": "Commit 2a8f13d; deployed dpl_EHtsDkXcjqmyrS2UUJfYZDdJ6L4X to https://police-complaint-portal.vercel.app; npm run check passed; live curl verified ID/passport upload requirement and checkbox false-report copy."
     }
   ]
 }
