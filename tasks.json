@@ -3847,13 +3847,15 @@
       "id": "simplify-automatexm-website-text-density",
       "title": "Simplify AutomateXM website text density",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "AutomateXM",
       "created": "2026-05-19T22:57:16Z",
-      "updated": "2026-05-19T22:57:16Z",
-      "started_at": "2026-05-19T22:57:16Z"
+      "updated": "2026-05-19T23:00:15Z",
+      "started_at": "2026-05-19T22:57:16Z",
+      "completed_at": "2026-05-19T23:00:15Z",
+      "proof": "Simplified AutomateXM site further: homepage cut to 4 sections and removed duplicate homepage proof/case-study sections; net diff 72 insertions/165 deletions across site files. Proof: node automatexm/chat-widget.test.js passed; Playwright mobile checks scrollWidth==clientWidth for index/work/about, no broken images, no jurandy email; fresh screenshots rendered."
     }
   ]
 }
