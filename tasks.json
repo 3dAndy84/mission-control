@@ -3354,6 +3354,18 @@
       "started_at": "2026-05-19T11:55:22Z",
       "completed_at": "2026-05-19T12:02:13Z",
       "proof": "Commit 1da9391; deployed dpl_4Tw9t5YWfkD5SLmu1yxMUvKyi6hY to https://police-complaint-portal.vercel.app; npm run check passed; local and live Playwright verified pre-start guidance visible first, report workflow hidden until false-report acknowledgement is checked, Start opens role selection, and no mobile overflow."
+    },
+    {
+      "id": "refine-preflight-requirements-and-report-types",
+      "title": "refine-preflight-requirements-and-report-types",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T12:10:27Z",
+      "updated": "2026-05-19T12:10:27Z",
+      "started_at": "2026-05-19T12:10:27Z"
     }
   ]
 }
