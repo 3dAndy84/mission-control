@@ -3574,6 +3574,18 @@
       "created": "2026-05-19T16:06:00Z",
       "updated": "2026-05-19T16:06:00Z",
       "started_at": "2026-05-19T16:06:00Z"
+    },
+    {
+      "id": "review-and-structurally-fix-sxm-cams-app-broken-ca",
+      "title": "Review and structurally fix SXM cams app broken camera embeds",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "sxm-cams",
+      "created": "2026-05-19T16:08:02Z",
+      "updated": "2026-05-19T16:08:02Z",
+      "started_at": "2026-05-19T16:08:02Z"
     }
   ]
 }
