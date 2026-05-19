@@ -3291,13 +3291,15 @@
       "id": "fix-investigator-dashboard-assigned-tasks",
       "title": "Fix investigator dashboard assigned tasks",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-19T01:29:03Z",
-      "updated": "2026-05-19T01:29:03Z",
-      "started_at": "2026-05-19T01:29:03Z"
+      "updated": "2026-05-19T01:32:00Z",
+      "started_at": "2026-05-19T01:29:03Z",
+      "completed_at": "2026-05-19T01:32:00Z",
+      "proof": "Pushed commit 2991840 and rebuilt Docker app. Proof: node --check passed, npm test passed 75/75, npm audit found 0 vulnerabilities, container dashboardTaskScopeWhere investigator hasHandler=false hasEmbargo=true params=0, /login returns HTTP 200."
     }
   ]
 }
