@@ -3319,13 +3319,15 @@
       "id": "fix-iltt-sick-leave-day-counting-and-szv-day-3-rem",
       "title": "Fix ILTT sick leave day counting and SZV day-3 reminder",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "ILTT",
       "created": "2026-05-19T01:49:20Z",
-      "updated": "2026-05-19T01:49:20Z",
-      "started_at": "2026-05-19T01:49:20Z"
+      "updated": "2026-05-19T01:55:29Z",
+      "started_at": "2026-05-19T01:49:20Z",
+      "completed_at": "2026-05-19T01:55:29Z",
+      "proof": "Production n8n workflow YzVRsdXdCC7EJ64U updated: recovery day excluded from sick-day report; day-3 SZV reminder branch added; live export verified active=true versionCounter=413."
     }
   ]
 }
