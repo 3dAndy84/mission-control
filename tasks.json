@@ -3480,6 +3480,18 @@
       "started_at": "2026-05-19T13:31:35Z",
       "completed_at": "2026-05-19T13:33:30Z",
       "proof": "--proof"
+    },
+    {
+      "id": "fix-polymarket-scanner-cron-missing-exec-tool",
+      "title": "Fix Polymarket scanner cron missing exec tool",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-19T14:28:20Z",
+      "updated": "2026-05-19T14:28:20Z",
+      "started_at": "2026-05-19T14:28:20Z"
     }
   ]
 }
