@@ -3221,13 +3221,15 @@
       "id": "apply-kpsm-facebook-colors-and-crest",
       "title": "apply-kpsm-facebook-colors-and-crest",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T00:03:15Z",
-      "updated": "2026-05-19T00:03:15Z",
-      "started_at": "2026-05-19T00:03:15Z"
+      "updated": "2026-05-19T00:07:09Z",
+      "started_at": "2026-05-19T00:03:15Z",
+      "completed_at": "2026-05-19T00:07:09Z",
+      "proof": "Commit fe7ea17; deployed dpl_2cMREMsJCtq8NhyHvCrTodry4owr to https://police-complaint-portal.vercel.app; npm run check passed; local and live Playwright checks confirmed crest loads and no mobile overflow; live curl verified crest asset 200 image/png."
     }
   ]
 }
