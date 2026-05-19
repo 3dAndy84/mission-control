@@ -3373,13 +3373,15 @@
       "id": "simplify-preflight-two-column-copy",
       "title": "simplify-preflight-two-column-copy",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T12:25:11Z",
-      "updated": "2026-05-19T12:25:11Z",
-      "started_at": "2026-05-19T12:25:11Z"
+      "updated": "2026-05-19T12:27:18Z",
+      "started_at": "2026-05-19T12:25:11Z",
+      "completed_at": "2026-05-19T12:27:18Z",
+      "proof": "Commit c5be7f1; deployed dpl_4T2ddAjzXbBWTrMHdsb3maKMhsU9 to https://police-complaint-portal.vercel.app; npm run check passed; live curl verified requested two headings and required bullets; live Playwright verified no mobile overflow and removed 'Have this ready' plus emergency preflight note."
     }
   ]
 }
