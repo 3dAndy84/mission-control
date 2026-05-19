@@ -3272,6 +3272,18 @@
       "started_at": "2026-05-19T00:43:34Z",
       "completed_at": "2026-05-19T00:45:38Z",
       "proof": "clawpatch root=/home/clawd/.openclaw run=20260519T004503-52cda4 reviewed=0 findings=0; openclaw config validate valid=true; openclaw status gateway reachable/running"
+    },
+    {
+      "id": "de-template-case-screening-ui",
+      "title": "De-template case screening UI",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-19T00:54:45Z",
+      "updated": "2026-05-19T00:54:45Z",
+      "started_at": "2026-05-19T00:54:45Z"
     }
   ]
 }
