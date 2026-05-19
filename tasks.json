@@ -3328,6 +3328,18 @@
       "started_at": "2026-05-19T01:49:20Z",
       "completed_at": "2026-05-19T01:55:29Z",
       "proof": "Production n8n workflow YzVRsdXdCC7EJ64U updated: recovery day excluded from sick-day report; day-3 SZV reminder branch added; live export verified active=true versionCounter=413."
+    },
+    {
+      "id": "fix-polymarket-report-inspection-failures",
+      "title": "Fix Polymarket report inspection failures",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-19T10:23:49Z",
+      "updated": "2026-05-19T10:23:49Z",
+      "started_at": "2026-05-19T10:23:49Z"
     }
   ]
 }
