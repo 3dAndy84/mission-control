@@ -3523,13 +3523,15 @@
       "id": "test-recent-changes-in-trading-command-center",
       "title": "Test recent changes in trading-command-center",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-19T14:58:15Z",
-      "updated": "2026-05-19T14:58:15Z",
-      "started_at": "2026-05-19T14:58:15Z"
+      "updated": "2026-05-19T14:59:45Z",
+      "started_at": "2026-05-19T14:58:15Z",
+      "completed_at": "2026-05-19T14:59:45Z",
+      "proof": "Validated trading-command-center recent Polymarket changes: py_compile OK; unittest 53/53 OK; mock scanner/edge smoke OK; live read-only Gamma+CLOB smoke OK with no candidate signals; noted reports/polymarket-paper-latest.md absent while ledger exists."
     }
   ]
 }
