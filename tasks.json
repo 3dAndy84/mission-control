@@ -4021,13 +4021,15 @@
       "id": "build-case-screening-strafbare-feiten-autocomplete",
       "title": "Build case screening strafbare feiten autocomplete and priority mapping",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "case-screening",
       "created": "2026-05-20T14:15:12Z",
-      "updated": "2026-05-20T14:15:12Z",
-      "started_at": "2026-05-20T14:15:12Z"
+      "updated": "2026-05-20T14:20:04Z",
+      "started_at": "2026-05-20T14:15:12Z",
+      "completed_at": "2026-05-20T14:20:04Z",
+      "proof": "commit ae30eb3; npm test 83/83; ship-check exit 0 with tests passed"
     }
   ]
 }
