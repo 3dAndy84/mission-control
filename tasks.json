@@ -4133,13 +4133,15 @@
       "id": "fix-police-report-step-scroll-position",
       "title": "fix-police-report-step-scroll-position",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-20T16:11:36Z",
-      "updated": "2026-05-20T16:11:36Z",
-      "started_at": "2026-05-20T16:11:36Z"
+      "updated": "2026-05-20T16:12:53Z",
+      "started_at": "2026-05-20T16:11:36Z",
+      "completed_at": "2026-05-20T16:12:53Z",
+      "proof": "commit 0306bb2; tests: npm run check; preview rebuilt and tunnel verified /src/app.js contains scrollToWorkflowStart"
     }
   ]
 }
