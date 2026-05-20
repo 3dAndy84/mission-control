@@ -3932,6 +3932,18 @@
       "created": "2026-05-19T23:46:09Z",
       "updated": "2026-05-19T23:48:40Z",
       "started_at": "2026-05-19T23:46:09Z"
+    },
+    {
+      "id": "redeploy-automatexm-latest-pushed-changes",
+      "title": "redeploy AutomateXM latest pushed changes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-20T00:06:04Z",
+      "updated": "2026-05-20T00:06:04Z",
+      "started_at": "2026-05-20T00:06:04Z"
     }
   ]
 }
