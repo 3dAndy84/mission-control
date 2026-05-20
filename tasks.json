@@ -4170,6 +4170,18 @@
       "started_at": "2026-05-20T22:54:54Z",
       "completed_at": "2026-05-20T23:00:33Z",
       "proof": "Implemented dashboard zaaknotificaties and rebuilt Docker app. Proof: node --check passed, npm test passed 86/86, npm audit found 0 vulnerabilities, git diff --check passed, container source hasHelper=true hasCaseNotifications=true hasDashboardBlock=true hasColumns=true, SQL notification query returned 10 rows, /login returns HTTP 200, app/reverse-proxy are up."
+    },
+    {
+      "id": "compact-dashboard-duplicate-sections",
+      "title": "Compact dashboard duplicate sections",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-20T23:08:20Z",
+      "updated": "2026-05-20T23:08:20Z",
+      "started_at": "2026-05-20T23:08:20Z"
     }
   ]
 }
