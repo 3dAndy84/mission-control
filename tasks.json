@@ -4217,13 +4217,15 @@
       "id": "rework-zaakdossier-layout-for-top-dossier-data-and",
       "title": "Rework zaakdossier layout for top dossier data and bounded sections",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-20T23:33:45Z",
-      "updated": "2026-05-20T23:33:45Z",
-      "started_at": "2026-05-20T23:33:45Z"
+      "updated": "2026-05-20T23:37:45Z",
+      "started_at": "2026-05-20T23:33:45Z",
+      "completed_at": "2026-05-20T23:37:45Z",
+      "proof": "Reworked zaakdossier layout so dossiergegevens render first/full-width, work blocks render below in bounded scroll containers, and print/PDF media expands all scroll-limited content. Proof: node --check passed, npm test passed 87/87, npm audit found 0 vulnerabilities, git diff --check passed, container confirms topFirst=true bounded blocks=true printSafe=true, /login returns HTTP 200, app/reverse-proxy are up."
     }
   ]
 }
