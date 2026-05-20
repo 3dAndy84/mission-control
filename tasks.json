@@ -4105,13 +4105,15 @@
       "id": "evaluate-postgresql-stack-reuse-for-police-report-",
       "title": "Evaluate PostgreSQL stack reuse for police report portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "police-complaint-portal",
       "created": "2026-05-20T15:38:09Z",
-      "updated": "2026-05-20T15:38:09Z",
-      "started_at": "2026-05-20T15:38:09Z"
+      "updated": "2026-05-20T15:39:07Z",
+      "started_at": "2026-05-20T15:38:09Z",
+      "completed_at": "2026-05-20T15:39:07Z",
+      "proof": "Reviewed case-screening stack: Node/Express, PostgreSQL 16, Docker Compose, Nginx, PgStore sessions, Helmet, CSRF, multer uploads, audit_events, backup container. Recommendation: reuse stack with separate public intake schema/service."
     }
   ]
 }
