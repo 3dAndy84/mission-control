@@ -4128,6 +4128,18 @@
       "started_at": "2026-05-20T15:42:42Z",
       "completed_at": "2026-05-20T16:01:39Z",
       "proof": "commit b4e7afb; tests: npm run check; docker compose config; docker build -t police-report-portal-test .; integration: PostgreSQL migration + POST /api/reports created KPSM-2026-CF-000001 with 1 report and 2 attachments; header smoke: CSP, HSTS, X-Frame-Options DENY"
+    },
+    {
+      "id": "fix-police-report-step-scroll-position",
+      "title": "fix-police-report-step-scroll-position",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-20T16:11:36Z",
+      "updated": "2026-05-20T16:11:36Z",
+      "started_at": "2026-05-20T16:11:36Z"
     }
   ]
 }
