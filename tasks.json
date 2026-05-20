@@ -4049,13 +4049,15 @@
       "id": "build-case-screening-actions-phase-3",
       "title": "build client-ready case action phase 3 reminders and final UI",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-20T14:45:37Z",
-      "updated": "2026-05-20T14:45:37Z",
-      "started_at": "2026-05-20T14:45:37Z"
+      "updated": "2026-05-20T14:51:11Z",
+      "started_at": "2026-05-20T14:45:37Z",
+      "completed_at": "2026-05-20T14:51:11Z",
+      "proof": "Proof: npm test passed 85/85; Docker app rebuilt and restarted; migrate ok; health check http://127.0.0.1:8088/healthz returned 200 ok; git diff --check clean."
     }
   ]
 }
