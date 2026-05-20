@@ -4147,13 +4147,15 @@
       "id": "remove-police-report-header-service-meta",
       "title": "remove-police-report-header-service-meta",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-20T17:18:15Z",
-      "updated": "2026-05-20T17:18:15Z",
-      "started_at": "2026-05-20T17:18:15Z"
+      "updated": "2026-05-20T17:19:29Z",
+      "started_at": "2026-05-20T17:18:15Z",
+      "completed_at": "2026-05-20T17:19:29Z",
+      "proof": "commit f493fc1; tests: npm run check; preview rebuilt; tunnel check confirms no service-meta/header Emergency/Service dt remains"
     }
   ]
 }
