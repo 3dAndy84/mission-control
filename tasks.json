@@ -4156,6 +4156,18 @@
       "started_at": "2026-05-20T17:18:15Z",
       "completed_at": "2026-05-20T17:19:29Z",
       "proof": "commit f493fc1; tests: npm run check; preview rebuilt; tunnel check confirms no service-meta/header Emergency/Service dt remains"
+    },
+    {
+      "id": "show-case-notifications-on-dashboard",
+      "title": "Show case notifications on dashboard",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-20T22:54:54Z",
+      "updated": "2026-05-20T22:54:54Z",
+      "started_at": "2026-05-20T22:54:54Z"
     }
   ]
 }
