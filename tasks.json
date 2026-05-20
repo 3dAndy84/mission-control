@@ -4175,13 +4175,15 @@
       "id": "compact-dashboard-duplicate-sections",
       "title": "Compact dashboard duplicate sections",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-20T23:08:20Z",
-      "updated": "2026-05-20T23:08:20Z",
-      "started_at": "2026-05-20T23:08:20Z"
+      "updated": "2026-05-20T23:11:43Z",
+      "started_at": "2026-05-20T23:08:20Z",
+      "completed_at": "2026-05-20T23:11:43Z",
+      "proof": "Compacted dashboard duplicate sections and rebuilt Docker app. Proof: node --check passed, npm test passed 87/87, npm audit found 0 vulnerabilities, git diff --check passed, container confirms scrollCard=true scrollBody=true noOverdueCard=true noDuplicateNotifStat=true hasAssignedScroll=true hasNotificationScroll=true, /login returns HTTP 200, app/reverse-proxy are up."
     }
   ]
 }
