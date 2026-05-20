@@ -4058,6 +4058,18 @@
       "started_at": "2026-05-20T14:45:37Z",
       "completed_at": "2026-05-20T14:51:11Z",
       "proof": "Proof: npm test passed 85/85; Docker app rebuilt and restarted; migrate ok; health check http://127.0.0.1:8088/healthz returned 200 ok; git diff --check clean."
+    },
+    {
+      "id": "fix-sxm-cams-youtube-bot-verification-playback-fal",
+      "title": "Fix SXM cams YouTube bot-verification playback fallback",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "sxm-cams",
+      "created": "2026-05-20T14:55:48Z",
+      "updated": "2026-05-20T14:55:48Z",
+      "started_at": "2026-05-20T14:55:48Z"
     }
   ]
 }
