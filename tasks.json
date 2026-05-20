@@ -4030,6 +4030,18 @@
       "started_at": "2026-05-20T14:15:12Z",
       "completed_at": "2026-05-20T14:20:04Z",
       "proof": "commit ae30eb3; npm test 83/83; ship-check exit 0 with tests passed"
+    },
+    {
+      "id": "build-case-screening-actions-workflow-phase-1-2",
+      "title": "Build case-screening actions workflow phase 1-2",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "case-screening-app",
+      "created": "2026-05-20T14:23:46Z",
+      "updated": "2026-05-20T14:23:46Z",
+      "started_at": "2026-05-20T14:23:46Z"
     }
   ]
 }
