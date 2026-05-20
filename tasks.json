@@ -4007,13 +4007,15 @@
       "id": "plan-case-screening-task-management-redesign",
       "title": "Plan case-screening task management redesign",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-20T14:09:29Z",
-      "updated": "2026-05-20T14:09:29Z",
-      "started_at": "2026-05-20T14:09:29Z"
+      "updated": "2026-05-20T14:10:16Z",
+      "started_at": "2026-05-20T14:09:29Z",
+      "completed_at": "2026-05-20T14:10:16Z",
+      "proof": "Proof: inspected case_tasks/case_assignments/dashboard/team-tasks implementation and sent redesign plan to Telegram topic 13030 message 14462"
     }
   ]
 }
