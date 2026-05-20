@@ -4016,6 +4016,18 @@
       "started_at": "2026-05-20T14:09:29Z",
       "completed_at": "2026-05-20T14:10:16Z",
       "proof": "Proof: inspected case_tasks/case_assignments/dashboard/team-tasks implementation and sent redesign plan to Telegram topic 13030 message 14462"
+    },
+    {
+      "id": "build-case-screening-strafbare-feiten-autocomplete",
+      "title": "Build case screening strafbare feiten autocomplete and priority mapping",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "case-screening",
+      "created": "2026-05-20T14:15:12Z",
+      "updated": "2026-05-20T14:15:12Z",
+      "started_at": "2026-05-20T14:15:12Z"
     }
   ]
 }
