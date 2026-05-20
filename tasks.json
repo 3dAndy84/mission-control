@@ -3988,6 +3988,18 @@
       "started_at": "2026-05-20T06:00:35Z",
       "completed_at": "2026-05-20T06:00:56Z",
       "proof": "Reviewed memory files, scanned today\\'s LCM conversations, and checked git history; no new mistakes, no archives due, and no memory edits were needed."
+    },
+    {
+      "id": "case-screening-import-sxm-strafbare-feiten-with-pr",
+      "title": "Case screening: import SXM strafbare feiten with priority autocomplete",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "case-screening-app",
+      "created": "2026-05-20T13:59:20Z",
+      "updated": "2026-05-20T13:59:20Z",
+      "started_at": "2026-05-20T13:59:20Z"
     }
   ]
 }
