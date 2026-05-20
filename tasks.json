@@ -4091,13 +4091,15 @@
       "id": "review-online-police-report-app",
       "title": "Review online police report app",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "police-complaint-portal",
       "created": "2026-05-20T15:31:21Z",
-      "updated": "2026-05-20T15:31:21Z",
-      "started_at": "2026-05-20T15:31:21Z"
+      "updated": "2026-05-20T15:33:37Z",
+      "started_at": "2026-05-20T15:31:21Z",
+      "completed_at": "2026-05-20T15:33:37Z",
+      "proof": "Review completed. Evidence: npm run check passed; live submit smoke produced confirmation with zero network requests; ship-check flagged no backend security controls; live header check showed HSTS only, no CSP/frame/referrer policy."
     }
   ]
 }
