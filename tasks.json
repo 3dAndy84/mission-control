@@ -4114,6 +4114,18 @@
       "started_at": "2026-05-20T15:38:09Z",
       "completed_at": "2026-05-20T15:39:07Z",
       "proof": "Reviewed case-screening stack: Node/Express, PostgreSQL 16, Docker Compose, Nginx, PgStore sessions, Helmet, CSRF, multer uploads, audit_events, backup container. Recommendation: reuse stack with separate public intake schema/service."
+    },
+    {
+      "id": "build-postgresql-backed-police-report-portal",
+      "title": "Build PostgreSQL-backed police report portal",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "police-complaint-portal",
+      "created": "2026-05-20T15:42:42Z",
+      "updated": "2026-05-20T15:42:42Z",
+      "started_at": "2026-05-20T15:42:42Z"
     }
   ]
 }
