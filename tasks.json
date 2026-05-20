@@ -4100,6 +4100,18 @@
       "started_at": "2026-05-20T15:31:21Z",
       "completed_at": "2026-05-20T15:33:37Z",
       "proof": "Review completed. Evidence: npm run check passed; live submit smoke produced confirmation with zero network requests; ship-check flagged no backend security controls; live header check showed HSTS only, no CSP/frame/referrer policy."
+    },
+    {
+      "id": "evaluate-postgresql-stack-reuse-for-police-report-",
+      "title": "Evaluate PostgreSQL stack reuse for police report portal",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "police-complaint-portal",
+      "created": "2026-05-20T15:38:09Z",
+      "updated": "2026-05-20T15:38:09Z",
+      "started_at": "2026-05-20T15:38:09Z"
     }
   ]
 }
