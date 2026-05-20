@@ -4072,6 +4072,18 @@
       "started_at": "2026-05-20T14:55:48Z",
       "completed_at": "2026-05-20T14:59:27Z",
       "proof": "commit 1dba7cc; live curl at https://cams.n8n-andy.xyz contains YouTube external fallback and no youtube-nocookie embed path; python static tests pass"
+    },
+    {
+      "id": "add-non-youtube-webcam-source-for-sxm-cams-wall",
+      "title": "Add non-YouTube webcam source for SXM cams wall",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "sxm-cams",
+      "created": "2026-05-20T15:15:22Z",
+      "updated": "2026-05-20T15:15:22Z",
+      "started_at": "2026-05-20T15:15:22Z"
     }
   ]
 }
