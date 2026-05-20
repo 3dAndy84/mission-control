@@ -4142,6 +4142,18 @@
       "started_at": "2026-05-20T16:11:36Z",
       "completed_at": "2026-05-20T16:12:53Z",
       "proof": "commit 0306bb2; tests: npm run check; preview rebuilt and tunnel verified /src/app.js contains scrollToWorkflowStart"
+    },
+    {
+      "id": "remove-police-report-header-service-meta",
+      "title": "remove-police-report-header-service-meta",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-20T17:18:15Z",
+      "updated": "2026-05-20T17:18:15Z",
+      "started_at": "2026-05-20T17:18:15Z"
     }
   ]
 }
