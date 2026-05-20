@@ -4077,13 +4077,15 @@
       "id": "add-non-youtube-webcam-source-for-sxm-cams-wall",
       "title": "Add non-YouTube webcam source for SXM cams wall",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "sxm-cams",
       "created": "2026-05-20T15:15:22Z",
-      "updated": "2026-05-20T15:15:22Z",
-      "started_at": "2026-05-20T15:15:22Z"
+      "updated": "2026-05-20T15:20:36Z",
+      "started_at": "2026-05-20T15:15:22Z",
+      "completed_at": "2026-05-20T15:20:36Z",
+      "proof": "commit 84fcad3; tests: python3 tests/test_sxm_cams_dashboard.py && python3 tests/test_resolve-youtube-cams.py; browser smoke: EarthCam Sint Maarten HLS plays on https://cams.n8n-andy.xyz at 1280x720"
     }
   ]
 }
