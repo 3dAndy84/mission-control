@@ -4212,6 +4212,18 @@
       "started_at": "2026-05-20T23:22:24Z",
       "completed_at": "2026-05-20T23:24:48Z",
       "proof": "Kept one internal dashboard panel scroll and removed nested notification table scroll. Proof: node --check passed, npm test passed 87/87, npm audit found 0 vulnerabilities, git diff --check passed, container confirms internalScroll=true noNestedTableScroll=true noOldScrollClasses=true renamedBucket=true assignedCounters=true, /login returns HTTP 200, app/reverse-proxy are up."
+    },
+    {
+      "id": "rework-zaakdossier-layout-for-top-dossier-data-and",
+      "title": "Rework zaakdossier layout for top dossier data and bounded sections",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-20T23:33:45Z",
+      "updated": "2026-05-20T23:33:45Z",
+      "started_at": "2026-05-20T23:33:45Z"
     }
   ]
 }
