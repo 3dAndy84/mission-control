@@ -4044,6 +4044,18 @@
       "started_at": "2026-05-20T14:23:46Z",
       "completed_at": "2026-05-20T14:34:59Z",
       "proof": "Proof: npm test passed 83/83; git diff --check clean for action workflow files."
+    },
+    {
+      "id": "build-case-screening-actions-phase-3",
+      "title": "build client-ready case action phase 3 reminders and final UI",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "case-screening-app",
+      "created": "2026-05-20T14:45:37Z",
+      "updated": "2026-05-20T14:45:37Z",
+      "started_at": "2026-05-20T14:45:37Z"
     }
   ]
 }
