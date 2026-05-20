@@ -3960,6 +3960,18 @@
       "started_at": "2026-05-20T00:10:51Z",
       "completed_at": "2026-05-20T00:13:40Z",
       "proof": "Updated AutomateXM positioning across index/about/work/onepager to cover AI agents, chatbots, voice agents, automations, workflow systems, docs, dashboards. Committed 6ea0103. Proof: chat-widget test passed; Playwright checks no mobile overflow, no broken images, no stale 'automation intake' phrasing; screenshots rendered."
+    },
+    {
+      "id": "manual-cloudflare-deploy-automatexm",
+      "title": "Manual Cloudflare deploy AutomateXM",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-05-20T00:18:36Z",
+      "updated": "2026-05-20T00:18:36Z",
+      "started_at": "2026-05-20T00:18:36Z"
     }
   ]
 }
