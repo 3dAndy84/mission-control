@@ -3979,13 +3979,15 @@
       "id": "daily-self-eval-cron-2026-05-20",
       "title": "Daily self-eval cron 2026-05-20",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "infra",
       "created": "2026-05-20T06:00:35Z",
-      "updated": "2026-05-20T06:00:35Z",
-      "started_at": "2026-05-20T06:00:35Z"
+      "updated": "2026-05-20T06:00:56Z",
+      "started_at": "2026-05-20T06:00:35Z",
+      "completed_at": "2026-05-20T06:00:56Z",
+      "proof": "Reviewed memory files, scanned today\\'s LCM conversations, and checked git history; no new mistakes, no archives due, and no memory edits were needed."
     }
   ]
 }
