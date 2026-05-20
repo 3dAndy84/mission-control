@@ -4189,13 +4189,15 @@
       "id": "fix-dashboard-action-counters-and-scroll",
       "title": "Fix dashboard action counters and scroll",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-20T23:15:36Z",
-      "updated": "2026-05-20T23:15:36Z",
-      "started_at": "2026-05-20T23:15:36Z"
+      "updated": "2026-05-20T23:18:30Z",
+      "started_at": "2026-05-20T23:15:36Z",
+      "completed_at": "2026-05-20T23:18:30Z",
+      "proof": "Fixed dashboard double-scroll and action counter semantics, then rebuilt Docker app. Proof: node --check passed, npm test passed 87/87, npm audit found 0 vulnerabilities, git diff --check passed, container confirms onePageScroll=true dashboardPanel=true assignedCounters=true renamedBucket=true noOverdueCard=true, /login returns HTTP 200, app/reverse-proxy are up."
     }
   ]
 }
