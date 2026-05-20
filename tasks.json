@@ -3993,13 +3993,15 @@
       "id": "case-screening-import-sxm-strafbare-feiten-with-pr",
       "title": "Case screening: import SXM strafbare feiten with priority autocomplete",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-20T13:59:20Z",
-      "updated": "2026-05-20T13:59:20Z",
-      "started_at": "2026-05-20T13:59:20Z"
+      "updated": "2026-05-20T14:03:24Z",
+      "started_at": "2026-05-20T13:59:20Z",
+      "completed_at": "2026-05-20T14:03:24Z",
+      "proof": "Proof: npm test passed (78/78); generated offence catalogue matches uploaded XLSX sha256 04e5670c944f40f6737e92ba2bd6c7de3bfe67ad336c21e090d3ea95488a0cab; git diff --check clean for case-screening-app files"
     }
   ]
 }
