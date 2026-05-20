@@ -4119,13 +4119,15 @@
       "id": "build-postgresql-backed-police-report-portal",
       "title": "Build PostgreSQL-backed police report portal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "police-complaint-portal",
       "created": "2026-05-20T15:42:42Z",
-      "updated": "2026-05-20T15:42:42Z",
-      "started_at": "2026-05-20T15:42:42Z"
+      "updated": "2026-05-20T16:01:39Z",
+      "started_at": "2026-05-20T15:42:42Z",
+      "completed_at": "2026-05-20T16:01:39Z",
+      "proof": "commit b4e7afb; tests: npm run check; docker compose config; docker build -t police-report-portal-test .; integration: PostgreSQL migration + POST /api/reports created KPSM-2026-CF-000001 with 1 report and 2 attachments; header smoke: CSP, HSTS, X-Frame-Options DENY"
     }
   ]
 }
