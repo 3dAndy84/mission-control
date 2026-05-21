@@ -4315,13 +4315,15 @@
       "id": "prepare-root-hermes-install-path-for-vps",
       "title": "Prepare root Hermes install path for VPS",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "codex",
       "project": "infra",
       "created": "2026-05-21T12:29:25Z",
-      "updated": "2026-05-21T12:29:25Z",
-      "started_at": "2026-05-21T12:29:25Z"
+      "updated": "2026-05-21T12:30:06Z",
+      "started_at": "2026-05-21T12:29:25Z",
+      "completed_at": "2026-05-21T12:30:06Z",
+      "proof": "Created executable root installer /home/clawd/workspace/scripts/install-hermes-root.sh; bash -n passed; non-root guard verified; actual root install blocked because current user is clawd and sudo requires password."
     }
   ]
 }
