@@ -4245,13 +4245,15 @@
       "id": "case-screening-deploy-latest-offense-input-changes",
       "title": "Case Screening deploy latest offense input changes",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-21T00:15:00Z",
-      "updated": "2026-05-21T00:15:00Z",
-      "started_at": "2026-05-21T00:15:00Z"
+      "updated": "2026-05-21T00:16:07Z",
+      "started_at": "2026-05-21T00:15:00Z",
+      "completed_at": "2026-05-21T00:16:07Z",
+      "proof": "Rebuilt/restarted Docker app container, updated offence_types old Overige misdrijven row to new label, verified running container contains new labels and /login returns 200."
     }
   ]
 }
