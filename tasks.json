@@ -4324,6 +4324,18 @@
       "started_at": "2026-05-21T12:29:25Z",
       "completed_at": "2026-05-21T12:30:06Z",
       "proof": "Created executable root installer /home/clawd/workspace/scripts/install-hermes-root.sh; bash -n passed; non-root guard verified; actual root install blocked because current user is clawd and sudo requires password."
+    },
+    {
+      "id": "document-hermes-root-telegram-collaboration-setup",
+      "title": "Document Hermes root Telegram collaboration setup",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "codex",
+      "project": "infra",
+      "created": "2026-05-21T12:37:10Z",
+      "updated": "2026-05-21T12:37:10Z",
+      "started_at": "2026-05-21T12:37:10Z"
     }
   ]
 }
