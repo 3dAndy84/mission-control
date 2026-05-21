@@ -4301,13 +4301,15 @@
       "id": "plan-hermes-agent-install-alongside-openclaw-on-vp",
       "title": "Plan Hermes agent install alongside OpenClaw on VPS",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "codex",
       "project": "infra",
       "created": "2026-05-21T12:26:27Z",
-      "updated": "2026-05-21T12:26:27Z",
-      "started_at": "2026-05-21T12:26:27Z"
+      "updated": "2026-05-21T12:29:05Z",
+      "started_at": "2026-05-21T12:26:27Z",
+      "completed_at": "2026-05-21T12:29:05Z",
+      "proof": "Hermes Agent v0.14.0 installed at /home/clawd/.hermes/hermes-agent; ~/.local/bin/hermes works; hermes doctor passes core install; OpenClaw v2026.5.19 gateway active; migration dry-run previewed 51 non-secret items; root install blocked by sudo password."
     }
   ]
 }
