@@ -4240,6 +4240,18 @@
       "started_at": "2026-05-20T23:57:20Z",
       "completed_at": "2026-05-21T00:02:17Z",
       "proof": "Changed Case Screening form labels/interactions for article autocomplete and click-only indicators; npm test passed (87/87)."
+    },
+    {
+      "id": "case-screening-deploy-latest-offense-input-changes",
+      "title": "Case Screening deploy latest offense input changes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "case-screening-app",
+      "created": "2026-05-21T00:15:00Z",
+      "updated": "2026-05-21T00:15:00Z",
+      "started_at": "2026-05-21T00:15:00Z"
     }
   ]
 }
