@@ -4357,13 +4357,15 @@
       "id": "install-hermes-dashboard-for-clawd",
       "title": "Install Hermes dashboard for clawd",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "codex",
       "project": "infra",
       "created": "2026-05-21T13:56:06Z",
-      "updated": "2026-05-21T13:56:06Z",
-      "started_at": "2026-05-21T13:56:06Z"
+      "updated": "2026-05-21T13:58:02Z",
+      "started_at": "2026-05-21T13:56:06Z",
+      "completed_at": "2026-05-21T13:58:02Z",
+      "proof": "Installed /home/clawd/.config/systemd/user/hermes-dashboard.service; enabled+active via systemctl --user; dashboard listening on 127.0.0.1:9119; GET / returns Hermes Agent Dashboard HTML; embedded chat enabled with --tui."
     }
   ]
 }
