@@ -4296,6 +4296,18 @@
       "started_at": "2026-05-21T11:23:00Z",
       "completed_at": "2026-05-21T11:29:43Z",
       "proof": "Created /home/clawd/workspace/bin/morning-briefing; verified it runs and outputs system/calendar/tasks/weather/commitments; patched morning-briefing cron dafc366d-e8b0-4867-8657-5ee5e14b632d to model kimi with exec and deterministic script prompt; manual cron run manual:dafc366d-e8b0-4867-8657-5ee5e14b632d:1779362852789:5 completed ok and delivered."
+    },
+    {
+      "id": "plan-hermes-agent-install-alongside-openclaw-on-vp",
+      "title": "Plan Hermes agent install alongside OpenClaw on VPS",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "infra",
+      "created": "2026-05-21T12:26:27Z",
+      "updated": "2026-05-21T12:26:27Z",
+      "started_at": "2026-05-21T12:26:27Z"
     }
   ]
 }
