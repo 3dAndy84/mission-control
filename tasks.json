@@ -4343,13 +4343,15 @@
       "id": "configure-hermes-on-clawd-collaboration-plan",
       "title": "Configure Hermes on clawd collaboration plan",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "codex",
       "project": "infra",
       "created": "2026-05-21T13:24:26Z",
-      "updated": "2026-05-21T13:24:26Z",
-      "started_at": "2026-05-21T13:24:26Z"
+      "updated": "2026-05-21T13:25:30Z",
+      "started_at": "2026-05-21T13:24:26Z",
+      "completed_at": "2026-05-21T13:25:30Z",
+      "proof": "Configured /home/clawd/.hermes/SOUL.md and /home/clawd/.hermes/AGENTS.md for clawd-only Hermes collaboration; created /home/clawd/workspace/documents/hermes-clawd-telegram.md; hermes doctor passes core install; gateway intentionally not started because TELEGRAM_BOT_TOKEN is not configured."
     }
   ]
 }
