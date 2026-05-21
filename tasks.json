@@ -4399,13 +4399,15 @@
       "id": "add-app-launch-security-readiness-tests-from-andy-",
       "title": "Add app launch/security readiness tests from Andy screenshots",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "ops",
       "project": "case-screening-app",
       "created": "2026-05-21T23:52:19Z",
-      "updated": "2026-05-21T23:52:19Z",
-      "started_at": "2026-05-21T23:52:19Z"
+      "updated": "2026-05-21T23:54:14Z",
+      "started_at": "2026-05-21T23:52:19Z",
+      "completed_at": "2026-05-21T23:54:14Z",
+      "proof": "Added src/server.test.js launch readiness gate; npm test passed 90/90; git diff --check -- src/server.test.js passed"
     }
   ]
 }
