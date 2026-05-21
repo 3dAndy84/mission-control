@@ -4282,6 +4282,18 @@
       "started_at": "2026-05-21T11:21:23Z",
       "completed_at": "2026-05-21T11:22:19Z",
       "proof": "Verified exact scanner command runs successfully at 2026-05-21 11:21 UTC; python3 -m unittest -q test_polymarket_scanner.py passed 54 tests; live output returned event basket alerts for 2026 FIFA World Cup Winner and When will Bitcoin hit 50k."
+    },
+    {
+      "id": "fix-local-briefing-command-runner-blocker",
+      "title": "Fix local briefing command runner blocker",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-21T11:23:00Z",
+      "updated": "2026-05-21T11:23:00Z",
+      "started_at": "2026-05-21T11:23:00Z"
     }
   ]
 }
