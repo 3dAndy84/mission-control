@@ -4338,6 +4338,18 @@
       "started_at": "2026-05-21T12:37:10Z",
       "completed_at": "2026-05-21T12:37:11Z",
       "proof": "Created /home/clawd/workspace/documents/hermes-root-telegram.md with separate-token Telegram setup, root gateway commands, and OpenClaw collaboration boundaries."
+    },
+    {
+      "id": "configure-hermes-on-clawd-collaboration-plan",
+      "title": "Configure Hermes on clawd collaboration plan",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "infra",
+      "created": "2026-05-21T13:24:26Z",
+      "updated": "2026-05-21T13:24:26Z",
+      "started_at": "2026-05-21T13:24:26Z"
     }
   ]
 }
