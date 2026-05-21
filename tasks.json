@@ -4385,13 +4385,15 @@
       "id": "clean-up-kanban-card-text",
       "title": "Clean up kanban card text",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-21T20:57:40Z",
-      "updated": "2026-05-21T20:57:40Z",
-      "started_at": "2026-05-21T20:57:40Z"
+      "updated": "2026-05-21T21:02:29Z",
+      "started_at": "2026-05-21T20:57:40Z",
+      "completed_at": "2026-05-21T21:02:29Z",
+      "proof": "Cleaned kanban card content into structured Dutch label/value rows and removed visible Assignee copy from Teamacties. Proof: node --check src/server.js passed; npm test passed 89/89; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; git diff --check passed; docker compose up -d --build app reverse-proxy completed; container check returned description=true dutchLabels=true noCardAssignee=true noRepeatedCaseInDossier=true structuredMeta=true dutchTeamFilter=true noVisibleAssignee=true; /login returned HTTP 200; app and reverse-proxy are up."
     }
   ]
 }
