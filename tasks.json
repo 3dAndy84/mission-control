@@ -4259,13 +4259,15 @@
       "id": "case-screening-hide-hard-soft-and-simplify-article",
       "title": "Case Screening hide hard-soft and simplify article labels",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-21T00:31:49Z",
-      "updated": "2026-05-21T00:31:49Z",
-      "started_at": "2026-05-21T00:31:49Z"
+      "updated": "2026-05-21T00:39:56Z",
+      "started_at": "2026-05-21T00:31:49Z",
+      "completed_at": "2026-05-21T00:39:56Z",
+      "proof": "Updated screening UI labels: removed visible hard/zacht wording from form/list/dossier, renamed remaining article free-text labels to Artikel(en), kept internal hardness logic for priority, updated seed catalogue fallback/renames, npm test pass 87/87, rebuilt Docker app and verified /login returns 200."
     }
   ]
 }
