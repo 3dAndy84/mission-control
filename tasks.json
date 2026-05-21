@@ -4231,13 +4231,15 @@
       "id": "case-screening-simplify-offense-and-opsporingsindi",
       "title": "Case Screening simplify offense and opsporingsindicatie input",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-20T23:57:20Z",
-      "updated": "2026-05-20T23:57:20Z",
-      "started_at": "2026-05-20T23:57:20Z"
+      "updated": "2026-05-21T00:02:17Z",
+      "started_at": "2026-05-20T23:57:20Z",
+      "completed_at": "2026-05-21T00:02:17Z",
+      "proof": "Changed Case Screening form labels/interactions for article autocomplete and click-only indicators; npm test passed (87/87)."
     }
   ]
 }
