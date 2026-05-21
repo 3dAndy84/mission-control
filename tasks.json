@@ -4366,6 +4366,18 @@
       "started_at": "2026-05-21T13:56:06Z",
       "completed_at": "2026-05-21T13:58:02Z",
       "proof": "Installed /home/clawd/.config/systemd/user/hermes-dashboard.service; enabled+active via systemctl --user; dashboard listening on 127.0.0.1:9119; GET / returns Hermes Agent Dashboard HTML; embedded chat enabled with --tui."
+    },
+    {
+      "id": "make-case-actions-list-kanban-style",
+      "title": "Make case actions list kanban style",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-21T20:40:19Z",
+      "updated": "2026-05-21T20:40:19Z",
+      "started_at": "2026-05-21T20:40:19Z"
     }
   ]
 }
