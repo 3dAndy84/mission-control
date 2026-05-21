@@ -4287,13 +4287,15 @@
       "id": "fix-local-briefing-command-runner-blocker",
       "title": "Fix local briefing command runner blocker",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-21T11:23:00Z",
-      "updated": "2026-05-21T11:23:00Z",
-      "started_at": "2026-05-21T11:23:00Z"
+      "updated": "2026-05-21T11:29:43Z",
+      "started_at": "2026-05-21T11:23:00Z",
+      "completed_at": "2026-05-21T11:29:43Z",
+      "proof": "Created /home/clawd/workspace/bin/morning-briefing; verified it runs and outputs system/calendar/tasks/weather/commitments; patched morning-briefing cron dafc366d-e8b0-4867-8657-5ee5e14b632d to model kimi with exec and deterministic script prompt; manual cron run manual:dafc366d-e8b0-4867-8657-5ee5e14b632d:1779362852789:5 completed ok and delivered."
     }
   ]
 }
