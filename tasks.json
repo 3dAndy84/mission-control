@@ -4380,6 +4380,18 @@
       "started_at": "2026-05-21T20:40:19Z",
       "completed_at": "2026-05-21T20:45:15Z",
       "proof": "Converted acties list to calm kanban style in zaakdossier and Teamacties. Proof: node --check passed, npm test passed 88/88, npm audit found 0 vulnerabilities, git diff --check passed, container confirms helper=true dossierKanban=true teamKanban=true editable=true columns=true bounded=true printSafe=true noTeamTable=true, /login returns HTTP 200, app/reverse-proxy are up."
+    },
+    {
+      "id": "clean-up-kanban-card-text",
+      "title": "Clean up kanban card text",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-21T20:57:40Z",
+      "updated": "2026-05-21T20:57:40Z",
+      "started_at": "2026-05-21T20:57:40Z"
     }
   ]
 }
