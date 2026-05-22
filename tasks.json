@@ -4574,6 +4574,18 @@
       "created": "2026-05-22T22:52:57Z",
       "updated": "2026-05-22T22:52:57Z",
       "started_at": "2026-05-22T22:52:57Z"
+    },
+    {
+      "id": "fix-police-complaint-portal-step-scroll-position",
+      "title": "Fix police complaint portal step scroll position",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-22T22:56:01Z",
+      "updated": "2026-05-22T22:56:01Z",
+      "started_at": "2026-05-22T22:56:01Z"
     }
   ]
 }
