@@ -4651,13 +4651,15 @@
       "id": "show-completed-actions-as-goed-gedaan",
       "title": "Show completed actions as goed gedaan",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-22T23:28:40Z",
-      "updated": "2026-05-22T23:28:40Z",
-      "started_at": "2026-05-22T23:28:40Z"
+      "updated": "2026-05-22T23:31:12Z",
+      "started_at": "2026-05-22T23:28:40Z",
+      "completed_at": "2026-05-22T23:31:12Z",
+      "proof": "Updated action board completed-state display: done cards now show 'goed gedaan!' instead of day/over-termijn pressure, including immediate drag/drop updates. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 94/94; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check; deployed source check doneText/dynamicDone/dueLabel true; /login HTTP 200; app logs clean after rebuild."
     }
   ]
 }
