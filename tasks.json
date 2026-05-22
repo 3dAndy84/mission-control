@@ -4525,13 +4525,15 @@
       "id": "fix-teamleider-action-edit-not-found-route",
       "title": "Fix teamleider action edit not-found route",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-22T21:26:29Z",
-      "updated": "2026-05-22T21:26:29Z",
-      "started_at": "2026-05-22T21:26:29Z"
+      "updated": "2026-05-22T21:28:29Z",
+      "started_at": "2026-05-22T21:26:29Z",
+      "completed_at": "2026-05-22T21:28:29Z",
+      "proof": "node --check src/server.js; npm test 92/92 pass; git diff --check clean; npm audit 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container check nestedCaseIdFirst/taskPatchRoute/methodOverrideBody true; curl /login 200"
     },
     {
       "id": "review-police-complaint-portal-for-public-facing-f",
