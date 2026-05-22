@@ -4688,6 +4688,18 @@
       "started_at": "2026-05-22T23:44:24Z",
       "completed_at": "2026-05-22T23:45:59Z",
       "proof": "Increased visual contrast between in-progress and done action tiles while keeping operational color discipline. Added a 4px status line and stronger but still pale blue/green tile colors. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 95/95; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check; deployed source check leftLine/blue/green true; /login HTTP 200; app logs clean after rebuild."
+    },
+    {
+      "id": "sync-action-bucket-counts-and-simplify-priority-ch",
+      "title": "Sync action bucket counts and simplify priority chip",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T23:53:09Z",
+      "updated": "2026-05-22T23:53:09Z",
+      "started_at": "2026-05-22T23:53:09Z"
     }
   ]
 }
