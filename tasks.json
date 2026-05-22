@@ -4506,6 +4506,18 @@
       "started_at": "2026-05-22T21:06:21Z",
       "completed_at": "2026-05-22T21:10:08Z",
       "proof": "node --check src/server.js; npm test 91/91 pass; git diff --check clean; npm audit 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container source check bodyMethodOverride/visiblePriority true; curl /login 200"
+    },
+    {
+      "id": "dutch-ui-text-and-dashboard-target-date-notices",
+      "title": "Dutch UI text and dashboard target-date notices",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T21:17:35Z",
+      "updated": "2026-05-22T21:17:35Z",
+      "started_at": "2026-05-22T21:17:35Z"
     }
   ]
 }
