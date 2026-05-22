@@ -4413,13 +4413,15 @@
       "id": "implement-polymarket-ui-change-from-screenshot",
       "title": "Implement Polymarket UI change from screenshot",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "polymarket",
       "created": "2026-05-22T00:22:43Z",
-      "updated": "2026-05-22T00:22:43Z",
-      "started_at": "2026-05-22T00:22:43Z"
+      "updated": "2026-05-22T00:34:46Z",
+      "started_at": "2026-05-22T00:22:43Z",
+      "completed_at": "2026-05-22T00:34:46Z",
+      "proof": "Implemented read-only Polymarket movement monitor; tests pass: trading-command-center unittest discovery 152 tests OK, wrapper unittest 2 tests OK, live no-write dry run OK"
     }
   ]
 }
