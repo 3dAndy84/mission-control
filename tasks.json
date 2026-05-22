@@ -4693,13 +4693,15 @@
       "id": "sync-action-bucket-counts-and-simplify-priority-ch",
       "title": "Sync action bucket counts and simplify priority chip",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-22T23:53:09Z",
-      "updated": "2026-05-22T23:53:09Z",
-      "started_at": "2026-05-22T23:53:09Z"
+      "updated": "2026-05-22T23:58:54Z",
+      "started_at": "2026-05-22T23:53:09Z",
+      "completed_at": "2026-05-22T23:58:54Z",
+      "proof": "Synced action bucket counts after kanban status changes and simplified priority chip. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 95/95; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check; deployed source check bucketSync/bucketAttrs/priorityNoPrefix true; /login HTTP 200; app logs clean after rebuild."
     },
     {
       "id": "add-kpsm-public-address-and-non-emergency-phone",
