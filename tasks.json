@@ -4719,13 +4719,15 @@
       "id": "clarify-police-complaint-portal-footer-contact-inf",
       "title": "Clarify police complaint portal footer contact info",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-22T23:57:32Z",
-      "updated": "2026-05-22T23:57:32Z",
-      "started_at": "2026-05-22T23:57:32Z"
+      "updated": "2026-05-22T23:58:15Z",
+      "started_at": "2026-05-22T23:57:32Z",
+      "completed_at": "2026-05-22T23:58:15Z",
+      "proof": "Reworked footer into separate address, emergency, non-emergency, and reference-reminder sections. Proof: npm run check passed."
     }
   ]
 }
