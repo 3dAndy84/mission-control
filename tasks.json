@@ -4637,13 +4637,15 @@
       "id": "force-fill-step-to-page-top-after-start-report",
       "title": "Force fill step to page top after start report",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-22T23:26:10Z",
-      "updated": "2026-05-22T23:26:10Z",
-      "started_at": "2026-05-22T23:26:10Z"
+      "updated": "2026-05-22T23:26:43Z",
+      "started_at": "2026-05-22T23:26:10Z",
+      "completed_at": "2026-05-22T23:26:43Z",
+      "proof": "Changed Start Report to force document top after layout instead of workflow anchor. Proof: npm run check passed."
     }
   ]
 }
