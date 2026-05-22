@@ -4618,6 +4618,18 @@
       "started_at": "2026-05-22T23:20:06Z",
       "completed_at": "2026-05-22T23:20:25Z",
       "proof": "Fixed step scroll to measure report-workflow with getBoundingClientRect after layout via requestAnimationFrame. Proof: npm run check passed."
+    },
+    {
+      "id": "fix-start-report-scroll-after-preflight-collapse",
+      "title": "Fix start report scroll after preflight collapse",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-22T23:22:16Z",
+      "updated": "2026-05-22T23:22:16Z",
+      "started_at": "2026-05-22T23:22:16Z"
     }
   ]
 }
