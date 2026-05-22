@@ -4553,13 +4553,15 @@
       "id": "implement-police-complaint-portal-public-launch-ha",
       "title": "Implement police complaint portal public-launch hardening",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-22T22:41:39Z",
-      "updated": "2026-05-22T22:41:39Z",
-      "started_at": "2026-05-22T22:41:39Z"
+      "updated": "2026-05-22T22:52:59Z",
+      "started_at": "2026-05-22T22:41:39Z",
+      "completed_at": "2026-05-22T22:52:59Z",
+      "proof": "Implemented public-launch hardening. Proof: npm run check pass; docker compose config pass; git diff --check pass; ship-check exit 0 with all critical checks passing; local preview on http://localhost:3001."
     },
     {
       "id": "fix-status-change-csrf-token-failure",
