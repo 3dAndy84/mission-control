@@ -4436,6 +4436,18 @@
       "started_at": "2026-05-22T18:19:05Z",
       "completed_at": "2026-05-22T18:29:19Z",
       "proof": "Changed Actiebord from kanban columns to compact disclosure list: summary shows title plus days to deadline, details show case/assignee/priority/status/created info, task priority laag/hoog, statuses open/in progress/done. Proof: node --check passed locally and in container; npm test passed 90/90; npm audit passed locally and in container with 0 vulnerabilities after Express 4.22.2 bump; docker compose up -d --build app reverse-proxy completed; container runtime check returned compactList=true summaryTitleAndDays=true priority=true englishStatuses=true oldVisibleWaiting=false; docker migration completed with migrations ok; DB constraints show priority in laag/hoog and status in open/in_progress/done; /login returned HTTP 200."
+    },
+    {
+      "id": "restore-compact-kanban-and-fix-teamleider-status-e",
+      "title": "Restore compact kanban and fix teamleider status edit",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T18:43:47Z",
+      "updated": "2026-05-22T18:43:47Z",
+      "started_at": "2026-05-22T18:43:47Z"
     }
   ]
 }
