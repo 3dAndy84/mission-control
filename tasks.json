@@ -4595,13 +4595,15 @@
       "id": "fix-internal-server-error-after-status-change",
       "title": "Fix internal server error after status change",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-22T23:18:17Z",
-      "updated": "2026-05-22T23:18:17Z",
-      "started_at": "2026-05-22T23:18:17Z"
+      "updated": "2026-05-22T23:20:10Z",
+      "started_at": "2026-05-22T23:18:17Z",
+      "completed_at": "2026-05-22T23:20:10Z",
+      "proof": "Fixed internal server error after action status change. Root cause from app logs: PostgreSQL typed completed_by_user_id as uuid but CASE expression returned text. Updated status route to use ::uuid and NULL::uuid. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 93/93; npm audit found 0 vulnerabilities; psql PREPARE accepted corrected query; psql BEGIN/UPDATE/ROLLBACK on real task returned status=done and completed_by_user_id present; docker compose up -d --build app reverse-proxy; container source check uuidCast=true csrfHeader=true; /login HTTP 200; app logs clean since rebuild."
     },
     {
       "id": "fix-police-complaint-portal-scroll-target-after-st",
