@@ -4590,6 +4590,18 @@
       "started_at": "2026-05-22T22:56:01Z",
       "completed_at": "2026-05-22T22:56:39Z",
       "proof": "Fixed step navigation scroll by targeting report-workflow offsetTop instead of sticky process-steps viewport position. Proof: npm run check passed."
+    },
+    {
+      "id": "fix-internal-server-error-after-status-change",
+      "title": "Fix internal server error after status change",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T23:18:17Z",
+      "updated": "2026-05-22T23:18:17Z",
+      "started_at": "2026-05-22T23:18:17Z"
     }
   ]
 }
