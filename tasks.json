@@ -4567,13 +4567,15 @@
       "id": "fix-status-change-csrf-token-failure",
       "title": "Fix status change CSRF token failure",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-22T22:52:57Z",
-      "updated": "2026-05-22T22:52:57Z",
-      "started_at": "2026-05-22T22:52:57Z"
+      "updated": "2026-05-22T22:56:27Z",
+      "started_at": "2026-05-22T22:52:57Z",
+      "completed_at": "2026-05-22T22:56:27Z",
+      "proof": "Fixed CSRF status-change failure in case-screening-app: server now accepts body or X-CSRF-Token header, kanban status fetch sends both tokens. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 93/93; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check; deployed source check csrfHeader/kanbanHeader/bodyToken true; /login returns HTTP 200."
     },
     {
       "id": "fix-police-complaint-portal-step-scroll-position",
