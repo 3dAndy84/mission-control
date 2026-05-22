@@ -4705,13 +4705,15 @@
       "id": "add-kpsm-public-address-and-non-emergency-phone",
       "title": "Add KPSM public address and non-emergency phone",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-22T23:55:31Z",
-      "updated": "2026-05-22T23:55:31Z",
-      "started_at": "2026-05-22T23:55:31Z"
+      "updated": "2026-05-22T23:56:22Z",
+      "started_at": "2026-05-22T23:55:31Z",
+      "completed_at": "2026-05-22T23:56:22Z",
+      "proof": "Updated portal footer with E.C. Richardson Street, Philipsburg and non-emergency phone +1 721 542-2222. Proof: npm run check passed."
     }
   ]
 }
