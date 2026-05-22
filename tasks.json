@@ -4646,6 +4646,18 @@
       "started_at": "2026-05-22T23:26:10Z",
       "completed_at": "2026-05-22T23:26:43Z",
       "proof": "Changed Start Report to force document top after layout instead of workflow anchor. Proof: npm run check passed."
+    },
+    {
+      "id": "show-completed-actions-as-goed-gedaan",
+      "title": "Show completed actions as goed gedaan",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T23:28:40Z",
+      "updated": "2026-05-22T23:28:40Z",
+      "started_at": "2026-05-22T23:28:40Z"
     }
   ]
 }
