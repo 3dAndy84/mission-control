@@ -4478,6 +4478,18 @@
       "started_at": "2026-05-22T20:44:18Z",
       "completed_at": "2026-05-22T20:51:15Z",
       "proof": "Added Notion-style drag/drop kanban for case actions with CSRF-protected status endpoint, compact cards, guarded permissions, and container rebuild. Verified node --check, npm test 91/91, npm audit 0 vulnerabilities, docker feature check true, /login HTTP 200."
+    },
+    {
+      "id": "fix-actie-edit-niet-gevonden",
+      "title": "Fix actie edit niet gevonden",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T21:01:13Z",
+      "updated": "2026-05-22T21:01:13Z",
+      "started_at": "2026-05-22T21:01:13Z"
     }
   ]
 }
