@@ -4560,6 +4560,18 @@
       "created": "2026-05-22T22:41:39Z",
       "updated": "2026-05-22T22:41:39Z",
       "started_at": "2026-05-22T22:41:39Z"
+    },
+    {
+      "id": "fix-status-change-csrf-token-failure",
+      "title": "Fix status change CSRF token failure",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T22:52:57Z",
+      "updated": "2026-05-22T22:52:57Z",
+      "started_at": "2026-05-22T22:52:57Z"
     }
   ]
 }
