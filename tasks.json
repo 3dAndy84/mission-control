@@ -4492,6 +4492,18 @@
       "started_at": "2026-05-22T21:01:13Z",
       "completed_at": "2026-05-22T21:03:28Z",
       "proof": "Fixed action edit forms by replacing unquoted query-string method override URLs with quoted form actions and hidden _method fields. Verified node --check, npm test 91/91, npm audit 0 vulnerabilities, rebuilt docker app/reverse-proxy, container HTML feature check true, /login HTTP 200."
+    },
+    {
+      "id": "fix-actie-priority-edit-method-and-visible-priorit",
+      "title": "Fix actie priority edit method and visible priority",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T21:06:21Z",
+      "updated": "2026-05-22T21:06:21Z",
+      "started_at": "2026-05-22T21:06:21Z"
     }
   ]
 }
