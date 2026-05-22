@@ -4520,6 +4520,18 @@
       "started_at": "2026-05-22T21:17:35Z",
       "completed_at": "2026-05-22T21:24:07Z",
       "proof": "node --check src/server.js; npm test 91/91 pass; git diff --check clean; npm audit 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container check dutchTaskLabels/dashboardDutch/targetPressure/actionButtons true; curl /login 200"
+    },
+    {
+      "id": "fix-teamleider-action-edit-not-found-route",
+      "title": "Fix teamleider action edit not-found route",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T21:26:29Z",
+      "updated": "2026-05-22T21:26:29Z",
+      "started_at": "2026-05-22T21:26:29Z"
     }
   ]
 }
