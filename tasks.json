@@ -4422,6 +4422,18 @@
       "started_at": "2026-05-22T00:22:43Z",
       "completed_at": "2026-05-22T00:34:46Z",
       "proof": "Implemented read-only Polymarket movement monitor; tests pass: trading-command-center unittest discovery 152 tests OK, wrapper unittest 2 tests OK, live no-write dry run OK"
+    },
+    {
+      "id": "change-actiebord-to-compact-action-list",
+      "title": "Change actiebord to compact action list",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T18:19:05Z",
+      "updated": "2026-05-22T18:19:05Z",
+      "started_at": "2026-05-22T18:19:05Z"
     }
   ]
 }
