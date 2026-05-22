@@ -4674,6 +4674,18 @@
       "started_at": "2026-05-22T23:40:37Z",
       "completed_at": "2026-05-22T23:42:45Z",
       "proof": "Styled action tiles with restrained status tint and explicit priority labels. In-progress tiles use pale blue, done tiles pale green, priority chip now says prio: laag/hoog. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 95/95; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check; deployed source check inProgressTile/doneTile/prioLabel true; /login HTTP 200; app logs clean after rebuild."
+    },
+    {
+      "id": "increase-action-tile-status-color-contrast",
+      "title": "Increase action tile status color contrast",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-22T23:44:24Z",
+      "updated": "2026-05-22T23:44:24Z",
+      "started_at": "2026-05-22T23:44:24Z"
     }
   ]
 }
