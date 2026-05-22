@@ -4497,13 +4497,15 @@
       "id": "fix-actie-priority-edit-method-and-visible-priorit",
       "title": "Fix actie priority edit method and visible priority",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-22T21:06:21Z",
-      "updated": "2026-05-22T21:06:21Z",
-      "started_at": "2026-05-22T21:06:21Z"
+      "updated": "2026-05-22T21:10:08Z",
+      "started_at": "2026-05-22T21:06:21Z",
+      "completed_at": "2026-05-22T21:10:08Z",
+      "proof": "node --check src/server.js; npm test 91/91 pass; git diff --check clean; npm audit 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container source check bodyMethodOverride/visiblePriority true; curl /login 200"
     }
   ]
 }
