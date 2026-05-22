@@ -4632,6 +4632,18 @@
       "started_at": "2026-05-22T23:22:16Z",
       "completed_at": "2026-05-22T23:22:58Z",
       "proof": "Changed Start Report transition to wait two animation frames after preflight collapse and jump to report-workflow top with behavior auto. Proof: npm run check passed."
+    },
+    {
+      "id": "force-fill-step-to-page-top-after-start-report",
+      "title": "Force fill step to page top after start report",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-22T23:26:10Z",
+      "updated": "2026-05-22T23:26:10Z",
+      "started_at": "2026-05-22T23:26:10Z"
     }
   ]
 }
