@@ -4791,13 +4791,15 @@
       "id": "fix-openclaw-skill-audit-issues",
       "title": "Fix OpenClaw skill audit issues",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "openclaw",
       "created": "2026-05-23T00:59:54Z",
-      "updated": "2026-05-23T00:59:54Z",
-      "started_at": "2026-05-23T00:59:54Z"
+      "updated": "2026-05-23T01:06:33Z",
+      "started_at": "2026-05-23T00:59:54Z",
+      "completed_at": "2026-05-23T01:06:33Z",
+      "proof": "Fixed skill audit issues. Proof: frontmatter ok; script syntax ok; ship-check failing-build regression exits 1; Perplexity non-research mode rejected; no empty skill dirs/root helper scripts/nested kie-ai git; workspace skill metadata commit f370bea."
     }
   ]
 }
