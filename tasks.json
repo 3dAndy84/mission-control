@@ -4973,13 +4973,15 @@
       "id": "fix-zaaknotities-missing-onderzoek-and-korte-zaako",
       "title": "Fix Zaaknotities missing onderzoek and korte zaakomschrijving",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-23T22:40:48Z",
-      "updated": "2026-05-23T22:40:48Z",
-      "started_at": "2026-05-23T22:40:48Z"
+      "updated": "2026-05-23T22:45:47Z",
+      "started_at": "2026-05-23T22:40:48Z",
+      "completed_at": "2026-05-23T22:45:47Z",
+      "proof": "Patched Zaaknotities/Notities card to show Zaak / onderzoek plus Onderzoek and Korte zaakomschrijving fallback; node --check src/server.js src/server.test.js passed; npm test passed 96/96; docker compose up -d --build app reverse-proxy; container node --check passed; /login returned HTTP 200."
     },
     {
       "id": "try-camstreamer-camera-embeds-in-grid",
