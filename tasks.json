@@ -4898,6 +4898,18 @@
       "started_at": "2026-05-23T14:40:35Z",
       "completed_at": "2026-05-23T14:41:46Z",
       "proof": "Created corrected workbook /home/clawd/workspace/case-screening-app/Case_Screening_Nieuwe_Screening_Tracker.xlsx using only Nieuwe Screening form fields; verified banned database-only columns absent; workbook opens via openpyxl."
+    },
+    {
+      "id": "add-short-case-description-to-screening-tracker",
+      "title": "Add short case description to screening tracker",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-23T14:53:44Z",
+      "updated": "2026-05-23T14:53:44Z",
+      "started_at": "2026-05-23T14:53:44Z"
     }
   ]
 }
