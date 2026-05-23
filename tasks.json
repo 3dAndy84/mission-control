@@ -5066,6 +5066,18 @@
       "started_at": "2026-05-23T23:06:34Z",
       "completed_at": "2026-05-23T23:08:02Z",
       "proof": "Updated Case_Screening_Nieuwe_Screening_Tracker.xlsx: renamed Artikel zoeken column to Strafbare feiten, renamed Artikelen sheet to Strafbare feiten, verified 6,729 offence rows, and sent corrected XLSX in Telegram message 14767."
+    },
+    {
+      "id": "fix-secure-app-gate-warnings",
+      "title": "Fix secure app gate warnings for case screening",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T23:16:21Z",
+      "updated": "2026-05-23T23:16:21Z",
+      "started_at": "2026-05-23T23:16:21Z"
     }
   ]
 }
