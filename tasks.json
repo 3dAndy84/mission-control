@@ -4772,6 +4772,18 @@
       "started_at": "2026-05-23T00:48:17Z",
       "completed_at": "2026-05-23T00:50:34Z",
       "proof": "Reviewed 36 OpenClaw skills; YAML valid; helper syntax checks passed; findings: ship-check exit-code bug, perplexity routing mismatch, stale dev-workflow ref, script hardening/spec drift"
+    },
+    {
+      "id": "align-dossier-entry-buttons-right-and-make-them-bu",
+      "title": "Align dossier entry buttons right and make them button-like",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T00:59:12Z",
+      "updated": "2026-05-23T00:59:12Z",
+      "started_at": "2026-05-23T00:59:12Z"
     }
   ]
 }
