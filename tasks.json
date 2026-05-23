@@ -5024,6 +5024,18 @@
       "started_at": "2026-05-23T22:48:25Z",
       "completed_at": "2026-05-23T22:53:58Z",
       "proof": "Full app test pass complete. Proof: npm test 96/96 passed; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; ship-check --manual completed with tests passing and 9 high/medium warnings; docker compose up -d --build app reverse-proxy completed; npm run migrate returned migrations ok; node --check src/server.js passed; /healthz 200; /login 200; unauthenticated /dashboard 302 to /login; health concurrency 20/20 HTTP 200; demo auth seeded/updated for local test; admin login 302 to /dashboard; authenticated /dashboard /cases /cases/new /team-tasks /om-review /admin all 200; PDF report 200 application/pdf; investigator login works and /admin denied 403; investigator dashboard contains assigned task and no Afspraken block; task status POST with CSRF returned 200 JSON and restored status; task PATCH edit returned 302 and restored priority; recent app logs contain no error/exception/csrf/internal-server matches."
+    },
+    {
+      "id": "move-remaining-youtube-cams-to-bottom-of-sxm-cam-g",
+      "title": "Move remaining YouTube cams to bottom of SXM cam grid",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "ops",
+      "created": "2026-05-23T22:59:35Z",
+      "updated": "2026-05-23T22:59:35Z",
+      "started_at": "2026-05-23T22:59:35Z"
     }
   ]
 }
