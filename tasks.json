@@ -4884,6 +4884,18 @@
       "started_at": "2026-05-23T14:17:26Z",
       "completed_at": "2026-05-23T14:17:33Z",
       "proof": "Verified python3 can import openpyxl; version/path recorded."
+    },
+    {
+      "id": "correct-case-tracker-to-nieuwe-screening-fields",
+      "title": "Correct case tracker to Nieuwe Screening fields",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-23T14:40:35Z",
+      "updated": "2026-05-23T14:40:35Z",
+      "started_at": "2026-05-23T14:40:35Z"
     }
   ]
 }
