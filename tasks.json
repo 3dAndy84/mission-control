@@ -4777,13 +4777,15 @@
       "id": "align-dossier-entry-buttons-right-and-make-them-bu",
       "title": "Align dossier entry buttons right and make them button-like",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-23T00:59:12Z",
-      "updated": "2026-05-23T00:59:12Z",
-      "started_at": "2026-05-23T00:59:12Z"
+      "updated": "2026-05-23T01:03:29Z",
+      "started_at": "2026-05-23T00:59:12Z",
+      "completed_at": "2026-05-23T01:03:29Z",
+      "proof": "Aligned dossier entry controls to the right of section labels and made detail summaries render as real buttons. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 95/95; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check /app/src/server.js; deployed source check rightAligned/buttonLike/dossierOrder true; /login HTTP 200; app logs clean after rebuild."
     },
     {
       "id": "fix-openclaw-skill-audit-issues",
