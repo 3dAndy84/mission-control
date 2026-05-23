@@ -5029,13 +5029,15 @@
       "id": "move-remaining-youtube-cams-to-bottom-of-sxm-cam-g",
       "title": "Move remaining YouTube cams to bottom of SXM cam grid",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "ops",
       "created": "2026-05-23T22:59:35Z",
-      "updated": "2026-05-23T22:59:35Z",
-      "started_at": "2026-05-23T22:59:35Z"
+      "updated": "2026-05-23T23:01:04Z",
+      "started_at": "2026-05-23T22:59:35Z",
+      "completed_at": "2026-05-23T23:01:04Z",
+      "proof": "Commit 6b2ad6e; node script parse passed; Puppeteer grid check found last three tiles are SXM Airport Daily Live, Simpson Bay Resort #2, Sunset Beach with YouTube badges"
     },
     {
       "id": "fix-case-screening-test-warnings",
