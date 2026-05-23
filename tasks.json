@@ -4833,13 +4833,15 @@
       "id": "show-onderzoek-in-case-notes-and-remove-article-se",
       "title": "Show onderzoek in case notes and remove article search prompt",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-23T01:30:33Z",
-      "updated": "2026-05-23T01:30:33Z",
-      "started_at": "2026-05-23T01:30:33Z"
+      "updated": "2026-05-23T01:32:42Z",
+      "started_at": "2026-05-23T01:30:33Z",
+      "completed_at": "2026-05-23T01:32:42Z",
+      "proof": "Showed onderzoek in zaaknotities and removed the long Artikelnummer of omschrijving zoeken prompt. Proof: node --check src/server.js src/server.test.js; git diff --check -- src/server.js src/server.test.js; npm test passed 96/96; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check /app/src/server.js; deployed source check notesOnderzoek/longPromptRemoved/compactSearch true; /login HTTP 200; app logs clean."
     }
   ]
 }
