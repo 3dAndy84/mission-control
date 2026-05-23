@@ -4842,6 +4842,18 @@
       "started_at": "2026-05-23T01:30:33Z",
       "completed_at": "2026-05-23T01:32:42Z",
       "proof": "Showed onderzoek in zaaknotities and removed the long Artikelnummer of omschrijving zoeken prompt. Proof: node --check src/server.js src/server.test.js; git diff --check -- src/server.js src/server.test.js; npm test passed 96/96; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check /app/src/server.js; deployed source check notesOnderzoek/longPromptRemoved/compactSearch true; /login HTTP 200; app logs clean."
+    },
+    {
+      "id": "fix-cron-jobs-missing-shell-execution",
+      "title": "Fix cron jobs missing shell execution",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-23T07:30:34Z",
+      "updated": "2026-05-23T07:30:34Z",
+      "started_at": "2026-05-23T07:30:34Z"
     }
   ]
 }
