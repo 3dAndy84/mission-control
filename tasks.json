@@ -5055,13 +5055,15 @@
       "id": "fix-nieuwe-screening-tracker-missing-strafbare-fei",
       "title": "Fix Nieuwe Screening tracker missing strafbare feiten",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-23T23:06:34Z",
-      "updated": "2026-05-23T23:06:34Z",
-      "started_at": "2026-05-23T23:06:34Z"
+      "updated": "2026-05-23T23:08:02Z",
+      "started_at": "2026-05-23T23:06:34Z",
+      "completed_at": "2026-05-23T23:08:02Z",
+      "proof": "Updated Case_Screening_Nieuwe_Screening_Tracker.xlsx: renamed Artikel zoeken column to Strafbare feiten, renamed Artikelen sheet to Strafbare feiten, verified 6,729 offence rows, and sent corrected XLSX in Telegram message 14767."
     }
   ]
 }
