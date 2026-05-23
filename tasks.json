@@ -5099,13 +5099,15 @@
       "id": "case-screening-capacity-test",
       "title": "Run serious case screening capacity test",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-23T23:36:11Z",
-      "updated": "2026-05-23T23:36:11Z",
-      "started_at": "2026-05-23T23:36:11Z"
+      "updated": "2026-05-23T23:47:55Z",
+      "started_at": "2026-05-23T23:36:11Z",
+      "completed_at": "2026-05-23T23:47:55Z",
+      "proof": "Ran serious authenticated capacity test for case screening. Added reusable ops:capacity runner and saved report docs/capacity-test-2026-05-23.md. Proof: 180 seeded sessions, host-generated traffic through Nginx, stages 30s/20 VUs + 180s/75 VUs + 90s/150 VUs, 79,149 authenticated requests, 0 failures, sustained 267.5 rps p95 379ms, stress 265.9 rps p95 783ms; npm lint passed, npm test 97/97 passed, npm audit 0 vulns, health 200, cap sessions cleaned."
     }
   ]
 }
