@@ -4987,13 +4987,15 @@
       "id": "try-camstreamer-camera-embeds-in-grid",
       "title": "Try CamStreamer camera embeds in grid",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "ops",
       "created": "2026-05-23T22:44:51Z",
-      "updated": "2026-05-23T22:44:51Z",
-      "started_at": "2026-05-23T22:44:51Z"
+      "updated": "2026-05-23T22:48:23Z",
+      "started_at": "2026-05-23T22:44:51Z",
+      "completed_at": "2026-05-23T22:48:23Z",
+      "proof": "Commit e76454a; browser screenshot /tmp/sxm-cams-camstreamer-grid.png shows four CamStreamer iframe grid tiles rendering YouTube bot/sign-in panels"
     },
     {
       "id": "diagnose-live-zaaknotities-unchanged-after-deploym",
