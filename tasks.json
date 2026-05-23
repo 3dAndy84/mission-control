@@ -4814,6 +4814,18 @@
       "started_at": "2026-05-23T01:14:41Z",
       "completed_at": "2026-05-23T01:17:45Z",
       "proof": "Fixed button alignment in case-screening app. Dossier entry buttons now use width:max-content + align-self:flex-end, reserve header space to avoid text overlap, and stay right-aligned. Teamactiebeheer Nieuwe actie moved into the Actiebord section title on the right. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 95/95; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check /app/src/server.js; deployed source check dossierRight/dossierNoTextOverlap/teamButtonInBoard/teamButtonNotInPageHead true; /login HTTP 200; app logs clean."
+    },
+    {
+      "id": "add-om-decision-date-and-officer-fields",
+      "title": "Add OM decision date and officer fields",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T01:20:28Z",
+      "updated": "2026-05-23T01:20:28Z",
+      "started_at": "2026-05-23T01:20:28Z"
     }
   ]
 }
