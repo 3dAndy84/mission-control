@@ -4929,13 +4929,15 @@
       "id": "finalize-short-case-description-field-in-case-scre",
       "title": "Finalize short case description field in case screening app",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-23T15:07:48Z",
-      "updated": "2026-05-23T15:07:48Z",
-      "started_at": "2026-05-23T15:07:48Z"
+      "updated": "2026-05-23T15:08:27Z",
+      "started_at": "2026-05-23T15:07:48Z",
+      "completed_at": "2026-05-23T15:08:27Z",
+      "proof": "Added korte_zaakomschrijving to schema, Nieuwe Screening form, create/update persistence, case list/search, dossier, dashboard/task labels and PDF report; npm test passed 96/96 and node --check passed."
     }
   ]
 }
