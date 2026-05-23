@@ -4861,13 +4861,15 @@
       "id": "create-excel-case-tracker-for-case-screening-app",
       "title": "Create Excel case tracker for case screening app",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-23T14:10:47Z",
-      "updated": "2026-05-23T14:10:47Z",
-      "started_at": "2026-05-23T14:10:47Z"
+      "updated": "2026-05-23T14:13:16Z",
+      "started_at": "2026-05-23T14:10:47Z",
+      "completed_at": "2026-05-23T14:13:16Z",
+      "proof": "Created /home/clawd/workspace/case-screening-app/Case_Screening_Case_Tracker.xlsx; zip integrity ok; includes Cases, Lookups, Offence_Catalog with 6728 rows, Import_Notes."
     }
   ]
 }
