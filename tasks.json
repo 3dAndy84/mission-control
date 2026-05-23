@@ -5085,13 +5085,15 @@
       "id": "diagnose-case-screening-login",
       "title": "Diagnose case screening invalid login",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-23T23:29:58Z",
-      "updated": "2026-05-23T23:29:58Z",
-      "started_at": "2026-05-23T23:29:58Z"
+      "updated": "2026-05-23T23:31:10Z",
+      "started_at": "2026-05-23T23:29:58Z",
+      "completed_at": "2026-05-23T23:31:10Z",
+      "proof": "Diagnosed invalid login: app health 200; admin and teamleider authenticated smoke passed; active demo users all match TestPass123!; app container restarted to clear in-memory login rate limit after repeated failed/smoke attempts."
     }
   ]
 }
