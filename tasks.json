@@ -5010,6 +5010,18 @@
       "started_at": "2026-05-23T22:46:43Z",
       "completed_at": "2026-05-23T22:47:36Z",
       "proof": "User confirmed in Telegram: 'Het werkt' after deployed Zaaknotities fix."
+    },
+    {
+      "id": "full-test-pass-for-case-screening-app",
+      "title": "Full test pass for case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T22:48:25Z",
+      "updated": "2026-05-23T22:48:25Z",
+      "started_at": "2026-05-23T22:48:25Z"
     }
   ]
 }
