@@ -4959,13 +4959,15 @@
       "id": "add-reusable-diff-reviewer-skill",
       "title": "Add reusable diff-reviewer skill",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "skills",
       "created": "2026-05-23T22:34:11Z",
-      "updated": "2026-05-23T22:34:11Z",
-      "started_at": "2026-05-23T22:34:11Z"
+      "updated": "2026-05-23T22:36:57Z",
+      "started_at": "2026-05-23T22:34:11Z",
+      "completed_at": "2026-05-23T22:36:57Z",
+      "proof": "Created /home/clawd/.agents/skills/diff-reviewer with review contract; quick_validate passed; dry-run schema passed; wired dev-workflow Phase 4 and documents/skill-routing-map.md."
     }
   ]
 }
