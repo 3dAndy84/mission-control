@@ -4917,13 +4917,15 @@
       "id": "add-short-case-description-field-to-case-screening",
       "title": "Add short case description field to case screening app",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-23T15:00:41Z",
-      "updated": "2026-05-23T15:00:41Z",
-      "started_at": "2026-05-23T15:00:41Z"
+      "updated": "2026-05-23T18:55:41Z",
+      "started_at": "2026-05-23T15:00:41Z",
+      "completed_at": "2026-05-23T18:55:41Z",
+      "proof": "Verified: npm test passed (96/96), migrated DB column korte_zaakomschrijving, rebuilt/restarted case-screening-app app container, healthz returns ok, container code contains Korte zaakomschrijving field."
     },
     {
       "id": "finalize-short-case-description-field-in-case-scre",
@@ -4943,13 +4945,15 @@
       "id": "add-short-case-description-field-to-case-screening",
       "title": "Add short case description field to Case Screening app without overwriting existing edits",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-23T18:53:41Z",
-      "updated": "2026-05-23T18:53:41Z",
-      "started_at": "2026-05-23T18:53:41Z"
+      "updated": "2026-05-23T18:55:41Z",
+      "started_at": "2026-05-23T18:53:41Z",
+      "completed_at": "2026-05-23T18:55:41Z",
+      "proof": "Verified: npm test passed (96/96), migrated DB column korte_zaakomschrijving, rebuilt/restarted case-screening-app app container, healthz returns ok, container code contains Korte zaakomschrijving field."
     }
   ]
 }
