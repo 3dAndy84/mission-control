@@ -5043,13 +5043,15 @@
       "id": "fix-case-screening-test-warnings",
       "title": "Fix case screening app test warnings",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-23T23:00:23Z",
-      "updated": "2026-05-23T23:00:23Z",
-      "started_at": "2026-05-23T23:00:23Z"
+      "updated": "2026-05-23T23:14:08Z",
+      "started_at": "2026-05-23T23:00:23Z",
+      "completed_at": "2026-05-23T23:14:08Z",
+      "proof": "Fixed app hygiene issues: externalized CSS, favicon, 404, lint/CI, safe Dutch action status error, CSRF header support and migration/script audit warnings. Proof: npm run lint passed; npm test 97/97 passed; npm audit 0 vulnerabilities; ship-check script 23/23 passed; docker smoke /healthz 200, /no-such-page 404, /favicon.svg 200."
     },
     {
       "id": "fix-nieuwe-screening-tracker-missing-strafbare-fei",
