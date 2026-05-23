@@ -5036,6 +5036,18 @@
       "created": "2026-05-23T22:59:35Z",
       "updated": "2026-05-23T22:59:35Z",
       "started_at": "2026-05-23T22:59:35Z"
+    },
+    {
+      "id": "fix-case-screening-test-warnings",
+      "title": "Fix case screening app test warnings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T23:00:23Z",
+      "updated": "2026-05-23T23:00:23Z",
+      "started_at": "2026-05-23T23:00:23Z"
     }
   ]
 }
