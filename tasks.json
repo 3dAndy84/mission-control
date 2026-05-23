@@ -4912,6 +4912,18 @@
       "started_at": "2026-05-23T14:53:44Z",
       "completed_at": "2026-05-23T14:54:21Z",
       "proof": "Updated Case_Screening_Nieuwe_Screening_Tracker.xlsx with Korte zaakomschrijving after Onderzoeksnaam; verified workbook opens and bureau_code remains absent."
+    },
+    {
+      "id": "add-short-case-description-field-to-case-screening",
+      "title": "Add short case description field to case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-23T15:00:41Z",
+      "updated": "2026-05-23T15:00:41Z",
+      "started_at": "2026-05-23T15:00:41Z"
     }
   ]
 }
