@@ -4763,13 +4763,15 @@
       "id": "review-openclaw-skills",
       "title": "Review OpenClaw skills",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "openclaw",
       "created": "2026-05-23T00:48:17Z",
-      "updated": "2026-05-23T00:48:17Z",
-      "started_at": "2026-05-23T00:48:17Z"
+      "updated": "2026-05-23T00:50:34Z",
+      "started_at": "2026-05-23T00:48:17Z",
+      "completed_at": "2026-05-23T00:50:34Z",
+      "proof": "Reviewed 36 OpenClaw skills; YAML valid; helper syntax checks passed; findings: ship-check exit-code bug, perplexity routing mismatch, stale dev-workflow ref, script hardening/spec drift"
     }
   ]
 }
