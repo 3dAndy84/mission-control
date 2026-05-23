@@ -4828,6 +4828,18 @@
       "started_at": "2026-05-23T01:20:28Z",
       "completed_at": "2026-05-23T01:25:34Z",
       "proof": "Added OM decision date and Officier van Justitie fields in case-screening app. Proof: node --check src/server.js src/pdfReport.js; git diff --check -- src/server.js src/server.test.js src/pdfReport.js db/schema.sql; npm test passed 96/96; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; docker compose exec -T app npm run migrate returned migrations ok; live DB columns decision_date/prosecutor_name present as NOT NULL with defaults; deployed source check form/insert/dossier/pdf true; /login HTTP 200; app logs clean."
+    },
+    {
+      "id": "show-onderzoek-in-case-notes-and-remove-article-se",
+      "title": "Show onderzoek in case notes and remove article search prompt",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T01:30:33Z",
+      "updated": "2026-05-23T01:30:33Z",
+      "started_at": "2026-05-23T01:30:33Z"
     }
   ]
 }
