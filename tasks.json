@@ -4735,13 +4735,15 @@
       "id": "move-reference-reminder-to-required-section-and-si",
       "title": "Move reference reminder to required section and simplify footer",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-23T00:06:44Z",
-      "updated": "2026-05-23T00:06:44Z",
-      "started_at": "2026-05-23T00:06:44Z"
+      "updated": "2026-05-23T00:07:40Z",
+      "started_at": "2026-05-23T00:06:44Z",
+      "completed_at": "2026-05-23T00:07:40Z",
+      "proof": "Removed footer non-emergency-only note, moved reference reminder into required section, simplified footer to address and contact columns. Proof: npm run check passed."
     }
   ]
 }
