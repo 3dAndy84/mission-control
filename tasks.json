@@ -4999,13 +4999,15 @@
       "id": "diagnose-live-zaaknotities-unchanged-after-deploym",
       "title": "Diagnose live Zaaknotities unchanged after deployment",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-23T22:46:43Z",
-      "updated": "2026-05-23T22:46:43Z",
-      "started_at": "2026-05-23T22:46:43Z"
+      "updated": "2026-05-23T22:47:36Z",
+      "started_at": "2026-05-23T22:46:43Z",
+      "completed_at": "2026-05-23T22:47:36Z",
+      "proof": "User confirmed in Telegram: 'Het werkt' after deployed Zaaknotities fix."
     }
   ]
 }
