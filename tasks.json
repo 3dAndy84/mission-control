@@ -4980,6 +4980,18 @@
       "created": "2026-05-23T22:40:48Z",
       "updated": "2026-05-23T22:40:48Z",
       "started_at": "2026-05-23T22:40:48Z"
+    },
+    {
+      "id": "try-camstreamer-camera-embeds-in-grid",
+      "title": "Try CamStreamer camera embeds in grid",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "ops",
+      "created": "2026-05-23T22:44:51Z",
+      "updated": "2026-05-23T22:44:51Z",
+      "started_at": "2026-05-23T22:44:51Z"
     }
   ]
 }
