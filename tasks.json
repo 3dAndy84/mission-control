@@ -4938,6 +4938,18 @@
       "started_at": "2026-05-23T15:07:48Z",
       "completed_at": "2026-05-23T15:08:27Z",
       "proof": "Added korte_zaakomschrijving to schema, Nieuwe Screening form, create/update persistence, case list/search, dossier, dashboard/task labels and PDF report; npm test passed 96/96 and node --check passed."
+    },
+    {
+      "id": "add-short-case-description-field-to-case-screening",
+      "title": "Add short case description field to Case Screening app without overwriting existing edits",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-23T18:53:41Z",
+      "updated": "2026-05-23T18:53:41Z",
+      "started_at": "2026-05-23T18:53:41Z"
     }
   ]
 }
