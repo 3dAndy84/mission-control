@@ -4924,6 +4924,18 @@
       "created": "2026-05-23T15:00:41Z",
       "updated": "2026-05-23T15:00:41Z",
       "started_at": "2026-05-23T15:00:41Z"
+    },
+    {
+      "id": "finalize-short-case-description-field-in-case-scre",
+      "title": "Finalize short case description field in case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-23T15:07:48Z",
+      "updated": "2026-05-23T15:07:48Z",
+      "started_at": "2026-05-23T15:07:48Z"
     }
   ]
 }
