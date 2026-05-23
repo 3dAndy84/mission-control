@@ -4800,6 +4800,18 @@
       "started_at": "2026-05-23T00:59:54Z",
       "completed_at": "2026-05-23T01:06:33Z",
       "proof": "Fixed skill audit issues. Proof: frontmatter ok; script syntax ok; ship-check failing-build regression exits 1; Perplexity non-research mode rejected; no empty skill dirs/root helper scripts/nested kie-ai git; workspace skill metadata commit f370bea."
+    },
+    {
+      "id": "fix-dossier-and-team-action-button-alignment",
+      "title": "Fix dossier and team action button alignment",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T01:14:41Z",
+      "updated": "2026-05-23T01:14:41Z",
+      "started_at": "2026-05-23T01:14:41Z"
     }
   ]
 }
