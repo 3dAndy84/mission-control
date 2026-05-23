@@ -5080,6 +5080,18 @@
       "started_at": "2026-05-23T23:16:21Z",
       "completed_at": "2026-05-23T23:24:11Z",
       "proof": "Fixed secure-app-gate warnings with repo controls and production proof workflow: added secure gate/runbook docs, smoke/load/gate scripts, backup restore proof script, CI gate step, deployment proof fields for monitoring/staging/mobile/load/privacy/restore, and tests. Proof: npm run lint passed; npm test 97/97 passed; npm audit 0 vulnerabilities; npm run ops:gate passed; authenticated ops:smoke passed; ops:load passed p95 86ms; backup restore restored 22 tables; ship-check 23/23 passed; Docker app healthy on 127.0.0.1:8088 with clean logs."
+    },
+    {
+      "id": "diagnose-case-screening-login",
+      "title": "Diagnose case screening invalid login",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T23:29:58Z",
+      "updated": "2026-05-23T23:29:58Z",
+      "started_at": "2026-05-23T23:29:58Z"
     }
   ]
 }
