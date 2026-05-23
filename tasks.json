@@ -4856,6 +4856,18 @@
       "started_at": "2026-05-23T07:30:34Z",
       "completed_at": "2026-05-23T07:32:51Z",
       "proof": "Cron jobs patched to kimi; verified clawvault-observe manual run manual:a9b19543-1b47-4466-8cb9-b738f3f03631:1779521521425:1 status ok on kimi-k2.5"
+    },
+    {
+      "id": "create-excel-case-tracker-for-case-screening-app",
+      "title": "Create Excel case tracker for case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-23T14:10:47Z",
+      "updated": "2026-05-23T14:10:47Z",
+      "started_at": "2026-05-23T14:10:47Z"
     }
   ]
 }
