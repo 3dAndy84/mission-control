@@ -4756,6 +4756,18 @@
       "created": "2026-05-23T00:40:51Z",
       "updated": "2026-05-23T00:40:51Z",
       "started_at": "2026-05-23T00:40:51Z"
+    },
+    {
+      "id": "review-openclaw-skills",
+      "title": "Review OpenClaw skills",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "openclaw",
+      "created": "2026-05-23T00:48:17Z",
+      "updated": "2026-05-23T00:48:17Z",
+      "started_at": "2026-05-23T00:48:17Z"
     }
   ]
 }
