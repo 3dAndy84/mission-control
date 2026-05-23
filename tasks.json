@@ -5094,6 +5094,18 @@
       "started_at": "2026-05-23T23:29:58Z",
       "completed_at": "2026-05-23T23:31:10Z",
       "proof": "Diagnosed invalid login: app health 200; admin and teamleider authenticated smoke passed; active demo users all match TestPass123!; app container restarted to clear in-memory login rate limit after repeated failed/smoke attempts."
+    },
+    {
+      "id": "case-screening-capacity-test",
+      "title": "Run serious case screening capacity test",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-23T23:36:11Z",
+      "updated": "2026-05-23T23:36:11Z",
+      "started_at": "2026-05-23T23:36:11Z"
     }
   ]
 }
