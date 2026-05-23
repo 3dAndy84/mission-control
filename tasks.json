@@ -4749,13 +4749,15 @@
       "id": "add-onderzoeknaam-in-notifications-action-board-an",
       "title": "Add onderzoeknaam in notifications/action board and simplify dossier action entry",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-23T00:40:51Z",
-      "updated": "2026-05-23T00:40:51Z",
-      "started_at": "2026-05-23T00:40:51Z"
+      "updated": "2026-05-23T00:50:20Z",
+      "started_at": "2026-05-23T00:40:51Z",
+      "completed_at": "2026-05-23T00:50:20Z",
+      "proof": "Added onderzoeknaam to dashboard notifications, assigned actions and action board cards; added Teamacties new action flow with zaak/onderzoek selector; moved dossier input forms behind entry toggles. Proof: node --check src/server.js; git diff --check -- src/server.js src/server.test.js; npm test passed 95/95; npm audit found 0 vulnerabilities; docker compose up -d --build app reverse-proxy; container node --check; deployed feature check onderzoekInDashboard/teamCreate/dossierEntryPanels/caseBoardOnderzoek true; /login HTTP 200; app logs clean after rebuild."
     },
     {
       "id": "review-openclaw-skills",
