@@ -5169,13 +5169,15 @@
       "id": "fix-police-portal-ship-check-warnings",
       "title": "Fix police portal ship-check warnings",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-24T14:19:00Z",
-      "updated": "2026-05-24T14:19:00Z",
-      "started_at": "2026-05-24T14:19:00Z"
+      "updated": "2026-05-24T14:24:27Z",
+      "started_at": "2026-05-24T14:19:00Z",
+      "completed_at": "2026-05-24T14:24:27Z",
+      "proof": "Fixed ship-check high/medium findings. Verified npm run check (20 tests), ship-check 25/25 with 0 failed, git diff --check, docker compose config."
     },
     {
       "id": "fix-case-secure-gate",
