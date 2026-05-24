@@ -5335,13 +5335,15 @@
       "id": "fix-police-portal-status-change-issue",
       "title": "Fix police portal status change issue",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-24T22:59:34Z",
-      "updated": "2026-05-24T22:59:34Z",
-      "started_at": "2026-05-24T22:59:34Z"
+      "updated": "2026-05-24T23:00:29Z",
+      "started_at": "2026-05-24T22:59:34Z",
+      "completed_at": "2026-05-24T23:00:29Z",
+      "proof": "Checked status-change issue. No public/staff status-change implementation exists in repo; public portal should not expose unauthenticated status mutation. Verified npm run check, ship-check 25/25, Cloudflare HTTP 200, Playwright public-link smoke test."
     }
   ]
 }
