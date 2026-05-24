@@ -5206,6 +5206,18 @@
       "started_at": "2026-05-24T14:36:08Z",
       "completed_at": "2026-05-24T14:46:59Z",
       "proof": "case-screening-app now seeds offence_types from reference/accdb-export/prio.csv and UI/PDF labels use strafbaar feit/overige misdrijven; proof: npm test 100/100, npm run lint passed, npm run ops:gate 14 controls, npm audit 0 vulnerabilities, ship-check 23/23"
+    },
+    {
+      "id": "case-screening-push-deploy",
+      "title": "Push and deploy case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-24T14:50:54Z",
+      "updated": "2026-05-24T14:50:54Z",
+      "started_at": "2026-05-24T14:50:54Z"
     }
   ]
 }
