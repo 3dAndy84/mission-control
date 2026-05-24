@@ -5164,6 +5164,18 @@
       "started_at": "2026-05-24T14:10:11Z",
       "completed_at": "2026-05-24T14:14:10Z",
       "proof": "Reviewed origin/main..HEAD for case-screening-app. Proof: npm run lint passed; npm run ops:gate passed; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; npm test passed 97/97; ship-check audit 20/21 with one HIGH warning. Findings: capacity runner false-pass risk, auth cookie artifact leak, setTimeout ship-check warning."
+    },
+    {
+      "id": "fix-police-portal-ship-check-warnings",
+      "title": "Fix police portal ship-check warnings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-24T14:19:00Z",
+      "updated": "2026-05-24T14:19:00Z",
+      "started_at": "2026-05-24T14:19:00Z"
     }
   ]
 }
