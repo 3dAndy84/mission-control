@@ -5113,13 +5113,15 @@
       "id": "daily-self-eval-cron-5a94fdd8-97a6-4227-b2c2-4e750",
       "title": "Daily self-eval cron 5a94fdd8-97a6-4227-b2c2-4e750a39d689",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-24T06:01:38Z",
-      "updated": "2026-05-24T06:01:38Z",
-      "started_at": "2026-05-24T06:01:38Z"
+      "updated": "2026-05-24T06:05:08Z",
+      "started_at": "2026-05-24T06:01:38Z",
+      "completed_at": "2026-05-24T06:05:08Z",
+      "proof": "git commit e55becb (Update daily self-eval memory)"
     }
   ]
 }
