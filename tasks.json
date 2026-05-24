@@ -5248,6 +5248,18 @@
       "started_at": "2026-05-24T22:02:46Z",
       "completed_at": "2026-05-24T22:05:54Z",
       "proof": "case-screening-app: updated src/server.js and src/styles.css; npm run lint passed; npm test passed 104/104; git diff --check clean"
+    },
+    {
+      "id": "audit-police-complaint-portal-frontend",
+      "title": "Audit police complaint portal frontend",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-24T22:07:12Z",
+      "updated": "2026-05-24T22:07:12Z",
+      "started_at": "2026-05-24T22:07:12Z"
     }
   ]
 }
