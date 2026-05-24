@@ -5148,6 +5148,18 @@
       "created": "2026-05-24T14:09:04Z",
       "updated": "2026-05-24T14:09:04Z",
       "started_at": "2026-05-24T14:09:04Z"
+    },
+    {
+      "id": "autoreview-case-screening",
+      "title": "Autoreview case screening app changes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-24T14:10:11Z",
+      "updated": "2026-05-24T14:10:11Z",
+      "started_at": "2026-05-24T14:10:11Z"
     }
   ]
 }
