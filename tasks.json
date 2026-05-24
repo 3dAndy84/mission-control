@@ -5267,13 +5267,15 @@
       "id": "fix-police-portal-frontend-audit-issues",
       "title": "Fix police portal frontend audit issues",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-24T22:12:08Z",
-      "updated": "2026-05-24T22:12:08Z",
-      "started_at": "2026-05-24T22:12:08Z"
+      "updated": "2026-05-24T22:15:18Z",
+      "started_at": "2026-05-24T22:12:08Z",
+      "completed_at": "2026-05-24T22:15:18Z",
+      "proof": "Fixed frontend audit issues. Verified npm run check (20 tests), Playwright widths 320/375/414/768/1365 no overflow and no sticky overlap, ship-check 25/25, git diff --check."
     }
   ]
 }
