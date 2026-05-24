@@ -5127,13 +5127,15 @@
       "id": "autoreview-police-complaint-portal-changes",
       "title": "Autoreview police complaint portal changes",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-24T14:04:10Z",
-      "updated": "2026-05-24T14:04:10Z",
-      "started_at": "2026-05-24T14:04:10Z"
+      "updated": "2026-05-24T14:05:54Z",
+      "started_at": "2026-05-24T14:04:10Z",
+      "completed_at": "2026-05-24T14:05:54Z",
+      "proof": "Reviewed HEAD portal diff; findings delivered in chat."
     }
   ]
 }
