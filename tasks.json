@@ -5192,6 +5192,18 @@
       "started_at": "2026-05-24T14:21:34Z",
       "completed_at": "2026-05-24T14:27:52Z",
       "proof": "Fixed case-screening secure gate warning. Proof: npm run lint passed; npm run ops:gate passed (14 controls); npm test passed 100/100; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; ship-check audit passed 21/21 with no setTimeout warning."
+    },
+    {
+      "id": "case-use-prio-offences",
+      "title": "Use original prio offence list in case screening",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-24T14:36:08Z",
+      "updated": "2026-05-24T14:36:08Z",
+      "started_at": "2026-05-24T14:36:08Z"
     }
   ]
 }
