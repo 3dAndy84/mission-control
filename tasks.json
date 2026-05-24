@@ -5108,6 +5108,18 @@
       "started_at": "2026-05-23T23:36:11Z",
       "completed_at": "2026-05-23T23:47:55Z",
       "proof": "Ran serious authenticated capacity test for case screening. Added reusable ops:capacity runner and saved report docs/capacity-test-2026-05-23.md. Proof: 180 seeded sessions, host-generated traffic through Nginx, stages 30s/20 VUs + 180s/75 VUs + 90s/150 VUs, 79,149 authenticated requests, 0 failures, sustained 267.5 rps p95 379ms, stress 265.9 rps p95 783ms; npm lint passed, npm test 97/97 passed, npm audit 0 vulns, health 200, cap sessions cleaned."
+    },
+    {
+      "id": "daily-self-eval-cron-5a94fdd8-97a6-4227-b2c2-4e750",
+      "title": "Daily self-eval cron 5a94fdd8-97a6-4227-b2c2-4e750a39d689",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-24T06:01:38Z",
+      "updated": "2026-05-24T06:01:38Z",
+      "started_at": "2026-05-24T06:01:38Z"
     }
   ]
 }
