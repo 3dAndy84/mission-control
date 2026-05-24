@@ -5141,13 +5141,15 @@
       "id": "fix-police-portal-autoreview-findings",
       "title": "Fix police portal autoreview findings",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-24T14:09:04Z",
-      "updated": "2026-05-24T14:09:04Z",
-      "started_at": "2026-05-24T14:09:04Z"
+      "updated": "2026-05-24T14:13:48Z",
+      "started_at": "2026-05-24T14:09:04Z",
+      "completed_at": "2026-05-24T14:13:48Z",
+      "proof": "Fixed scanner recovery/timeouts, recoverable clean finalization, rate-limit cleanup, bounded upload signature reads. Verified npm run check, git diff --check, docker compose config, ship-check exit 0."
     },
     {
       "id": "autoreview-case-screening",
