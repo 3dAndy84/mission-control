@@ -5122,6 +5122,18 @@
       "started_at": "2026-05-24T06:01:38Z",
       "completed_at": "2026-05-24T06:05:08Z",
       "proof": "git commit e55becb (Update daily self-eval memory)"
+    },
+    {
+      "id": "autoreview-police-complaint-portal-changes",
+      "title": "Autoreview police complaint portal changes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-24T14:04:10Z",
+      "updated": "2026-05-24T14:04:10Z",
+      "started_at": "2026-05-24T14:04:10Z"
     }
   ]
 }
