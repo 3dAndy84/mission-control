@@ -5230,10 +5230,10 @@
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-24T18:10:13Z",
-      "updated": "2026-05-24T18:22:50Z",
+      "updated": "2026-05-24T18:25:27Z",
       "started_at": "2026-05-24T18:10:13Z",
-      "completed_at": "2026-05-24T18:22:50Z",
-      "proof": "commit 27c3c9c pushed; Docker Compose redeployed image sha256:d149554c; backup 20260524T182153Z; migrate/seed ok; DB active offences=15 p1=3 p2=8 p3=4 retired Vermissing/Gewapende Overval/Kinderporno active=0; npm test 104/104, lint, ops:gate, npm audit, ship-check passed; smoke ok http://127.0.0.1:8088"
+      "completed_at": "2026-05-24T18:25:27Z",
+      "proof": "commits 27c3c9c+c988b20 pushed; Docker Compose redeployed image sha256:dea0c8c; backup 20260524T182459Z; migrate/seed ok; DB active offences=15 p1=3 p2=8 p3=4 retired active=0 and inactive case_offence_refs=0; npm test 104/104, lint, ops:gate, npm audit, ship-check passed; smoke ok http://127.0.0.1:8088"
     }
   ]
 }
