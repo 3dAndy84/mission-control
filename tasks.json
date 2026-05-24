@@ -5295,13 +5295,15 @@
       "id": "fix-police-portal-preflight-order",
       "title": "Fix police portal preflight order",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "police-complaint-portal",
       "created": "2026-05-24T22:31:46Z",
-      "updated": "2026-05-24T22:31:46Z",
-      "started_at": "2026-05-24T22:31:46Z"
+      "updated": "2026-05-24T22:33:04Z",
+      "started_at": "2026-05-24T22:31:46Z",
+      "completed_at": "2026-05-24T22:33:04Z",
+      "proof": "Moved start action back after report examples and requirements; renamed heading to Before you start. Verified npm run check, ordering assertion, ship-check 25/25, git diff --check."
     }
   ]
 }
