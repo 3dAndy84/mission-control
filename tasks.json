@@ -5323,13 +5323,15 @@
       "id": "case-screening-remove-offence-search",
       "title": "Remove search from strafbare feiten picker",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening-app",
       "created": "2026-05-24T22:58:09Z",
-      "updated": "2026-05-24T22:58:09Z",
-      "started_at": "2026-05-24T22:58:09Z"
+      "updated": "2026-05-24T23:00:46Z",
+      "started_at": "2026-05-24T22:58:09Z",
+      "completed_at": "2026-05-24T23:00:46Z",
+      "proof": "commit a94f505 pushed to origin/main; deployed image sha256:a4ad66f1a01a; checks passed: node --check, npm test 106/106, npm run lint, npm audit --audit-level=high, npm run ops:gate, ship-check 23/23, backup ok, migrate ok, ops smoke ok at http://127.0.0.1:8088"
     },
     {
       "id": "fix-police-portal-status-change-issue",
