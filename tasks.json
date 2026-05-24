@@ -5136,6 +5136,18 @@
       "started_at": "2026-05-24T14:04:10Z",
       "completed_at": "2026-05-24T14:05:54Z",
       "proof": "Reviewed HEAD portal diff; findings delivered in chat."
+    },
+    {
+      "id": "fix-police-portal-autoreview-findings",
+      "title": "Fix police portal autoreview findings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-24T14:09:04Z",
+      "updated": "2026-05-24T14:09:04Z",
+      "started_at": "2026-05-24T14:09:04Z"
     }
   ]
 }
