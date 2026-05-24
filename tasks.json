@@ -5155,13 +5155,15 @@
       "id": "autoreview-case-screening",
       "title": "Autoreview case screening app changes",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-24T14:10:11Z",
-      "updated": "2026-05-24T14:10:11Z",
-      "started_at": "2026-05-24T14:10:11Z"
+      "updated": "2026-05-24T14:14:10Z",
+      "started_at": "2026-05-24T14:10:11Z",
+      "completed_at": "2026-05-24T14:14:10Z",
+      "proof": "Reviewed origin/main..HEAD for case-screening-app. Proof: npm run lint passed; npm run ops:gate passed; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; npm test passed 97/97; ship-check audit 20/21 with one HIGH warning. Findings: capacity runner false-pass risk, auth cookie artifact leak, setTimeout ship-check warning."
     }
   ]
 }
