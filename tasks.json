@@ -5304,6 +5304,18 @@
       "started_at": "2026-05-24T22:31:46Z",
       "completed_at": "2026-05-24T22:33:04Z",
       "proof": "Moved start action back after report examples and requirements; renamed heading to Before you start. Verified npm run check, ordering assertion, ship-check 25/25, git diff --check."
+    },
+    {
+      "id": "case-screening-suspect-callnames",
+      "title": "Remove offence prio labels and clarify suspect call names",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-24T22:35:28Z",
+      "updated": "2026-05-24T22:35:28Z",
+      "started_at": "2026-05-24T22:35:28Z"
     }
   ]
 }
