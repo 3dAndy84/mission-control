@@ -5346,6 +5346,18 @@
       "started_at": "2026-05-24T22:59:34Z",
       "completed_at": "2026-05-24T23:00:29Z",
       "proof": "Checked status-change issue. No public/staff status-change implementation exists in repo; public portal should not expose unauthenticated status mutation. Verified npm run check, ship-check 25/25, Cloudflare HTTP 200, Playwright public-link smoke test."
+    },
+    {
+      "id": "case-screening-status-update",
+      "title": "Fix and verify case status update",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-05-24T23:02:33Z",
+      "updated": "2026-05-24T23:02:33Z",
+      "started_at": "2026-05-24T23:02:33Z"
     }
   ]
 }
