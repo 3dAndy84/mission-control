@@ -5183,13 +5183,15 @@
       "id": "fix-case-secure-gate",
       "title": "Fix case screening secure gate warning",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-24T14:21:34Z",
-      "updated": "2026-05-24T14:21:34Z",
-      "started_at": "2026-05-24T14:21:34Z"
+      "updated": "2026-05-24T14:27:52Z",
+      "started_at": "2026-05-24T14:21:34Z",
+      "completed_at": "2026-05-24T14:27:52Z",
+      "proof": "Fixed case-screening secure gate warning. Proof: npm run lint passed; npm run ops:gate passed (14 controls); npm test passed 100/100; npm audit --omit=dev --audit-level=moderate found 0 vulnerabilities; ship-check audit passed 21/21 with no setTimeout warning."
     }
   ]
 }
