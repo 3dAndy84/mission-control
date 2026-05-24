@@ -5176,6 +5176,18 @@
       "created": "2026-05-24T14:19:00Z",
       "updated": "2026-05-24T14:19:00Z",
       "started_at": "2026-05-24T14:19:00Z"
+    },
+    {
+      "id": "fix-case-secure-gate",
+      "title": "Fix case screening secure gate warning",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-05-24T14:21:34Z",
+      "updated": "2026-05-24T14:21:34Z",
+      "started_at": "2026-05-24T14:21:34Z"
     }
   ]
 }
