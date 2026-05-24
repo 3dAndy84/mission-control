@@ -5211,13 +5211,15 @@
       "id": "case-screening-push-deploy",
       "title": "Push and deploy case screening app",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-05-24T14:50:54Z",
-      "updated": "2026-05-24T14:50:54Z",
-      "started_at": "2026-05-24T14:50:54Z"
+      "updated": "2026-05-24T14:57:12Z",
+      "started_at": "2026-05-24T14:50:54Z",
+      "completed_at": "2026-05-24T14:57:12Z",
+      "proof": "commit 561c19c pushed to origin/main; local Docker Compose deploy rebuilt app image sha256:a6d1a4b5, migrated, seeded prio.csv offences; backup 20260524T145455Z; smoke ok; DB active offences=23 active_artikel=0; ship-check 23/23"
     }
   ]
 }
