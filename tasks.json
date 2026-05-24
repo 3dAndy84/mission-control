@@ -5239,13 +5239,15 @@
       "id": "humanize-case-screening-app-frontend",
       "title": "Humanize Case Screening app frontend",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening-app",
       "created": "2026-05-24T22:02:46Z",
-      "updated": "2026-05-24T22:02:46Z",
-      "started_at": "2026-05-24T22:02:46Z"
+      "updated": "2026-05-24T22:05:54Z",
+      "started_at": "2026-05-24T22:02:46Z",
+      "completed_at": "2026-05-24T22:05:54Z",
+      "proof": "case-screening-app: updated src/server.js and src/styles.css; npm run lint passed; npm test passed 104/104; git diff --check clean"
     }
   ]
 }
