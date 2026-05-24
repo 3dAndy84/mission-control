@@ -5330,6 +5330,18 @@
       "created": "2026-05-24T22:58:09Z",
       "updated": "2026-05-24T22:58:09Z",
       "started_at": "2026-05-24T22:58:09Z"
+    },
+    {
+      "id": "fix-police-portal-status-change-issue",
+      "title": "Fix police portal status change issue",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-24T22:59:34Z",
+      "updated": "2026-05-24T22:59:34Z",
+      "started_at": "2026-05-24T22:59:34Z"
     }
   ]
 }
