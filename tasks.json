@@ -5351,13 +5351,15 @@
       "id": "case-screening-status-update",
       "title": "Fix and verify case status update",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening-app",
       "created": "2026-05-24T23:02:33Z",
-      "updated": "2026-05-24T23:02:33Z",
-      "started_at": "2026-05-24T23:02:33Z"
+      "updated": "2026-05-24T23:06:20Z",
+      "started_at": "2026-05-24T23:02:33Z",
+      "completed_at": "2026-05-24T23:06:20Z",
+      "proof": "no app code changes; verified status flow on deployed local app. Checks passed: npm test 106/106, node --check src/server.js, git diff --check, npm run lint, npm audit --audit-level=high, npm run ops:gate, ship-check 23/23, ops smoke ok; targeted live integration passed for teamleider case status POST and task status POST"
     }
   ]
 }
