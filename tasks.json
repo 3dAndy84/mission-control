@@ -5360,6 +5360,18 @@
       "started_at": "2026-05-24T23:02:33Z",
       "completed_at": "2026-05-24T23:06:20Z",
       "proof": "no app code changes; verified status flow on deployed local app. Checks passed: npm test 106/106, node --check src/server.js, git diff --check, npm run lint, npm audit --audit-level=high, npm run ops:gate, ship-check 23/23, ops smoke ok; targeted live integration passed for teamleider case status POST and task status POST"
+    },
+    {
+      "id": "fix-police-complaint-portal-tdd-check-failures",
+      "title": "Fix police complaint portal TDD check failures",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "police-complaint-portal",
+      "created": "2026-05-25T07:46:58Z",
+      "updated": "2026-05-25T07:46:58Z",
+      "started_at": "2026-05-25T07:46:58Z"
     }
   ]
 }
