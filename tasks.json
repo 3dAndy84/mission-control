@@ -5365,13 +5365,15 @@
       "id": "fix-police-complaint-portal-tdd-check-failures",
       "title": "Fix police complaint portal TDD check failures",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "ops",
       "project": "police-complaint-portal",
       "created": "2026-05-25T07:46:58Z",
-      "updated": "2026-05-25T07:46:58Z",
-      "started_at": "2026-05-25T07:46:58Z"
+      "updated": "2026-05-25T07:51:16Z",
+      "started_at": "2026-05-25T07:46:58Z",
+      "completed_at": "2026-05-25T07:51:16Z",
+      "proof": "commit ecf49e5 pushed; npm run check passed; safe-push completed"
     }
   ]
 }
