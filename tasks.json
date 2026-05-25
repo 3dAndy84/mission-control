@@ -5402,6 +5402,18 @@
       "started_at": "2026-05-25T16:00:15Z",
       "completed_at": "2026-05-25T16:02:57Z",
       "proof": "Updated case-screening-app/Case_Screening_Nieuwe_Screening_Tracker.xlsx: removed separate Artikel(en) column, aligned Nieuwe Screening with current app offence multi-select model, added Acties sheet for team task tracking with status/priority lookups, and verified workbook opens via openpyxl."
+    },
+    {
+      "id": "fix-strafbare-feiten-in-case-screening-tracker-wor",
+      "title": "Fix strafbare feiten in Case Screening tracker workbook",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-25T18:54:41Z",
+      "updated": "2026-05-25T18:54:41Z",
+      "started_at": "2026-05-25T18:54:41Z"
     }
   ]
 }
