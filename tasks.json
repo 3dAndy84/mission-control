@@ -5407,13 +5407,15 @@
       "id": "fix-strafbare-feiten-in-case-screening-tracker-wor",
       "title": "Fix strafbare feiten in Case Screening tracker workbook",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-25T18:54:41Z",
-      "updated": "2026-05-25T18:54:41Z",
-      "started_at": "2026-05-25T18:54:41Z"
+      "updated": "2026-05-25T18:56:29Z",
+      "started_at": "2026-05-25T18:54:41Z",
+      "completed_at": "2026-05-25T18:56:29Z",
+      "proof": "Updated workbook Strafbare feiten tab to original screening-form prio categories only; dropdown now points to 15 category rows; zip integrity and openpyxl load passed."
     }
   ]
 }
