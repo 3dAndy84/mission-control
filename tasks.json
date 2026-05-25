@@ -5388,6 +5388,18 @@
       "started_at": "2026-05-25T15:28:59Z",
       "completed_at": "2026-05-25T15:29:59Z",
       "proof": "Created new quick tunnel https://warrior-revisions-fluid-abilities.trycloudflare.com/ ; curl returned HTTP 200 and Playwright loaded KPSM Online Report."
+    },
+    {
+      "id": "update-case-screening-excel-sheet-with-current-app",
+      "title": "Update Case Screening Excel sheet with current app changes and task tracking sheet",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-25T16:00:15Z",
+      "updated": "2026-05-25T16:00:15Z",
+      "started_at": "2026-05-25T16:00:15Z"
     }
   ]
 }
