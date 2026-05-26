@@ -5416,6 +5416,18 @@
       "started_at": "2026-05-25T18:54:41Z",
       "completed_at": "2026-05-25T18:56:29Z",
       "proof": "Updated workbook Strafbare feiten tab to original screening-form prio categories only; dropdown now points to 15 category rows; zip integrity and openpyxl load passed."
+    },
+    {
+      "id": "create-new-cloudflare-link-for-police-portal",
+      "title": "Create new Cloudflare link for police portal",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "police-complaint-portal",
+      "created": "2026-05-26T11:55:40Z",
+      "updated": "2026-05-26T11:55:40Z",
+      "started_at": "2026-05-26T11:55:40Z"
     }
   ]
 }
