@@ -5435,13 +5435,15 @@
       "id": "fix-daily-self-eval-cron-failures",
       "title": "Fix Daily Self-Eval cron failures",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-27T19:51:32Z",
-      "updated": "2026-05-27T19:51:32Z",
-      "started_at": "2026-05-27T19:51:32Z"
+      "updated": "2026-05-27T19:54:00Z",
+      "started_at": "2026-05-27T19:51:32Z",
+      "completed_at": "2026-05-27T19:54:00Z",
+      "proof": "Cron patch applied; manual run manual:5a94fdd8-97a6-4227-b2c2-4e750a39d689:1779911529186:1 completed status ok in 85s"
     }
   ]
 }
