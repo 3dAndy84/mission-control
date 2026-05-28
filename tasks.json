@@ -5449,13 +5449,15 @@
       "id": "fix-daily-backup-cron-push-destination",
       "title": "Fix daily backup cron push destination",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infra",
       "created": "2026-05-28T12:03:49Z",
-      "updated": "2026-05-28T12:03:49Z",
-      "started_at": "2026-05-28T12:03:49Z"
+      "updated": "2026-05-28T12:06:01Z",
+      "started_at": "2026-05-28T12:03:49Z",
+      "completed_at": "2026-05-28T12:06:01Z",
+      "proof": "cron payload updated; manual run manual:ce6da4ec-a6fb-4e29-86ec-43950146efab:1779969919963:2 returned status ok with pre-commit auth skip"
     }
   ]
 }
