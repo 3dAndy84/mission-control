@@ -5515,13 +5515,15 @@
       "id": "clarify-automatexm-homepage-positioning",
       "title": "Clarify AutomateXM homepage positioning",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "automatexm",
       "created": "2026-05-29T12:16:10Z",
-      "updated": "2026-05-29T12:16:10Z",
-      "started_at": "2026-05-29T12:16:10Z"
+      "updated": "2026-05-29T12:18:03Z",
+      "started_at": "2026-05-29T12:16:10Z",
+      "completed_at": "2026-05-29T12:18:03Z",
+      "proof": "Updated automatexm/index.html hero positioning; deployed Pages preview https://390c0035.automatexm.pages.dev; verified deployed HTML contains new headline and lead; node automatexm/chat-widget.test.js passed"
     }
   ]
 }
