@@ -5486,6 +5486,18 @@
       "started_at": "2026-05-29T00:08:39Z",
       "completed_at": "2026-05-29T00:12:11Z",
       "proof": "Applied frontend-humanizer audit and patches to automatexm/index.html, work.html, about.html. Removed hero glow and decorative motion, squared off pill CTAs/buttons, reduced gradient SaaS surfaces, made CTA copy specific, changed Work page hero copy, replaced filler footer line. Verified node chat-widget.test.js, node --check chat-widget.js, node --check chat-widget.test.js, local asset reference check, local HTTP 200 for /, /work.html, /about.html, /chat-widget.js, git diff --check."
+    },
+    {
+      "id": "fix-remaining-automatexm-website-deploy-issues",
+      "title": "Fix remaining AutomateXM website deploy issues",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-29T00:15:19Z",
+      "updated": "2026-05-29T00:15:19Z",
+      "started_at": "2026-05-29T00:15:19Z"
     }
   ]
 }
