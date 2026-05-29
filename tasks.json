@@ -5463,13 +5463,15 @@
       "id": "run-relevant-tests-on-automatexm-website",
       "title": "Run relevant tests on automatexm website",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-29T00:02:24Z",
-      "updated": "2026-05-29T00:02:24Z",
-      "started_at": "2026-05-29T00:02:24Z"
+      "updated": "2026-05-29T00:04:32Z",
+      "started_at": "2026-05-29T00:02:24Z",
+      "completed_at": "2026-05-29T00:04:32Z",
+      "proof": "Ran automatexm local checks: node chat-widget.test.js passed; node --check chat-widget.js and chat-widget.test.js passed; local asset reference check passed; curl checks showed n8n-andy.xyz 200, cal.com/automatexm 200, Google Fonts CSS 200. Found automatexm.com DNS resolution failure from host and wrangler deploy --dry-run fails due missing entrypoint/assets config."
     }
   ]
 }
