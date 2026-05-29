@@ -5529,13 +5529,15 @@
       "id": "redesign-automatexm-homepage-first-page",
       "title": "Redesign AutomateXM homepage first page",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "automatexm",
       "created": "2026-05-29T12:18:59Z",
-      "updated": "2026-05-29T12:18:59Z",
-      "started_at": "2026-05-29T12:18:59Z"
+      "updated": "2026-05-29T12:24:30Z",
+      "started_at": "2026-05-29T12:18:59Z",
+      "completed_at": "2026-05-29T12:24:30Z",
+      "proof": "Redesigned AutomateXM homepage first viewport and services intro; deployed preview https://471a22ee.automatexm.pages.dev; verified deployed HTML and chat-widget CSS; node automatexm/chat-widget.test.js and node --check automatexm/chat-widget.js passed"
     }
   ]
 }
