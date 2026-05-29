@@ -5498,6 +5498,18 @@
       "created": "2026-05-29T00:15:19Z",
       "updated": "2026-05-29T00:20:39Z",
       "started_at": "2026-05-29T00:15:19Z"
+    },
+    {
+      "id": "fix-workspace-backup-github-auth",
+      "title": "Fix workspace backup GitHub auth",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-29T12:05:46Z",
+      "updated": "2026-05-29T12:05:46Z",
+      "started_at": "2026-05-29T12:05:46Z"
     }
   ]
 }
