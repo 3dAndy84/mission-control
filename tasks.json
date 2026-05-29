@@ -5458,6 +5458,18 @@
       "started_at": "2026-05-28T12:03:49Z",
       "completed_at": "2026-05-28T12:06:01Z",
       "proof": "cron payload updated; manual run manual:ce6da4ec-a6fb-4e29-86ec-43950146efab:1779969919963:2 returned status ok with pre-commit auth skip"
+    },
+    {
+      "id": "run-relevant-tests-on-automatexm-website",
+      "title": "Run relevant tests on automatexm website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-29T00:02:24Z",
+      "updated": "2026-05-29T00:02:24Z",
+      "started_at": "2026-05-29T00:02:24Z"
     }
   ]
 }
