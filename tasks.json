@@ -5491,12 +5491,12 @@
       "id": "fix-remaining-automatexm-website-deploy-issues",
       "title": "Fix remaining AutomateXM website deploy issues",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-29T00:15:19Z",
-      "updated": "2026-05-29T00:15:19Z",
+      "updated": "2026-05-29T00:20:39Z",
       "started_at": "2026-05-29T00:15:19Z"
     }
   ]
