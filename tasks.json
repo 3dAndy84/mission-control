@@ -5510,6 +5510,18 @@
       "created": "2026-05-29T12:05:46Z",
       "updated": "2026-05-29T12:08:58Z",
       "started_at": "2026-05-29T12:05:46Z"
+    },
+    {
+      "id": "clarify-automatexm-homepage-positioning",
+      "title": "Clarify AutomateXM homepage positioning",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "automatexm",
+      "created": "2026-05-29T12:16:10Z",
+      "updated": "2026-05-29T12:16:10Z",
+      "started_at": "2026-05-29T12:16:10Z"
     }
   ]
 }
