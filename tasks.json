@@ -5477,13 +5477,15 @@
       "id": "run-frontend-humanizer-on-automatexm-website",
       "title": "Run frontend-humanizer on AutomateXM website",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-29T00:08:39Z",
-      "updated": "2026-05-29T00:08:39Z",
-      "started_at": "2026-05-29T00:08:39Z"
+      "updated": "2026-05-29T00:12:11Z",
+      "started_at": "2026-05-29T00:08:39Z",
+      "completed_at": "2026-05-29T00:12:11Z",
+      "proof": "Applied frontend-humanizer audit and patches to automatexm/index.html, work.html, about.html. Removed hero glow and decorative motion, squared off pill CTAs/buttons, reduced gradient SaaS surfaces, made CTA copy specific, changed Work page hero copy, replaced filler footer line. Verified node chat-widget.test.js, node --check chat-widget.js, node --check chat-widget.test.js, local asset reference check, local HTTP 200 for /, /work.html, /about.html, /chat-widget.js, git diff --check."
     }
   ]
 }
