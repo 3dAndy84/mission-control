@@ -1,1 +1,1 @@
-{"status": "ok", "gateway": {"status": "online", "uptime": "3h 22m"}, "uptime": "3h 22m", "vectorDb": {"items": 2892}, "lastCheckpoint": "2026-04-19T14:40:46Z", "sessionSize": "live", "checked_at": "2026-04-19T14:40:46Z"}
+{"status": "ok", "gateway": {"status": "online", "uptime": "7h 22m"}, "uptime": "7h 22m", "vectorDb": {"items": 3941}, "lastCheckpoint": "2026-05-31T07:21:55Z", "sessionSize": "live", "checked_at": "2026-05-31T07:21:55Z"}
