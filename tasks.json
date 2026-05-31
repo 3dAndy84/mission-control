@@ -5566,6 +5566,18 @@
       "started_at": "2026-05-31T00:07:53Z",
       "completed_at": "2026-05-31T00:08:34Z",
       "proof": "Updated /home/clawd/.agents/skills/frontend-humanizer/SKILL.md with image-first build loop and live iteration/slop detection guidance from Saccc_c + dkundel posts."
+    },
+    {
+      "id": "apply-frontend-humanizer-to-automatexm-website",
+      "title": "Apply frontend-humanizer to AutomateXM website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-31T00:10:24Z",
+      "updated": "2026-05-31T00:10:24Z",
+      "started_at": "2026-05-31T00:10:24Z"
     }
   ]
 }
