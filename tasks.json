@@ -5599,13 +5599,15 @@
       "id": "simplify-automatexm-homepage-navigation-and-busine",
       "title": "Simplify AutomateXM homepage navigation and business explanation",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-31T01:28:43Z",
-      "updated": "2026-05-31T01:28:43Z",
-      "started_at": "2026-05-31T01:28:43Z"
+      "updated": "2026-05-31T01:31:04Z",
+      "started_at": "2026-05-31T01:28:43Z",
+      "completed_at": "2026-05-31T01:31:04Z",
+      "proof": "Simplified website nav to Work + Book workflow review; rewrote homepage hero and first services/explainer block to plainly explain AutomateXM; verified node chat-widget.test.js, git diff --check, Playwright no overflow at 375/320/1440, deployed preview https://ae479c6a.automatexm.pages.dev and confirmed deployed HTML."
     }
   ]
 }
