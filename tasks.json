@@ -5585,13 +5585,15 @@
       "id": "fix-automatexm-homepage-mobile-view",
       "title": "Fix AutomateXM homepage mobile view",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-31T01:22:53Z",
-      "updated": "2026-05-31T01:22:53Z",
-      "started_at": "2026-05-31T01:22:53Z"
+      "updated": "2026-05-31T01:25:54Z",
+      "started_at": "2026-05-31T01:22:53Z",
+      "completed_at": "2026-05-31T01:25:54Z",
+      "proof": "Mobile homepage tightened in automatexm/index.html; floating chat hidden under 520px in chat-widget.js; verified node chat-widget.test.js, git diff --check, local Playwright at 375/320/768/1440 with no overflow, deployed preview https://09bf95ea.automatexm.pages.dev and verified deployed mobile has no overflow."
     }
   ]
 }
