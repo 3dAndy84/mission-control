@@ -5594,6 +5594,18 @@
       "started_at": "2026-05-31T01:22:53Z",
       "completed_at": "2026-05-31T01:25:54Z",
       "proof": "Mobile homepage tightened in automatexm/index.html; floating chat hidden under 520px in chat-widget.js; verified node chat-widget.test.js, git diff --check, local Playwright at 375/320/768/1440 with no overflow, deployed preview https://09bf95ea.automatexm.pages.dev and verified deployed mobile has no overflow."
+    },
+    {
+      "id": "simplify-automatexm-homepage-navigation-and-busine",
+      "title": "Simplify AutomateXM homepage navigation and business explanation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-31T01:28:43Z",
+      "updated": "2026-05-31T01:28:43Z",
+      "started_at": "2026-05-31T01:28:43Z"
     }
   ]
 }
