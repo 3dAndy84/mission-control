@@ -5580,6 +5580,18 @@
       "started_at": "2026-05-31T00:10:24Z",
       "completed_at": "2026-05-31T00:15:10Z",
       "proof": "Patched automatexm/index.html with frontend-humanizer pass; verified node chat-widget.test.js; captured Playwright screenshots at 1440/768/375/320 with zero overflow; deployed Pages preview https://640c3940.automatexm.pages.dev and confirmed deployed HTML contains new copy/style."
+    },
+    {
+      "id": "fix-automatexm-homepage-mobile-view",
+      "title": "Fix AutomateXM homepage mobile view",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-05-31T01:22:53Z",
+      "updated": "2026-05-31T01:22:53Z",
+      "started_at": "2026-05-31T01:22:53Z"
     }
   ]
 }
