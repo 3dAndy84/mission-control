@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "build-hyperframes-operations-visual-for-automatexm",
+      "title": "Build HyperFrames operations visual for AutomateXM homepage",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "AutomateXM",
+      "created": "2026-05-31T11:38:41Z",
+      "updated": "2026-05-31T11:38:41Z",
+      "started_at": "2026-05-31T11:38:41Z"
     }
   ]
 }
