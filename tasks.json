@@ -5571,13 +5571,15 @@
       "id": "apply-frontend-humanizer-to-automatexm-website",
       "title": "Apply frontend-humanizer to AutomateXM website",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-05-31T00:10:24Z",
-      "updated": "2026-05-31T00:10:24Z",
-      "started_at": "2026-05-31T00:10:24Z"
+      "updated": "2026-05-31T00:15:10Z",
+      "started_at": "2026-05-31T00:10:24Z",
+      "completed_at": "2026-05-31T00:15:10Z",
+      "proof": "Patched automatexm/index.html with frontend-humanizer pass; verified node chat-widget.test.js; captured Playwright screenshots at 1440/768/375/320 with zero overflow; deployed Pages preview https://640c3940.automatexm.pages.dev and confirmed deployed HTML contains new copy/style."
     }
   ]
 }
