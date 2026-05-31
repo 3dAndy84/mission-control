@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-about-visibility-and-audit-automatexm-webs",
+      "title": "Restore About visibility and audit AutomateXM website claims",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "AutomateXM",
+      "created": "2026-05-31T11:28:10Z",
+      "updated": "2026-05-31T11:28:10Z",
+      "started_at": "2026-05-31T11:28:10Z"
     }
   ]
 }
