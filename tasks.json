@@ -5608,6 +5608,18 @@
       "started_at": "2026-05-31T01:28:43Z",
       "completed_at": "2026-05-31T01:31:04Z",
       "proof": "Simplified website nav to Work + Book workflow review; rewrote homepage hero and first services/explainer block to plainly explain AutomateXM; verified node chat-widget.test.js, git diff --check, Playwright no overflow at 375/320/1440, deployed preview https://ae479c6a.automatexm.pages.dev and confirmed deployed HTML."
+    },
+    {
+      "id": "fix-openclaw-registry-unavailable-alert",
+      "title": "Fix OpenClaw registry unavailable alert",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-05-31T07:19:34Z",
+      "updated": "2026-05-31T07:19:34Z",
+      "started_at": "2026-05-31T07:19:34Z"
     }
   ]
 }
