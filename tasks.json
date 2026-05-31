@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "deploy-automatexm-hyperframes-website-preview-to-c",
-      "title": "Deploy AutomateXM HyperFrames website preview to Cloudflare Pages",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "AutomateXM",
-      "created": "2026-05-31T12:01:00Z",
-      "updated": "2026-05-31T12:01:00Z",
-      "started_at": "2026-05-31T12:01:00Z"
     }
   ]
 }
