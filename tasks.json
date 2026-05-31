@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "redesign-automatexm-website-around-operator-led-ai",
+      "title": "Redesign AutomateXM website around operator-led AI consultancy positioning",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "AutomateXM",
+      "created": "2026-05-31T11:13:19Z",
+      "updated": "2026-05-31T11:13:19Z",
+      "started_at": "2026-05-31T11:13:19Z"
     }
   ]
 }
