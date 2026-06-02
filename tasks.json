@@ -140,13 +140,14 @@
       "id": "daily-self-eval-june-2-2026",
       "title": "Daily Self-Eval - June 2, 2026",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-02T06:00:23Z",
-      "updated": "2026-06-02T06:00:23Z",
-      "started_at": "2026-06-02T06:00:23Z"
+      "updated": "2026-06-02T06:01:48Z",
+      "started_at": "2026-06-02T06:00:23Z",
+      "completed_at": "2026-06-02T06:01:48Z"
     }
   ]
 }
