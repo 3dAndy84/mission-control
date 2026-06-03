@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "revamp-automatexm-website-layout",
-      "title": "Revamp AutomateXM website layout",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-03T13:47:53Z",
-      "updated": "2026-06-03T13:47:53Z",
-      "started_at": "2026-06-03T13:47:53Z"
     }
   ]
 }
