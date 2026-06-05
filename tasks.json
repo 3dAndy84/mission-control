@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "phase-2-memory-consolidation-for-home-clawd-codex-",
-      "title": "Phase 2 memory consolidation for /home/clawd/.codex/memories",
+      "id": "daily-self-eval-review-2026-06-05-conversations-up",
+      "title": "Daily self-eval: Review 2026-06-05 conversations, update mistakes/weaknesses, archive old entries",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
-      "agent": "codex",
-      "project": "memories",
-      "created": "2026-06-03T20:00:27Z",
-      "updated": "2026-06-03T20:01:13Z",
-      "started_at": "2026-06-03T20:00:27Z",
-      "completed_at": "2026-06-03T20:01:13Z",
-      "proof": "Created /home/clawd/.codex/memories/MEMORY.md and /home/clawd/.codex/memories/memory_summary.md; validated memory_summary.md starts with v1."
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-05T06:00:10Z",
+      "updated": "2026-06-05T06:00:10Z",
+      "started_at": "2026-06-05T06:00:10Z"
     }
   ]
 }
