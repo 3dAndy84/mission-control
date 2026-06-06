@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "update-valley-estate-buyer-phases",
+      "title": "Update Valley Estate buyer phases",
+      "description": "",
+      "status": "in-progress",
+      "priority": "low",
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-06-06T23:02:46Z",
+      "updated": "2026-06-06T23:02:46Z",
+      "started_at": "2026-06-06T23:02:46Z"
     }
   ]
 }
