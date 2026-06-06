@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-valley-estate-pricing-memo-and-rental-context",
+      "title": "Add Valley Estate pricing memo and rental context",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "codex",
+      "project": "Valley Estate",
+      "created": "2026-06-06T21:20:32Z",
+      "updated": "2026-06-06T21:20:32Z",
+      "started_at": "2026-06-06T21:20:32Z"
     }
   ]
 }
