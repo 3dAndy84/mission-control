@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-openclaw-model-fallback-from-minimax-to-gpt-5-",
-      "title": "Fix OpenClaw model fallback from MiniMax to GPT-5.5",
+      "id": "continue-valley-estate-project-website",
+      "title": "Continue Valley Estate project website",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "openclaw",
-      "created": "2026-06-06T14:14:29Z",
-      "updated": "2026-06-06T14:14:29Z",
-      "started_at": "2026-06-06T14:14:29Z"
+      "priority": "medium",
+      "agent": "codex",
+      "project": "Valley Estate",
+      "created": "2026-06-06T14:18:35Z",
+      "updated": "2026-06-06T14:18:35Z",
+      "started_at": "2026-06-06T14:18:35Z"
     }
   ]
 }
