@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "update-valley-estate-unit-details",
+      "title": "Update Valley Estate unit details",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "Valley Estate",
+      "created": "2026-06-06T17:58:03Z",
+      "updated": "2026-06-06T17:58:03Z",
+      "started_at": "2026-06-06T17:58:03Z"
     }
   ]
 }
