@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "replace-valley-estate-project-location-image",
-      "title": "Replace Valley Estate project location image",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "Valley Estate",
-      "created": "2026-06-06T19:17:43Z",
-      "updated": "2026-06-06T19:17:43Z",
-      "started_at": "2026-06-06T19:17:43Z"
     }
   ]
 }
