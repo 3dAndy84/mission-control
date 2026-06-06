@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-main-house-bedroom-count-to-valley-estate",
+      "title": "Add main house bedroom count to Valley Estate",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "Valley Estate",
+      "created": "2026-06-06T18:24:17Z",
+      "updated": "2026-06-06T18:24:17Z",
+      "started_at": "2026-06-06T18:24:17Z"
     }
   ]
 }
