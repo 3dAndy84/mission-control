@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "remove-valleyestate-pdf-source-links",
-      "title": "Remove ValleyEstate source links from pricing memo PDF",
-      "description": "",
-      "status": "in-progress",
-      "priority": "low",
-      "agent": "Codex",
-      "project": "valley-estate-site",
-      "created": "2026-06-06T22:09:13Z",
-      "updated": "2026-06-06T22:09:13Z",
-      "started_at": "2026-06-06T22:09:13Z"
     }
   ]
 }
