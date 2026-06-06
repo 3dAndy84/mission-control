@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "run-post-build-gate-on-valley-estate-site",
+      "title": "Run post-build gate on Valley Estate site",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "Valley Estate",
+      "created": "2026-06-06T16:37:45Z",
+      "updated": "2026-06-06T16:37:45Z",
+      "started_at": "2026-06-06T16:37:45Z"
     }
   ]
 }
