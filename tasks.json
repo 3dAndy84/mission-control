@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-review-conversations-git-log-updat",
-      "title": "Daily self-eval: Review conversations, git log, update mistakes/weaknesses files",
+      "id": "fix-openclaw-model-fallback-from-minimax-to-gpt-5-",
+      "title": "Fix OpenClaw model fallback from MiniMax to GPT-5.5",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-06T06:00:20Z",
-      "updated": "2026-06-06T06:01:38Z",
-      "started_at": "2026-06-06T06:00:20Z",
-      "completed_at": "2026-06-06T06:01:38Z",
-      "proof": "Committed updates to mistakes.md and current-weaknesses.md with June 6 violation"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "openclaw",
+      "created": "2026-06-06T14:14:29Z",
+      "updated": "2026-06-06T14:14:29Z",
+      "started_at": "2026-06-06T14:14:29Z"
     }
   ]
 }
