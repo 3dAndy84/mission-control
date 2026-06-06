@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "professionalize-valley-estate-buyer-copy",
+      "title": "Professionalize Valley Estate buyer-facing copy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-06-06T22:32:44Z",
+      "updated": "2026-06-06T22:32:44Z",
+      "started_at": "2026-06-06T22:32:44Z"
     }
   ]
 }
