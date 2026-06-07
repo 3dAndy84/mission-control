@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "valley-estate-product-design-pass",
-      "title": "Run product design pass on Valley Estate website",
+      "id": "revamp-automatexm-product-design",
+      "title": "Revamp AutomateXM website product design",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
+      "priority": "high",
       "agent": "Codex",
-      "project": "valley-estate-site",
-      "created": "2026-06-07T00:07:56Z",
-      "updated": "2026-06-07T00:07:56Z",
-      "started_at": "2026-06-07T00:07:56Z"
+      "project": "AutomateXM",
+      "created": "2026-06-07T00:09:43Z",
+      "updated": "2026-06-07T00:09:43Z",
+      "started_at": "2026-06-07T00:09:43Z"
     }
   ]
 }
