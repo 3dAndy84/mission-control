@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-automatexm-about-section-personal-tone",
+      "title": "Restore AutomateXM about section personal tone",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-07T01:23:33Z",
+      "updated": "2026-06-07T01:23:33Z",
+      "started_at": "2026-06-07T01:23:33Z"
     }
   ]
 }
