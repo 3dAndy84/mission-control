@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "professional-copy-pass-automatexm",
+      "title": "Professional copy pass AutomateXM website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-06-07T00:19:07Z",
+      "updated": "2026-06-07T00:19:07Z",
+      "started_at": "2026-06-07T00:19:07Z"
     }
   ]
 }
