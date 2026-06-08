@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval",
-      "title": "Daily Self-Eval",
+      "id": "daily-self-evaluation",
+      "title": "Daily self-evaluation",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-06-07T06:00:13Z",
-      "updated": "2026-06-07T06:00:13Z",
-      "started_at": "2026-06-07T06:00:13Z"
+      "created": "2026-06-08T06:00:15Z",
+      "updated": "2026-06-08T06:00:15Z",
+      "started_at": "2026-06-08T06:00:15Z"
     }
   ]
 }
