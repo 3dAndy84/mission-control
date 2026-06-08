@@ -140,13 +140,14 @@
       "id": "daily-self-evaluation",
       "title": "Daily self-evaluation",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-08T06:00:15Z",
-      "updated": "2026-06-08T06:00:15Z",
-      "started_at": "2026-06-08T06:00:15Z"
+      "updated": "2026-06-08T06:01:36Z",
+      "started_at": "2026-06-08T06:00:15Z",
+      "completed_at": "2026-06-08T06:01:36Z"
     }
   ]
 }
