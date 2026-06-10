@@ -137,17 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-june-9-2026",
-      "title": "Daily Self-Eval - June 9, 2026",
+      "id": "update-n8n-safely",
+      "title": "Update n8n safely",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-09T06:00:18Z",
-      "updated": "2026-06-09T06:01:55Z",
-      "started_at": "2026-06-09T06:00:18Z",
-      "completed_at": "2026-06-09T06:01:55Z"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "infra",
+      "created": "2026-06-10T14:47:10Z",
+      "updated": "2026-06-10T14:47:10Z",
+      "started_at": "2026-06-10T14:47:10Z"
     }
   ]
 }
