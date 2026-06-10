@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "update-n8n-safely",
-      "title": "Update n8n safely",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "infra",
-      "created": "2026-06-10T14:47:10Z",
-      "updated": "2026-06-10T14:47:10Z",
-      "started_at": "2026-06-10T14:47:10Z"
     }
   ]
 }
