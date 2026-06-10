@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-fix-review-findings",
+      "title": "Fix case screening review findings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-06-10T17:43:49Z",
+      "updated": "2026-06-10T17:43:49Z",
+      "started_at": "2026-06-10T17:43:49Z"
     }
   ]
 }
