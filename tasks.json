@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "daily-self-evaluation-for-2026-06-12",
+      "title": "Daily self-evaluation for 2026-06-12",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-12T06:00:26Z",
+      "updated": "2026-06-12T06:00:26Z",
+      "started_at": "2026-06-12T06:00:26Z"
     }
   ]
 }
