@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-source-links-to-valley-estate-rental-examples",
+      "title": "Add source links to Valley Estate rental examples",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "ops",
+      "project": "valley-estate",
+      "created": "2026-06-13T19:01:58Z",
+      "updated": "2026-06-13T19:01:58Z",
+      "started_at": "2026-06-13T19:01:58Z"
     }
   ]
 }
