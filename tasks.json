@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-evaluation-for-2026-06-13",
-      "title": "Daily self-evaluation for 2026-06-13",
+      "id": "fix-valley-estate-pre-sale-website-product-design-",
+      "title": "Fix Valley Estate pre-sale website product-design issues",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-13T06:00:11Z",
-      "updated": "2026-06-13T06:00:56Z",
-      "started_at": "2026-06-13T06:00:11Z",
-      "completed_at": "2026-06-13T06:00:56Z",
-      "proof": "Updated mistakes.md with task-start discipline violation, updated current-weaknesses.md with regression note, committed changes"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "valley-estate",
+      "created": "2026-06-13T18:33:25Z",
+      "updated": "2026-06-13T18:33:25Z",
+      "started_at": "2026-06-13T18:33:25Z"
     }
   ]
 }
