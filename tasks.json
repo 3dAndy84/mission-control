@@ -140,13 +140,15 @@
       "id": "daily-self-evaluation-for-2026-06-13",
       "title": "Daily self-evaluation for 2026-06-13",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-13T06:00:11Z",
-      "updated": "2026-06-13T06:00:11Z",
-      "started_at": "2026-06-13T06:00:11Z"
+      "updated": "2026-06-13T06:00:56Z",
+      "started_at": "2026-06-13T06:00:11Z",
+      "completed_at": "2026-06-13T06:00:56Z",
+      "proof": "Updated mistakes.md with task-start discipline violation, updated current-weaknesses.md with regression note, committed changes"
     }
   ]
 }
