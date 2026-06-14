@@ -140,13 +140,15 @@
       "id": "daily-self-eval-june-14-2026",
       "title": "Daily Self-Eval - June 14, 2026",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-14T06:00:23Z",
-      "updated": "2026-06-14T06:00:23Z",
-      "started_at": "2026-06-14T06:00:23Z"
+      "updated": "2026-06-14T06:01:13Z",
+      "started_at": "2026-06-14T06:00:23Z",
+      "completed_at": "2026-06-14T06:01:13Z",
+      "proof": "Self-eval completed: logged #discipline violation for task-start order, updated mistakes.md and current-weaknesses.md, committed changes"
     }
   ]
 }
