@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-openclaw-memory-core-migration-warnings",
+      "title": "Fix OpenClaw Memory Core migration warnings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "openclaw",
+      "created": "2026-06-14T21:49:19Z",
+      "updated": "2026-06-14T21:49:19Z",
+      "started_at": "2026-06-14T21:49:19Z"
     }
   ]
 }
