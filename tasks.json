@@ -135,32 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "phase-2-memory-consolidation-in-home-clawd-codex-m",
-      "title": "Phase 2 memory consolidation in /home/clawd/.codex/memories",
-      "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "codex-memory",
-      "created": "2026-06-14T21:36:52Z",
-      "updated": "2026-06-14T21:37:59Z",
-      "started_at": "2026-06-14T21:36:52Z",
-      "completed_at": "2026-06-14T21:37:59Z",
-      "proof": "Updated MEMORY.md and memory_summary.md for OpenClaw GPT-5.5 fallback/SecretRefs rollout; verified v1 header and rollout provenance."
-    },
-    {
-      "id": "check-openclaw-codex-token-health",
-      "title": "Check OpenClaw Codex token health",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "openclaw",
-      "created": "2026-06-14T21:37:26Z",
-      "updated": "2026-06-14T21:37:26Z",
-      "started_at": "2026-06-14T21:37:26Z"
     }
   ]
 }
