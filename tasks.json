@@ -147,6 +147,18 @@
       "created": "2026-06-14T21:36:52Z",
       "updated": "2026-06-14T21:36:52Z",
       "started_at": "2026-06-14T21:36:52Z"
+    },
+    {
+      "id": "check-openclaw-codex-token-health",
+      "title": "Check OpenClaw Codex token health",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "openclaw",
+      "created": "2026-06-14T21:37:26Z",
+      "updated": "2026-06-14T21:37:26Z",
+      "started_at": "2026-06-14T21:37:26Z"
     }
   ]
 }
