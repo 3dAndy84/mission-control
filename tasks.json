@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "build-ptxai-style-scalpbot-control-dashboard",
-      "title": "Build PTXAI-style scalpbot control dashboard",
+      "id": "implement-ptxai-style-scalpbot-dashboard",
+      "title": "Implement PTXAI-style scalpbot dashboard",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-16T14:12:30Z",
-      "updated": "2026-06-16T14:12:30Z",
-      "started_at": "2026-06-16T14:12:30Z"
+      "agent": "Codex",
+      "project": "scalpbot",
+      "created": "2026-06-16T14:14:34Z",
+      "updated": "2026-06-16T14:14:34Z",
+      "started_at": "2026-06-16T14:14:34Z"
     }
   ]
 }
