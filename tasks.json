@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "improve-scalpbot-trade-results-and-skip-scanning",
+      "title": "Improve scalpbot trade results and skip scanning",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-16T20:52:41Z",
+      "updated": "2026-06-16T20:52:41Z",
+      "started_at": "2026-06-16T20:52:41Z"
     }
   ]
 }
