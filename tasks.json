@@ -140,13 +140,15 @@
       "id": "run-scalpbot-preview-through-relevant-skills",
       "title": "Run scalpbot preview through relevant skills",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-16T19:52:40Z",
-      "updated": "2026-06-16T19:52:40Z",
-      "started_at": "2026-06-16T19:52:40Z"
+      "updated": "2026-06-16T19:52:52Z",
+      "started_at": "2026-06-16T19:52:40Z",
+      "completed_at": "2026-06-16T19:52:52Z",
+      "proof": "Applied task-lifecycle, app-test, and diff-reviewer routing. Verified current app diff is empty; reviewed latest scalpbot rotator commit scope; ran unittest discover for scalping tests: 35 OK; ran node --test web/scalpbot.test.js: pass; verified public URL 401 without auth and 200 with current auth."
     }
   ]
 }
