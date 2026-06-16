@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-scalpbot-preview-login",
-      "title": "Fix scalpbot preview login",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-16T19:16:56Z",
-      "updated": "2026-06-16T19:16:56Z",
-      "started_at": "2026-06-16T19:16:56Z"
     }
   ]
 }
