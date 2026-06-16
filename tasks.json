@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "run-scalpbot-preview-through-relevant-skills",
+      "title": "Run scalpbot preview through relevant skills",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-16T19:52:40Z",
+      "updated": "2026-06-16T19:52:40Z",
+      "started_at": "2026-06-16T19:52:40Z"
     }
   ]
 }
