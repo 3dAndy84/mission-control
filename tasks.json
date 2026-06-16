@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "implement-ptxai-style-scalpbot-dashboard",
-      "title": "Implement PTXAI-style scalpbot dashboard",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "scalpbot",
-      "created": "2026-06-16T14:14:34Z",
-      "updated": "2026-06-16T14:14:34Z",
-      "started_at": "2026-06-16T14:14:34Z"
     }
   ]
 }
