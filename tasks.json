@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "build-web-app-for-paper-scalping-bot",
-      "title": "Build web app for paper scalping bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-16T11:56:01Z",
-      "updated": "2026-06-16T11:56:01Z",
-      "started_at": "2026-06-16T11:56:01Z"
     }
   ]
 }
