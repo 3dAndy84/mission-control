@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "expand-scalpbot-pair-universe-and-add-past-trades-",
+      "title": "Expand scalpbot pair universe and add past trades tab",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-16T21:08:08Z",
+      "updated": "2026-06-16T21:08:08Z",
+      "started_at": "2026-06-16T21:08:08Z"
     }
   ]
 }
