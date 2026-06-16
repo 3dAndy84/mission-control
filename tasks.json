@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-scalpbot-ai-pair-rotator",
+      "title": "Add 5-minute AI pair rotator to scalpbot dashboard",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-16T14:59:11Z",
+      "updated": "2026-06-16T14:59:11Z",
+      "started_at": "2026-06-16T14:59:11Z"
     }
   ]
 }
