@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "diagnose-and-fix-trading-bot-502",
-      "title": "Diagnose and fix Trading Bot 502",
+      "id": "stabilize-kraken-paper-trading-app-hosting-on-vps",
+      "title": "Stabilize Kraken paper trading app hosting on VPS",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-17T16:10:55Z",
-      "updated": "2026-06-17T16:10:55Z",
-      "started_at": "2026-06-17T16:10:55Z"
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-17T16:15:52Z",
+      "updated": "2026-06-17T16:15:52Z",
+      "started_at": "2026-06-17T16:15:52Z"
     }
   ]
 }
