@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "connect-scalpbot-bybit-public-ohlcv-evidence-feed",
-      "title": "Connect scalpbot Bybit public OHLCV evidence feed",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-17T06:30:09Z",
-      "updated": "2026-06-17T06:30:09Z",
-      "started_at": "2026-06-17T06:30:09Z"
     }
   ]
 }
