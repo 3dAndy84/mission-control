@@ -140,13 +140,15 @@
       "id": "daily-self-eval",
       "title": "Daily self-eval",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-17T06:00:12Z",
-      "updated": "2026-06-17T06:00:12Z",
-      "started_at": "2026-06-17T06:00:12Z"
+      "updated": "2026-06-17T06:01:26Z",
+      "started_at": "2026-06-17T06:00:12Z",
+      "completed_at": "2026-06-17T06:01:26Z",
+      "proof": "Self-eval completed: task-start discipline restored, mistakes.md and current-weaknesses.md updated, changes committed"
     }
   ]
 }
