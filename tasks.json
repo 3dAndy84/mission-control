@@ -140,13 +140,15 @@
       "id": "fix-scalpbot-login-issue",
       "title": "Fix Scalpbot login issue",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-17T01:20:30Z",
-      "updated": "2026-06-17T01:20:30Z",
-      "started_at": "2026-06-17T01:20:30Z"
+      "updated": "2026-06-17T01:21:59Z",
+      "started_at": "2026-06-17T01:20:30Z",
+      "completed_at": "2026-06-17T01:21:59Z",
+      "proof": "Verified live Scalpbot on port 8787 requires Basic Auth; running process has SCALPWEB_USER and SCALPWEB_PASSWORD set. Authenticated curl to / and /api/status returned HTTP 200. Sent group guidance to use incognito/private window and sent Andy private login guidance without exposing password in group."
     }
   ]
 }
