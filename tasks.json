@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-trading-bot-mobile-dashboard-view",
-      "title": "Fix trading bot mobile dashboard view",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-17T21:11:42Z",
-      "updated": "2026-06-17T21:11:42Z",
-      "started_at": "2026-06-17T21:11:42Z"
     }
   ]
 }
