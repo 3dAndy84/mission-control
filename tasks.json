@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "test-trading-time-window-filters",
-      "title": "Test trading time window filters",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-18T04:28:32Z",
-      "updated": "2026-06-18T04:28:32Z",
-      "started_at": "2026-06-18T04:28:32Z"
     }
   ]
 }
