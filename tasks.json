@@ -147,6 +147,18 @@
       "created": "2026-06-18T21:42:07Z",
       "updated": "2026-06-18T21:42:07Z",
       "started_at": "2026-06-18T21:42:07Z"
+    },
+    {
+      "id": "frontend-humanizer-pass-automatexm",
+      "title": "Frontend-humanizer pass AutomateXM website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-06-18T21:43:26Z",
+      "updated": "2026-06-18T21:43:26Z",
+      "started_at": "2026-06-18T21:43:26Z"
     }
   ]
 }
