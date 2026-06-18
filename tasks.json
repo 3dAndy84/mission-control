@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "expand-kraken-strategy-lab-pair-universe",
-      "title": "Expand Kraken strategy lab pair universe",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-18T04:05:36Z",
-      "updated": "2026-06-18T04:05:36Z",
-      "started_at": "2026-06-18T04:05:36Z"
     }
   ]
 }
