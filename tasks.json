@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-modern-motion-automatexm",
+      "title": "Add modern motion to AutomateXM website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-06-18T23:18:54Z",
+      "updated": "2026-06-18T23:18:54Z",
+      "started_at": "2026-06-18T23:18:54Z"
     }
   ]
 }
