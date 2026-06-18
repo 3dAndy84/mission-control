@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-scalpbot-strategy-and-algorithm-from-paper-",
-      "title": "Review scalpbot strategy and algorithm from paper results",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-18T00:37:08Z",
-      "updated": "2026-06-18T00:37:08Z",
-      "started_at": "2026-06-18T00:37:08Z"
     }
   ]
 }
