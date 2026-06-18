@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "build-positive-aggregate-strategy-selection-gate",
+      "title": "Build positive aggregate strategy selection gate",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-18T04:15:34Z",
+      "updated": "2026-06-18T04:15:34Z",
+      "started_at": "2026-06-18T04:15:34Z"
     }
   ]
 }
