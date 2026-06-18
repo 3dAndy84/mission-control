@@ -135,32 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "valley-estate-amended-frontend-humanizer",
-      "title": "Run amended frontend-humanizer on Valley Estate website",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "valley-estate-site",
-      "created": "2026-06-18T18:24:16Z",
-      "updated": "2026-06-18T18:24:16Z",
-      "started_at": "2026-06-18T18:24:16Z"
-    },
-    {
-      "id": "phase-2-memory-consolidation-for-new-kraken-scalpb",
-      "title": "Phase 2 memory consolidation for new Kraken scalpbot rollout",
-      "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "codex-memories",
-      "created": "2026-06-18T18:24:38Z",
-      "updated": "2026-06-18T18:25:57Z",
-      "started_at": "2026-06-18T18:24:38Z",
-      "completed_at": "2026-06-18T18:25:57Z",
-      "proof": "Updated /home/clawd/.codex/memories/MEMORY.md with a new trading-command-center Kraken scalpbot block and refreshed /home/clawd/.codex/memories/memory_summary.md with 2026-06-17 routing plus cross-task preferences."
     }
   ]
 }
