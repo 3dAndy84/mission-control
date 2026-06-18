@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-scalpbot-trades-and-improve-profitability",
-      "title": "Review scalpbot trades and improve profitability",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-06-18T20:20:24Z",
-      "updated": "2026-06-18T20:20:24Z",
-      "started_at": "2026-06-18T20:20:24Z"
     }
   ]
 }
