@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-trading-strategy-against-older-bybit-xtb-pa",
-      "title": "Review trading strategy against older Bybit XTB pair setup",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-18T10:52:04Z",
-      "updated": "2026-06-18T10:52:04Z",
-      "started_at": "2026-06-18T10:52:04Z"
     }
   ]
 }
