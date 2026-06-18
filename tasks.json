@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-current-trading-bot-strategy-losses",
-      "title": "Review current trading bot strategy losses",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-18T09:45:31Z",
-      "updated": "2026-06-18T09:45:31Z",
-      "started_at": "2026-06-18T09:45:31Z"
     }
   ]
 }
