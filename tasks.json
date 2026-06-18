@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "add-scalpbot-selected-pair-skip-audit-evidence",
-      "title": "Add scalpbot selected-pair skip audit evidence",
+      "id": "improve-automatexm-motion-readability",
+      "title": "Improve AutomateXM motion readability",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
+      "priority": "high",
       "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-06-18T23:42:23Z",
-      "updated": "2026-06-18T23:42:23Z",
-      "started_at": "2026-06-18T23:42:23Z"
+      "project": "AutomateXM",
+      "created": "2026-06-18T23:44:54Z",
+      "updated": "2026-06-18T23:44:54Z",
+      "started_at": "2026-06-18T23:44:54Z"
     }
   ]
 }
