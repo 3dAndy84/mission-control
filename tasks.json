@@ -137,17 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-june-18-2026",
-      "title": "Daily Self-Eval - June 18, 2026",
+      "id": "review-current-trading-bot-strategy-losses",
+      "title": "Review current trading bot strategy losses",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-06-18T06:00:17Z",
-      "updated": "2026-06-18T06:01:18Z",
-      "started_at": "2026-06-18T06:00:17Z",
-      "completed_at": "2026-06-18T06:01:18Z"
+      "created": "2026-06-18T09:45:31Z",
+      "updated": "2026-06-18T09:45:31Z",
+      "started_at": "2026-06-18T09:45:31Z"
     }
   ]
 }
