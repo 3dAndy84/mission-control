@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "rebalance-automatexm-positioning",
-      "title": "Rebalance AutomateXM positioning beyond AI",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "AutomateXM",
-      "created": "2026-06-18T22:58:46Z",
-      "updated": "2026-06-18T22:58:46Z",
-      "started_at": "2026-06-18T22:58:46Z"
     }
   ]
 }
