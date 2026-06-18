@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "promote-selected-kraken-research-basket-to-paper-m",
+      "title": "Promote selected Kraken research basket to paper mode",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-18T10:05:13Z",
+      "updated": "2026-06-18T10:05:13Z",
+      "started_at": "2026-06-18T10:05:13Z"
     }
   ]
 }
