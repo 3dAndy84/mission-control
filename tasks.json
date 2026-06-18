@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-scalpbot-forward-profitability-validation",
+      "title": "Add scalpbot forward profitability validation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-06-18T21:42:07Z",
+      "updated": "2026-06-18T21:42:07Z",
+      "started_at": "2026-06-18T21:42:07Z"
     }
   ]
 }
