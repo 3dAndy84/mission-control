@@ -147,6 +147,18 @@
       "created": "2026-06-18T18:24:16Z",
       "updated": "2026-06-18T18:24:16Z",
       "started_at": "2026-06-18T18:24:16Z"
+    },
+    {
+      "id": "phase-2-memory-consolidation-for-new-kraken-scalpb",
+      "title": "Phase 2 memory consolidation for new Kraken scalpbot rollout",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "codex",
+      "project": "codex-memories",
+      "created": "2026-06-18T18:24:38Z",
+      "updated": "2026-06-18T18:24:38Z",
+      "started_at": "2026-06-18T18:24:38Z"
     }
   ]
 }
