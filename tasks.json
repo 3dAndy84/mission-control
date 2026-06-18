@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "valley-estate-rental-example-links",
+      "title": "Restore Valley Estate rental example links",
+      "description": "",
+      "status": "in-progress",
+      "priority": "low",
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-06-18T18:37:01Z",
+      "updated": "2026-06-18T18:37:01Z",
+      "started_at": "2026-06-18T18:37:01Z"
     }
   ]
 }
