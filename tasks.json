@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-kraken-universe-backtest",
+      "title": "Add Kraken universe backtest",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-18T03:35:18Z",
+      "updated": "2026-06-18T03:35:18Z",
+      "started_at": "2026-06-18T03:35:18Z"
     }
   ]
 }
