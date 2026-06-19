@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "regenerate-automatexm-hero-video-typography",
-      "title": "Regenerate AutomateXM hero video typography",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "AutomateXM",
-      "created": "2026-06-19T00:16:23Z",
-      "updated": "2026-06-19T00:16:23Z",
-      "started_at": "2026-06-19T00:16:23Z"
     }
   ]
 }
