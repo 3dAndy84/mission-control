@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-and-broaden-kraken-scalpbot-pair-validation",
+      "title": "Review and broaden Kraken scalpbot pair validation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-06-19T00:12:58Z",
+      "updated": "2026-06-19T00:12:58Z",
+      "started_at": "2026-06-19T00:12:58Z"
     }
   ]
 }
