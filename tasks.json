@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "enforce-scalpbot-15-minute-stale-exit",
-      "title": "Enforce scalpbot 15 minute stale exit",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-06-19T00:06:56Z",
-      "updated": "2026-06-19T00:06:56Z",
-      "started_at": "2026-06-19T00:06:56Z"
     }
   ]
 }
