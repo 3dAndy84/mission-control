@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-scalpbot-live-evidence-after-pair-broadenin",
-      "title": "Review scalpbot live evidence after pair broadening",
+      "id": "design-kraken-self-improving-strategy-loop-from-x-",
+      "title": "Design Kraken self-improving strategy loop from X reference",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-06-19T14:28:56Z",
-      "updated": "2026-06-19T14:28:56Z",
-      "started_at": "2026-06-19T14:28:56Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-19T22:00:39Z",
+      "updated": "2026-06-19T22:00:39Z",
+      "started_at": "2026-06-19T22:00:39Z"
     }
   ]
 }
