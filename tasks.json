@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "design-kraken-self-improving-strategy-loop-from-x-",
-      "title": "Design Kraken self-improving strategy loop from X reference",
+      "id": "diagnose-kraken-paper-bot-excessive-skips",
+      "title": "Diagnose Kraken paper bot excessive skips",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-06-19T22:00:39Z",
-      "updated": "2026-06-19T22:01:07Z",
-      "started_at": "2026-06-19T22:00:39Z",
-      "completed_at": "2026-06-19T22:01:07Z",
-      "proof": "Fetched X post via fixupx/web_fetch; extracted self-improving trading-agent pattern; mapped it to Kraken paper bot as weekly scorer + one-variable experiment loop with live-order guardrails."
+      "created": "2026-06-19T22:05:26Z",
+      "updated": "2026-06-19T22:05:26Z",
+      "started_at": "2026-06-19T22:05:26Z"
     }
   ]
 }
