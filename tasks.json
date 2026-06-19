@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "soften-automatexm-hero-video-opening",
+      "title": "Soften AutomateXM hero video opening",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-06-19T00:40:13Z",
+      "updated": "2026-06-19T00:40:13Z",
+      "started_at": "2026-06-19T00:40:13Z"
     }
   ]
 }
