@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "reset-scalpbot-app-for-fresh-paper-trades",
+      "title": "Reset scalpbot app for fresh paper trades",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-19T22:14:24Z",
+      "updated": "2026-06-19T22:14:24Z",
+      "started_at": "2026-06-19T22:14:24Z"
     }
   ]
 }
