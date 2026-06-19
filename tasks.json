@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-forward-scalpbot-trades-and-improve-profita",
+      "title": "Review forward scalpbot trades and improve profitability",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-06-19T00:31:52Z",
+      "updated": "2026-06-19T00:31:52Z",
+      "started_at": "2026-06-19T00:31:52Z"
     }
   ]
 }
