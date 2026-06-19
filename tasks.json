@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "continue-scalpbot-profitability-pair-broadening",
+      "title": "Continue scalpbot profitability pair broadening",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-06-19T14:06:32Z",
+      "updated": "2026-06-19T14:06:32Z",
+      "started_at": "2026-06-19T14:06:32Z"
     }
   ]
 }
