@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "simplify-scalpbot-app-surface",
+      "title": "Simplify scalpbot app surface",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-20T11:06:10Z",
+      "updated": "2026-06-20T11:06:10Z",
+      "started_at": "2026-06-20T11:06:10Z"
     }
   ]
 }
