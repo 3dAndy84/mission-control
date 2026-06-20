@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-live-kraken-data-training-loop-for-scalpbot",
+      "title": "Add live Kraken data training loop for scalpbot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-20T01:31:59Z",
+      "updated": "2026-06-20T01:31:59Z",
+      "started_at": "2026-06-20T01:31:59Z"
     }
   ]
 }
