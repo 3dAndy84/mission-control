@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-losing-scalpbot-strategy-performance",
-      "title": "Review losing scalpbot strategy performance",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-20T00:25:16Z",
-      "updated": "2026-06-20T00:25:16Z",
-      "started_at": "2026-06-20T00:25:16Z"
     }
   ]
 }
