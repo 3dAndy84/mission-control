@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-research-run-path-while-paper-trading-is-locke",
+      "title": "Add research-run path while paper trading is locked",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-20T00:50:19Z",
+      "updated": "2026-06-20T00:50:19Z",
+      "started_at": "2026-06-20T00:50:19Z"
     }
   ]
 }
