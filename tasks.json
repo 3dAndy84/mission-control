@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "build-cost-aware-kraken-research-mode-before-paper",
+      "title": "Build cost-aware Kraken research mode before paper restart",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-20T00:28:47Z",
+      "updated": "2026-06-20T00:28:47Z",
+      "started_at": "2026-06-20T00:28:47Z"
     }
   ]
 }
