@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "reset-scalpbot-app-while-keeping-research-lock",
-      "title": "Reset scalpbot app while keeping research lock",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-20T00:44:57Z",
-      "updated": "2026-06-20T00:44:57Z",
-      "started_at": "2026-06-20T00:44:57Z"
     }
   ]
 }
