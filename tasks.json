@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "schedule-scalpbot-live-data-training-loop",
-      "title": "Schedule scalpbot live-data training loop",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-20T10:31:19Z",
-      "updated": "2026-06-20T10:31:19Z",
-      "started_at": "2026-06-20T10:31:19Z"
     }
   ]
 }
