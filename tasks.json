@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "archive-old-polymarket-baggage-from-scalpbot-repo",
-      "title": "Archive old Polymarket baggage from scalpbot repo",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-20T11:22:24Z",
-      "updated": "2026-06-20T11:22:24Z",
-      "started_at": "2026-06-20T11:22:24Z"
     }
   ]
 }
