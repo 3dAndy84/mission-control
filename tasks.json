@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "build-proof-first-profitable-scalpbot-dashboard-an",
-      "title": "Build proof-first profitable scalpbot dashboard and training gate",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-20T11:40:42Z",
-      "updated": "2026-06-20T11:40:42Z",
-      "started_at": "2026-06-20T11:40:42Z"
     }
   ]
 }
