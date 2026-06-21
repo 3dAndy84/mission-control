@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "replace-kraken-bot-with-freqtrade-okx-dry-run-bot",
-      "title": "replace kraken bot with freqtrade okx dry-run bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-21T19:23:05Z",
-      "updated": "2026-06-21T19:23:05Z",
-      "started_at": "2026-06-21T19:23:05Z"
     }
   ]
 }
