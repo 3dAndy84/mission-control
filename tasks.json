@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "add-scalpbot-durable-candidate-registry",
-      "title": "Add scalpbot durable candidate registry",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-21T01:47:24Z",
-      "updated": "2026-06-21T01:47:24Z",
-      "started_at": "2026-06-21T01:47:24Z"
     }
   ]
 }
