@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "start-freqtrade-okx-dry-run-trading",
-      "title": "start freqtrade okx dry-run trading",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-21T20:03:32Z",
-      "updated": "2026-06-21T20:03:32Z",
-      "started_at": "2026-06-21T20:03:32Z"
     }
   ]
 }
