@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "tune-freqtrade-okx-strategy-dry-run-v2",
+      "title": "tune freqtrade okx strategy dry-run v2",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-21T21:22:48Z",
+      "updated": "2026-06-21T21:22:48Z",
+      "started_at": "2026-06-21T21:22:48Z"
     }
   ]
 }
