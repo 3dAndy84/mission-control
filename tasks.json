@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "broaden-freqtrade-okx-dry-run-pair-list",
+      "title": "broaden freqtrade okx dry-run pair list",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-21T20:54:45Z",
+      "updated": "2026-06-21T20:54:45Z",
+      "started_at": "2026-06-21T20:54:45Z"
     }
   ]
 }
