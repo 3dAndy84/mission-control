@@ -140,13 +140,14 @@
       "id": "daily-self-eval-2026-06-21",
       "title": "Daily Self-Eval - 2026-06-21",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-06-21T06:00:19Z",
-      "updated": "2026-06-21T06:00:19Z",
-      "started_at": "2026-06-21T06:00:19Z"
+      "updated": "2026-06-21T06:01:42Z",
+      "started_at": "2026-06-21T06:00:19Z",
+      "completed_at": "2026-06-21T06:01:42Z"
     }
   ]
 }
