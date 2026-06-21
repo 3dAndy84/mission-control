@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "replace-kraken-ai-bot-url",
+      "title": "Replace Kraken AI bot URL reference",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-06-21T19:13:31Z",
+      "updated": "2026-06-21T19:13:31Z",
+      "started_at": "2026-06-21T19:13:31Z"
     }
   ]
 }
