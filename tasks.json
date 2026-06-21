@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-scalpbot-pre-trade-pair-research-gate",
+      "title": "Add scalpbot pre-trade pair research gate",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-21T01:06:35Z",
+      "updated": "2026-06-21T01:06:35Z",
+      "started_at": "2026-06-21T01:06:35Z"
     }
   ]
 }
