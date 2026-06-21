@@ -137,17 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-2026-06-21",
-      "title": "Daily Self-Eval - 2026-06-21",
+      "id": "add-buy-sell-side-to-trading-bot-output",
+      "title": "Add buy/sell side to trading bot output",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-21T06:00:19Z",
-      "updated": "2026-06-21T06:01:42Z",
-      "started_at": "2026-06-21T06:00:19Z",
-      "completed_at": "2026-06-21T06:01:42Z"
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-21T06:12:05Z",
+      "updated": "2026-06-21T06:12:05Z",
+      "started_at": "2026-06-21T06:12:05Z"
     }
   ]
 }
