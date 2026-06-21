@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-freqtrade-okx-dry-run-url",
+      "title": "restore freqtrade okx dry-run url",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-21T19:55:39Z",
+      "updated": "2026-06-21T19:55:39Z",
+      "started_at": "2026-06-21T19:55:39Z"
     }
   ]
 }
