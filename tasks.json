@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "check-trading-bot-live-dry-run-status-and-signal-s",
+      "title": "Check trading bot live dry-run status and signal state",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-22T13:53:05Z",
+      "updated": "2026-06-22T13:53:05Z",
+      "started_at": "2026-06-22T13:53:05Z"
     }
   ]
 }
