@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "trading-bot-live-status-update",
+      "title": "Trading bot live status update",
+      "description": "",
+      "status": "in-progress",
+      "priority": "low",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-23T16:52:26Z",
+      "updated": "2026-06-23T16:52:26Z",
+      "started_at": "2026-06-23T16:52:26Z"
     }
   ]
 }
