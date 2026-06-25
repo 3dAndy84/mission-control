@@ -137,17 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-for-2026-06-24",
-      "title": "Daily self-eval for 2026-06-24",
+      "id": "daily-self-eval-june-25-2026",
+      "title": "Daily Self-Eval - June 25, 2026",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-06-24T06:00:11Z",
-      "updated": "2026-06-24T06:01:20Z",
-      "started_at": "2026-06-24T06:00:11Z",
-      "completed_at": "2026-06-24T06:01:20Z"
+      "created": "2026-06-25T06:00:17Z",
+      "updated": "2026-06-25T06:00:17Z",
+      "started_at": "2026-06-25T06:00:17Z"
     }
   ]
 }
