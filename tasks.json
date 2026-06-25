@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-june-25-2026",
-      "title": "Daily Self-Eval - June 25, 2026",
+      "id": "check-live-freqtrade-okx-dry-run-status",
+      "title": "Check live Freqtrade OKX dry-run status",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-06-25T06:00:17Z",
-      "updated": "2026-06-25T06:00:17Z",
-      "started_at": "2026-06-25T06:00:17Z"
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-25T11:32:57Z",
+      "updated": "2026-06-25T11:32:57Z",
+      "started_at": "2026-06-25T11:32:57Z"
     }
   ]
 }
