@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "check-live-freqtrade-okx-dry-run-status",
-      "title": "Check live Freqtrade OKX dry-run status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-06-25T11:32:57Z",
-      "updated": "2026-06-25T11:32:57Z",
-      "started_at": "2026-06-25T11:32:57Z"
     }
   ]
 }
