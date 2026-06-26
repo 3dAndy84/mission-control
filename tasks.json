@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "trading-bot-stabilize-dry-run-bot-and-improve-prof",
+      "title": "Trading bot: stabilize dry-run bot and improve profitability signals",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-26T22:33:18Z",
+      "updated": "2026-06-26T22:33:18Z",
+      "started_at": "2026-06-26T22:33:18Z"
     }
   ]
 }
