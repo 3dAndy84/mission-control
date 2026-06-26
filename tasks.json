@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "create-codex-frontend-design-style-plugin",
-      "title": "Create Codex frontend-design style plugin",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "ops",
-      "created": "2026-06-26T23:08:42Z",
-      "updated": "2026-06-26T23:08:42Z",
-      "started_at": "2026-06-26T23:08:42Z"
     }
   ]
 }
