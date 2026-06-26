@@ -140,13 +140,15 @@
       "id": "trading-bot-schedule-cross-exchange-signal-refresh",
       "title": "Trading bot: schedule cross-exchange signal refresh",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "trading-bot",
       "created": "2026-06-26T23:18:43Z",
-      "updated": "2026-06-26T23:18:43Z",
-      "started_at": "2026-06-26T23:18:43Z"
+      "updated": "2026-06-26T23:19:57Z",
+      "started_at": "2026-06-26T23:18:43Z",
+      "completed_at": "2026-06-26T23:19:57Z",
+      "proof": "cron installed: */5 refresh for scripts/cross_exchange_signal.py; proof: manual cron-equivalent run refreshed user_data/signals/cross_exchange_scores.json with 14/15 pair scores at generated_at 1782515981; log records Binance 451 and Bybit 403, OKX+Bitget scoring works"
     }
   ]
 }
