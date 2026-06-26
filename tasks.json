@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "trading-bot-schedule-cross-exchange-signal-refresh",
+      "title": "Trading bot: schedule cross-exchange signal refresh",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-06-26T23:18:43Z",
+      "updated": "2026-06-26T23:18:43Z",
+      "started_at": "2026-06-26T23:18:43Z"
     }
   ]
 }
