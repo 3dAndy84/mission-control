@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-bot-stabilize-dry-run-bot-and-improve-prof",
-      "title": "stabilize dry-run bot and improve profitability",
+      "id": "create-codex-frontend-design-style-plugin",
+      "title": "Create Codex frontend-design style plugin",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
-      "agent": "codex",
-      "project": "trading-bot",
-      "created": "2026-06-26T22:44:41Z",
-      "updated": "2026-06-26T22:44:41Z",
-      "started_at": "2026-06-26T22:44:41Z"
+      "agent": "max",
+      "project": "ops",
+      "created": "2026-06-26T23:08:42Z",
+      "updated": "2026-06-26T23:08:42Z",
+      "started_at": "2026-06-26T23:08:42Z"
     }
   ]
 }
