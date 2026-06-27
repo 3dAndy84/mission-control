@@ -137,30 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-security-hardening",
-      "title": "Security hardening review for case screening app",
+      "id": "trading-bot-status-update",
+      "title": "Trading bot status update",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-06-27T19:28:10Z",
-      "updated": "2026-06-27T19:28:10Z",
-      "started_at": "2026-06-27T19:28:10Z"
-    },
-    {
-      "id": "phase-2-memory-consolidation-for-home-clawd-codex-",
-      "title": "Phase 2 memory consolidation for /home/clawd/.codex/memories",
-      "description": "",
-      "status": "done",
       "priority": "medium",
-      "agent": "codex",
-      "project": "codex-memory",
-      "created": "2026-06-27T19:28:46Z",
-      "updated": "2026-06-27T19:30:06Z",
-      "started_at": "2026-06-27T19:28:46Z",
-      "completed_at": "2026-06-27T19:30:06Z",
-      "proof": "Updated /home/clawd/.codex/memories/MEMORY.md and /home/clawd/.codex/memories/memory_summary.md; removed stale deleted-rollout refs; validated v1 header and zero stale grep hits"
+      "agent": "max",
+      "project": "general",
+      "created": "2026-06-27T23:28:40Z",
+      "updated": "2026-06-27T23:28:40Z",
+      "started_at": "2026-06-27T23:28:40Z"
     }
   ]
 }
