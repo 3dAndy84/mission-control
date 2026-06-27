@@ -152,13 +152,15 @@
       "id": "phase-2-memory-consolidation-for-home-clawd-codex-",
       "title": "Phase 2 memory consolidation for /home/clawd/.codex/memories",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "codex",
       "project": "codex-memory",
       "created": "2026-06-27T19:28:46Z",
-      "updated": "2026-06-27T19:28:46Z",
-      "started_at": "2026-06-27T19:28:46Z"
+      "updated": "2026-06-27T19:30:06Z",
+      "started_at": "2026-06-27T19:28:46Z",
+      "completed_at": "2026-06-27T19:30:06Z",
+      "proof": "Updated /home/clawd/.codex/memories/MEMORY.md and /home/clawd/.codex/memories/memory_summary.md; removed stale deleted-rollout refs; validated v1 header and zero stale grep hits"
     }
   ]
 }
