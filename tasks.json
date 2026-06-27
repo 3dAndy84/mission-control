@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "frontend-humanizer-pass-on-automatexm-website",
-      "title": "Frontend humanizer pass on AutomateXM website",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "automatexm",
-      "created": "2026-06-27T11:51:58Z",
-      "updated": "2026-06-27T11:51:58Z",
-      "started_at": "2026-06-27T11:51:58Z"
     }
   ]
 }
