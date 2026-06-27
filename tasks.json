@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-security-hardening",
+      "title": "Security hardening review for case screening app",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-06-27T19:28:10Z",
+      "updated": "2026-06-27T19:28:10Z",
+      "started_at": "2026-06-27T19:28:10Z"
     }
   ]
 }
