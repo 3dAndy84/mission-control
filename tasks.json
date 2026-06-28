@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-kraken-scalpbot-pairs",
-      "title": "Review Kraken scalpbot trading pairs",
+      "id": "rebuild-kraken-profit-scalpbot",
+      "title": "Rebuild Kraken paper scalpbot for profitability evidence",
       "description": "",
       "status": "in-progress",
       "priority": "P1",
       "agent": "max",
       "project": "trading-command-center",
-      "created": "2026-06-28T20:52:38Z",
-      "updated": "2026-06-28T20:52:38Z",
-      "started_at": "2026-06-28T20:52:38Z"
+      "created": "2026-06-28T20:57:20Z",
+      "updated": "2026-06-28T20:57:20Z",
+      "started_at": "2026-06-28T20:57:20Z"
     }
   ]
 }
