@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-kraken-scalpbot-pairs",
+      "title": "Review Kraken scalpbot trading pairs",
+      "description": "",
+      "status": "in-progress",
+      "priority": "P1",
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-06-28T20:52:38Z",
+      "updated": "2026-06-28T20:52:38Z",
+      "started_at": "2026-06-28T20:52:38Z"
     }
   ]
 }
