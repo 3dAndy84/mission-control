@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "add-numbered-migrations-and-release-update-workflo",
-      "title": "Add numbered migrations and release update workflow for case-screening",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening",
-      "created": "2026-06-28T00:41:14Z",
-      "updated": "2026-06-28T00:41:14Z",
-      "started_at": "2026-06-28T00:41:14Z"
     }
   ]
 }
