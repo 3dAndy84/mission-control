@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "rebuild-kraken-profit-scalpbot",
-      "title": "Rebuild Kraken paper scalpbot for profitability evidence",
-      "description": "",
-      "status": "in-progress",
-      "priority": "P1",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-06-28T20:57:20Z",
-      "updated": "2026-06-28T20:57:20Z",
-      "started_at": "2026-06-28T20:57:20Z"
-    },
-    {
-      "id": "phase-2-memory-consolidation-for-updated-raw-memor",
-      "title": "Phase 2 memory consolidation for updated raw memories and case-screening rollout",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "memory",
-      "created": "2026-06-28T20:57:50Z",
-      "updated": "2026-06-28T20:57:50Z",
-      "started_at": "2026-06-28T20:57:50Z"
     }
   ]
 }
