@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "valley-estate-modern-build-fixes",
-      "title": "Fix Valley Estate modern build review findings",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "valley-estate-site",
-      "created": "2026-06-28T22:17:19Z",
-      "updated": "2026-06-28T22:17:19Z",
-      "started_at": "2026-06-28T22:17:19Z"
     }
   ]
 }
