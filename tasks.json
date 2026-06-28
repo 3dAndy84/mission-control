@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-automatexm-cal-booking",
+      "title": "Restore AutomateXM Cal.com booking CTAs",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "AutomateXM",
+      "created": "2026-06-28T21:42:28Z",
+      "updated": "2026-06-28T21:42:28Z",
+      "started_at": "2026-06-28T21:42:28Z"
     }
   ]
 }
