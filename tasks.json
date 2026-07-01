@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "record-automatexm-stitch-standard",
+      "title": "Record AutomateXM Stitch standard",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T23:38:41Z",
+      "updated": "2026-07-01T23:38:41Z",
+      "started_at": "2026-07-01T23:38:41Z"
     }
   ]
 }
