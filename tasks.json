@@ -147,6 +147,18 @@
       "created": "2026-07-01T20:00:13Z",
       "updated": "2026-07-01T20:00:13Z",
       "started_at": "2026-07-01T20:00:13Z"
+    },
+    {
+      "id": "polish-case-screening-app-ui-ux",
+      "title": "Polish Case Screening App UI/UX",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Patch",
+      "project": "case-screening-app",
+      "created": "2026-07-01T20:01:29Z",
+      "updated": "2026-07-01T20:01:29Z",
+      "started_at": "2026-07-01T20:01:29Z"
     }
   ]
 }
