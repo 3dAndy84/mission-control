@@ -137,17 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-evaluation-for-2026-07-01",
-      "title": "Daily self-evaluation for 2026-07-01",
+      "id": "redesign-automatexm-website-from-stitch-reference",
+      "title": "Redesign AutomateXM website from Stitch reference",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-01T06:00:12Z",
-      "updated": "2026-07-01T06:01:40Z",
-      "started_at": "2026-07-01T06:00:12Z",
-      "completed_at": "2026-07-01T06:01:40Z"
+      "agent": "Max",
+      "project": "automatexm",
+      "created": "2026-07-01T11:57:12Z",
+      "updated": "2026-07-01T11:57:12Z",
+      "started_at": "2026-07-01T11:57:12Z"
     }
   ]
 }
