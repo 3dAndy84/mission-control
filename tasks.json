@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "pass-case-screening-app-through-relevant-ui-ux-ski",
+      "title": "Pass Case Screening App through relevant UI/UX skills",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "Case Screening App",
+      "created": "2026-07-01T20:00:13Z",
+      "updated": "2026-07-01T20:00:13Z",
+      "started_at": "2026-07-01T20:00:13Z"
     }
   ]
 }
