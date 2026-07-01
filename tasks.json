@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-automatexm-mobile-hero-image-layering",
-      "title": "Fix AutomateXM mobile hero image layering",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-01T14:54:04Z",
-      "updated": "2026-07-01T14:54:04Z",
-      "started_at": "2026-07-01T14:54:04Z"
     }
   ]
 }
