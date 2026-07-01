@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-automatexm-mobile-visual-overlay-blocking-imag",
-      "title": "Fix AutomateXM mobile visual overlay blocking image",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-01T15:13:19Z",
-      "updated": "2026-07-01T15:13:19Z",
-      "started_at": "2026-07-01T15:13:19Z"
     }
   ]
 }
