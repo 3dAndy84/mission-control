@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "correct-automatexm-visuals-to-match-stitch-source",
-      "title": "Correct AutomateXM visuals to match Stitch source",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-01T12:31:00Z",
-      "updated": "2026-07-01T12:31:00Z",
-      "started_at": "2026-07-01T12:31:00Z"
     }
   ]
 }
