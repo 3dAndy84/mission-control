@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "record-openclaw-stitch-ux-standard",
+      "title": "Record OpenClaw Stitch UX standard",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T23:42:46Z",
+      "updated": "2026-07-01T23:42:46Z",
+      "started_at": "2026-07-01T23:42:46Z"
     }
   ]
 }
