@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "run-frontend-humanizer-audit-on-automatexm-site-an",
-      "title": "Run frontend-humanizer audit on AutomateXM site and patch visual issues",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-01T15:51:34Z",
-      "updated": "2026-07-01T15:51:34Z",
-      "started_at": "2026-07-01T15:51:34Z"
     }
   ]
 }
