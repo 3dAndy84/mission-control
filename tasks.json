@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-automatexm-image-captions-so-they-do-not-cover",
+      "title": "Fix AutomateXM image captions so they do not cover images and match visuals",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T16:04:15Z",
+      "updated": "2026-07-01T16:04:15Z",
+      "started_at": "2026-07-01T16:04:15Z"
     }
   ]
 }
