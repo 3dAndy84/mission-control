@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "match-automatexm-site-to-stitch-screenshots",
+      "title": "Match AutomateXM site to Stitch screenshots",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "AutomateXM",
+      "created": "2026-07-01T12:20:57Z",
+      "updated": "2026-07-01T12:20:57Z",
+      "started_at": "2026-07-01T12:20:57Z"
     }
   ]
 }
