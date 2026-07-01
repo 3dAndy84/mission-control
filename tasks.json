@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "frontend-humanizer-audit-and-fix-automatexm-blank-",
+      "title": "Frontend-humanizer audit and fix AutomateXM blank visuals",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T13:05:53Z",
+      "updated": "2026-07-01T13:05:53Z",
+      "started_at": "2026-07-01T13:05:53Z"
     }
   ]
 }
