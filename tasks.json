@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-automatexm-page-section-image-stacking",
+      "title": "Fix AutomateXM page section/image stacking",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T22:54:40Z",
+      "updated": "2026-07-01T22:54:40Z",
+      "started_at": "2026-07-01T22:54:40Z"
     }
   ]
 }
