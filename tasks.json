@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "redesign-automatexm-website-from-stitch-reference",
-      "title": "Redesign AutomateXM website from Stitch reference",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "automatexm",
-      "created": "2026-07-01T11:57:12Z",
-      "updated": "2026-07-01T11:57:12Z",
-      "started_at": "2026-07-01T11:57:12Z"
     }
   ]
 }
