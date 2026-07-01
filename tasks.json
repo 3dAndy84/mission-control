@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-automatexm-work-and-about-pages",
+      "title": "Fix AutomateXM work and about pages",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T23:06:41Z",
+      "updated": "2026-07-01T23:06:41Z",
+      "started_at": "2026-07-01T23:06:41Z"
     }
   ]
 }
