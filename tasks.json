@@ -140,13 +140,15 @@
       "id": "record-openclaw-stitch-ux-standard",
       "title": "Record OpenClaw Stitch UX standard",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-01T23:42:46Z",
-      "updated": "2026-07-01T23:42:46Z",
-      "started_at": "2026-07-01T23:42:46Z"
+      "updated": "2026-07-01T23:43:47Z",
+      "started_at": "2026-07-01T23:42:46Z",
+      "completed_at": "2026-07-01T23:43:47Z",
+      "proof": "Recorded workspace-wide UI decision: Stitch design style is the OpenClaw UX/UI standard, not just AutomateXM. Added memory/decisions/openclaw-stitch-ui-standard.md and created pending skill proposal openclaw-stitch-ui-standard-20260701-155cc87ef4."
     }
   ]
 }
