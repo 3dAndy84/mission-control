@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-automatexm-work-about-prior-style",
+      "title": "Restore AutomateXM work about prior style",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T23:14:38Z",
+      "updated": "2026-07-01T23:14:38Z",
+      "started_at": "2026-07-01T23:14:38Z"
     }
   ]
 }
