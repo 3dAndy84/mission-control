@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-automatexm-stitch-standard-across-pages",
+      "title": "Restore AutomateXM Stitch standard across pages",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-01T23:30:38Z",
+      "updated": "2026-07-01T23:30:38Z",
+      "started_at": "2026-07-01T23:30:38Z"
     }
   ]
 }
