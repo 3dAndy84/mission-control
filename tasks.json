@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "implement-conservative-dry-run-trading-bot-strateg",
+      "title": "Implement conservative dry-run trading bot strategy changes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-07-02T21:59:20Z",
+      "updated": "2026-07-02T21:59:20Z",
+      "started_at": "2026-07-02T21:59:20Z"
     }
   ]
 }
