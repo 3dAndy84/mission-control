@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "replace-automatexm-work-about-images",
-      "title": "Replace AutomateXM work about images",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-02T00:18:13Z",
-      "updated": "2026-07-02T00:18:13Z",
-      "started_at": "2026-07-02T00:18:13Z"
     }
   ]
 }
