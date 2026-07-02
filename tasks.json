@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-morning-briefing-no-command-execution-context",
+      "title": "Fix morning-briefing no command execution context",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-07-02T12:05:45Z",
+      "updated": "2026-07-02T12:05:45Z",
+      "started_at": "2026-07-02T12:05:45Z"
     }
   ]
 }
