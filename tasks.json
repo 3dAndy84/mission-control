@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "recover-trading-bot-patch-timeout",
-      "title": "recover trading-bot-patch timeout",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-03T03:13:20Z",
-      "updated": "2026-07-03T03:13:20Z",
-      "started_at": "2026-07-03T03:13:20Z"
     }
   ]
 }
