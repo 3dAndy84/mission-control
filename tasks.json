@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "stop-retired-kraken-service-tunnel",
+      "title": "Stop retired Kraken service/tunnel",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-07-03T15:02:26Z",
+      "updated": "2026-07-03T15:02:26Z",
+      "started_at": "2026-07-03T15:02:26Z"
     }
   ]
 }
