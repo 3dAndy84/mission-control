@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "build-trading-bot-experiment-harness-and-variant-b",
-      "title": "build trading bot experiment harness and variant backtest matrix",
+      "id": "implement-freqtrade-okx-experiment-harness",
+      "title": "Implement Freqtrade OKX experiment harness",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-07-03T18:46:42Z",
-      "updated": "2026-07-03T18:46:42Z",
-      "started_at": "2026-07-03T18:46:42Z"
+      "priority": "medium",
+      "agent": "Patch",
+      "project": "freqtrade-okx",
+      "created": "2026-07-03T18:50:00Z",
+      "updated": "2026-07-03T18:50:00Z",
+      "started_at": "2026-07-03T18:50:00Z"
     }
   ]
 }
