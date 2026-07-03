@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "test-trading-bot-profitability-and-identify-fixes",
-      "title": "Test trading bot profitability and identify fixes",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-07-03T12:01:11Z",
-      "updated": "2026-07-03T12:01:11Z",
-      "started_at": "2026-07-03T12:01:11Z"
     }
   ]
 }
