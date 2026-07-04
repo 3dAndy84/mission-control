@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-automatexm-homepage-ux-issues-from-skill-audit",
+      "title": "Fix AutomateXM homepage UX issues from skill audit",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-04T02:29:26Z",
+      "updated": "2026-07-04T02:29:26Z",
+      "started_at": "2026-07-04T02:29:26Z"
     }
   ]
 }
