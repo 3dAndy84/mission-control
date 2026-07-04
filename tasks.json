@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "replace-global-stitch-ui-standard-with-project-spe",
+      "title": "Replace global Stitch UI standard with project-specific UX direction",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "skills",
+      "created": "2026-07-04T02:24:53Z",
+      "updated": "2026-07-04T02:24:53Z",
+      "started_at": "2026-07-04T02:24:53Z"
     }
   ]
 }
