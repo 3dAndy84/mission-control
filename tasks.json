@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval-2026-07-04",
-      "title": "Daily Self-Eval 2026-07-04",
+      "id": "deploy-automatexm-scratch-redesign",
+      "title": "Deploy AutomateXM scratch redesign",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
+      "priority": "medium",
       "agent": "max",
-      "project": "cron",
-      "created": "2026-07-04T06:02:59Z",
-      "updated": "2026-07-04T06:02:59Z",
-      "started_at": "2026-07-04T06:02:59Z"
+      "project": "general",
+      "created": "2026-07-04T09:22:31Z",
+      "updated": "2026-07-04T09:22:31Z",
+      "started_at": "2026-07-04T09:22:31Z"
     }
   ]
 }
