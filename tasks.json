@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "full-automatexm-website-redesign-from-scratch",
+      "title": "Full AutomateXM website redesign from scratch",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-04T02:53:41Z",
+      "updated": "2026-07-04T02:53:41Z",
+      "started_at": "2026-07-04T02:53:41Z"
     }
   ]
 }
