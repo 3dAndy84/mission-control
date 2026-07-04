@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "create-ux-ui-builder-codex-skill",
-      "title": "Create ux-ui-builder Codex skill",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "skills",
-      "created": "2026-07-04T02:14:30Z",
-      "updated": "2026-07-04T02:14:30Z",
-      "started_at": "2026-07-04T02:14:30Z"
     }
   ]
 }
