@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "restore-automatexm-about-page-and-humanize-labels",
-      "title": "Restore AutomateXM about page and humanize labels",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-04T14:22:19Z",
-      "updated": "2026-07-04T14:22:19Z",
-      "started_at": "2026-07-04T14:22:19Z"
     }
   ]
 }
