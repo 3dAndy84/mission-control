@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "use-ux-ui-skill-on-automatexm-website",
+      "title": "Use ux-ui skill on AutomateXM website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-04T02:20:46Z",
+      "updated": "2026-07-04T02:20:46Z",
+      "started_at": "2026-07-04T02:20:46Z"
     }
   ]
 }
