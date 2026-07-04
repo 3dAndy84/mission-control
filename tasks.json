@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "full-automatexm-design-reset",
+      "title": "Full AutomateXM design reset",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-04T12:44:05Z",
+      "updated": "2026-07-04T12:44:05Z",
+      "started_at": "2026-07-04T12:44:05Z"
     }
   ]
 }
