@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-real-visual-design-to-automatexm-scratch-site",
+      "title": "Add real visual design to AutomateXM scratch site",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-04T14:02:37Z",
+      "updated": "2026-07-04T14:02:37Z",
+      "started_at": "2026-07-04T14:02:37Z"
     }
   ]
 }
