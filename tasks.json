@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "deploy-automatexm-scratch-redesign",
-      "title": "Deploy AutomateXM scratch redesign",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-04T09:22:31Z",
-      "updated": "2026-07-04T09:22:31Z",
-      "started_at": "2026-07-04T09:22:31Z"
     }
   ]
 }
