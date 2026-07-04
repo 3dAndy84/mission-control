@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-automatexm-homepage-ux-issues-from-skill-audit",
-      "title": "Fix AutomateXM homepage UX issues from skill audit",
+      "id": "valley-estate-style-reference-redesign",
+      "title": "Redesign Valley Estate website from style references",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-04T02:29:26Z",
-      "updated": "2026-07-04T02:29:26Z",
-      "started_at": "2026-07-04T02:29:26Z"
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-07-04T02:33:28Z",
+      "updated": "2026-07-04T02:33:28Z",
+      "started_at": "2026-07-04T02:33:28Z"
     }
   ]
 }
