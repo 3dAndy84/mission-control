@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "remove-automatexm-eyebrow-label-ai-tells-and-deplo",
+      "title": "Remove AutomateXM eyebrow label AI tells and deploy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-04T15:27:33Z",
+      "updated": "2026-07-04T15:27:33Z",
+      "started_at": "2026-07-04T15:27:33Z"
     }
   ]
 }
