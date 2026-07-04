@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "valley-estate-style-reference-redesign",
-      "title": "Redesign Valley Estate website from style references",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "valley-estate-site",
-      "created": "2026-07-04T02:33:28Z",
-      "updated": "2026-07-04T02:33:28Z",
-      "started_at": "2026-07-04T02:33:28Z"
     }
   ]
 }
