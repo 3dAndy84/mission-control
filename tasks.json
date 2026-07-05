@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-clawvault-reflect-cron-model-fallback",
+      "title": "Fix clawvault-reflect cron model fallback",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-07-05T20:44:49Z",
+      "updated": "2026-07-05T20:44:49Z",
+      "started_at": "2026-07-05T20:44:49Z"
     }
   ]
 }
