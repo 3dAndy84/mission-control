@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "resume-openclaw-app-gateway-pairing-fix",
+      "title": "Resume OpenClaw app gateway pairing fix",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "openclaw",
+      "created": "2026-07-07T17:02:56Z",
+      "updated": "2026-07-07T17:02:56Z",
+      "started_at": "2026-07-07T17:02:56Z"
     }
   ]
 }
