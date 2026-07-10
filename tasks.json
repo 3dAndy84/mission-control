@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-ux-ui-builder-skill",
+      "title": "Review ux-ui-builder skill",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "skills",
+      "created": "2026-07-10T20:38:15Z",
+      "updated": "2026-07-10T20:38:15Z",
+      "started_at": "2026-07-10T20:38:15Z"
     }
   ]
 }
