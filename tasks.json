@@ -159,6 +159,18 @@
       "created": "2026-07-10T21:04:26Z",
       "updated": "2026-07-10T21:04:26Z",
       "started_at": "2026-07-10T21:04:26Z"
+    },
+    {
+      "id": "audit-case-screening-app-behavioral-regressions-an",
+      "title": "Audit case-screening-app behavioral regressions and frontend UX",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-07-10T21:04:26Z",
+      "updated": "2026-07-10T21:04:26Z",
+      "started_at": "2026-07-10T21:04:26Z"
     }
   ]
 }
