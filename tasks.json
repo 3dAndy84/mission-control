@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "help",
-      "title": "--help",
-      "description": "",
-      "status": "blocked",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-10T19:37:24Z",
-      "updated": "2026-07-10T19:37:48Z",
-      "started_at": "2026-07-10T19:37:24Z"
-    },
-    {
-      "id": "review-fix-automatexm-site",
-      "title": "Review and fix AutomateXM website",
+      "id": "valley-estate-market-price-refresh",
+      "title": "Research Valley Estate market and correct website selling prices",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "codex",
-      "project": "automatexm",
-      "created": "2026-07-10T19:37:48Z",
-      "updated": "2026-07-10T19:37:48Z",
-      "started_at": "2026-07-10T19:37:48Z"
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-07-10T19:38:49Z",
+      "updated": "2026-07-10T19:38:49Z",
+      "started_at": "2026-07-10T19:38:49Z"
     }
   ]
 }
