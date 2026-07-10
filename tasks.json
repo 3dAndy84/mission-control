@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "valley-estate-pricing-improvements",
-      "title": "Review and improve Valley Estate website with selling prices",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "valley-estate-site",
-      "created": "2026-07-10T13:57:55Z",
-      "updated": "2026-07-10T13:57:55Z",
-      "started_at": "2026-07-10T13:57:55Z"
     }
   ]
 }
