@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "phase-2-memory-consolidation-for-local-agent-memor",
-      "title": "Phase 2 memory consolidation for local agent memory repo",
+      "id": "set-codex-default-to-gpt-5-6",
+      "title": "Set Codex default to GPT-5.6",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "memories",
-      "created": "2026-07-10T13:23:01Z",
-      "updated": "2026-07-10T13:23:01Z",
-      "started_at": "2026-07-10T13:23:01Z"
+      "priority": "high",
+      "agent": "Codex",
+      "project": "openclaw",
+      "created": "2026-07-10T13:24:47Z",
+      "updated": "2026-07-10T13:24:47Z",
+      "started_at": "2026-07-10T13:24:47Z"
     }
   ]
 }
