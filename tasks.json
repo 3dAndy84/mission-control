@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "help",
+      "title": "--help",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-10T19:37:24Z",
+      "updated": "2026-07-10T19:37:24Z",
+      "started_at": "2026-07-10T19:37:24Z"
     }
   ]
 }
