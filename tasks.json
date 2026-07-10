@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-backup-scripts-red-tests",
+      "title": "case-screening backup scripts RED tests",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-07-10T21:19:59Z",
+      "updated": "2026-07-10T21:19:59Z",
+      "started_at": "2026-07-10T21:19:59Z"
     }
   ]
 }
