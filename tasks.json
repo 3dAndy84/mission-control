@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-ux-ui-builder-review-findings",
-      "title": "Fix ux-ui-builder review findings",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "skills",
-      "created": "2026-07-10T20:43:58Z",
-      "updated": "2026-07-10T20:43:58Z",
-      "started_at": "2026-07-10T20:43:58Z"
     }
   ]
 }
