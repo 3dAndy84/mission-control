@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "update-openai-fallback-model-from-gpt-5-5-to-gpt-5",
-      "title": "Update OpenAI fallback model from gpt-5.5 to gpt-5.6",
+      "id": "phase-2-memory-consolidation-for-local-agent-memor",
+      "title": "Phase 2 memory consolidation for local agent memory repo",
       "description": "",
       "status": "in-progress",
-      "priority": "low",
-      "agent": "Max",
-      "project": "infra",
-      "created": "2026-07-10T12:12:25Z",
-      "updated": "2026-07-10T12:12:25Z",
-      "started_at": "2026-07-10T12:12:25Z"
+      "priority": "medium",
+      "agent": "codex",
+      "project": "memories",
+      "created": "2026-07-10T13:23:01Z",
+      "updated": "2026-07-10T13:23:01Z",
+      "started_at": "2026-07-10T13:23:01Z"
     }
   ]
 }
