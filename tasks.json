@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-and-fix-case-screening-app",
-      "title": "Review and fix case-screening-app",
+      "id": "audit-case-screening-app-security-and-data-boundar",
+      "title": "Audit case-screening-app security and data boundaries",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening-app",
-      "created": "2026-07-10T21:03:18Z",
-      "updated": "2026-07-10T21:03:18Z",
-      "started_at": "2026-07-10T21:03:18Z"
+      "created": "2026-07-10T21:04:17Z",
+      "updated": "2026-07-10T21:04:17Z",
+      "started_at": "2026-07-10T21:04:17Z"
     }
   ]
 }
