@@ -147,6 +147,18 @@
       "created": "2026-07-10T19:38:49Z",
       "updated": "2026-07-10T19:38:49Z",
       "started_at": "2026-07-10T19:38:49Z"
+    },
+    {
+      "id": "review-and-fix-automatexm-static-website",
+      "title": "Review and fix AutomateXM static website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "automatexm",
+      "created": "2026-07-10T19:39:07Z",
+      "updated": "2026-07-10T19:39:07Z",
+      "started_at": "2026-07-10T19:39:07Z"
     }
   ]
 }
