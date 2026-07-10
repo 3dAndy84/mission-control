@@ -140,12 +140,12 @@
       "id": "help",
       "title": "--help",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-10T19:37:24Z",
-      "updated": "2026-07-10T19:37:24Z",
+      "updated": "2026-07-10T19:37:48Z",
       "started_at": "2026-07-10T19:37:24Z"
     }
   ]
