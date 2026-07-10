@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "implement-approved-automatexm-ux-ui-redesign",
-      "title": "Implement approved AutomateXM UX/UI redesign",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "automatexm",
-      "created": "2026-07-10T21:15:23Z",
-      "updated": "2026-07-10T21:15:23Z",
-      "started_at": "2026-07-10T21:15:23Z"
     }
   ]
 }
