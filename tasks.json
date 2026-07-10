@@ -137,40 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "audit-case-screening-app-security-and-data-boundar",
-      "title": "Audit case-screening-app security and data boundaries",
+      "id": "case-screening-app-red-regression-tests",
+      "title": "case-screening-app RED regression tests",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening-app",
-      "created": "2026-07-10T21:04:17Z",
-      "updated": "2026-07-10T21:04:17Z",
-      "started_at": "2026-07-10T21:04:17Z"
-    },
-    {
-      "id": "audit-case-screening-app-operational-and-test-qual",
-      "title": "Audit case-screening-app operational and test quality",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-07-10T21:04:26Z",
-      "updated": "2026-07-10T21:04:26Z",
-      "started_at": "2026-07-10T21:04:26Z"
-    },
-    {
-      "id": "audit-case-screening-app-behavioral-regressions-an",
-      "title": "Audit case-screening-app behavioral regressions and frontend UX",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-07-10T21:04:26Z",
-      "updated": "2026-07-10T21:04:26Z",
-      "started_at": "2026-07-10T21:04:26Z"
+      "created": "2026-07-10T21:10:22Z",
+      "updated": "2026-07-10T21:10:22Z",
+      "started_at": "2026-07-10T21:10:22Z"
     }
   ]
 }
