@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-kraken-90d-backtest",
-      "title": "Codex review gate for Kraken 90-day trend backtest",
+      "id": "kraken-backtest-review-fixes",
+      "title": "Fix daily trend backtest execution and valuation findings",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "codex",
+      "agent": "Codex",
       "project": "trading-command-center",
-      "created": "2026-07-11T23:45:30Z",
-      "updated": "2026-07-11T23:45:30Z",
-      "started_at": "2026-07-11T23:45:30Z"
+      "created": "2026-07-11T23:47:44Z",
+      "updated": "2026-07-11T23:47:44Z",
+      "started_at": "2026-07-11T23:47:44Z"
     }
   ]
 }
