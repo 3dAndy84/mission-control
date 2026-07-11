@@ -147,6 +147,18 @@
       "created": "2026-07-11T23:10:27Z",
       "updated": "2026-07-11T23:10:27Z",
       "started_at": "2026-07-11T23:10:27Z"
+    },
+    {
+      "id": "audit-kraken-daily-strategy",
+      "title": "Read-only audit of Kraken trading bot for daily positive expectancy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "trading-command-center",
+      "created": "2026-07-11T23:11:03Z",
+      "updated": "2026-07-11T23:11:03Z",
+      "started_at": "2026-07-11T23:11:03Z"
     }
   ]
 }
