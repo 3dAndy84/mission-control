@@ -147,6 +147,18 @@
       "created": "2026-07-11T23:33:08Z",
       "updated": "2026-07-11T23:33:08Z",
       "started_at": "2026-07-11T23:33:08Z"
+    },
+    {
+      "id": "kraken-90-day-trend-backtest",
+      "title": "Implement fixed 90-day Kraken daily trend backtest",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-07-11T23:33:54Z",
+      "updated": "2026-07-11T23:33:54Z",
+      "started_at": "2026-07-11T23:33:54Z"
     }
   ]
 }
