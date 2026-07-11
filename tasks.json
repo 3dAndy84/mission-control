@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "kraken-backtest-review-fixes",
-      "title": "Fix daily trend backtest execution and valuation findings",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-07-11T23:47:44Z",
-      "updated": "2026-07-11T23:47:44Z",
-      "started_at": "2026-07-11T23:47:44Z"
     }
   ]
 }
