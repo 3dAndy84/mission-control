@@ -135,42 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-kraken-daily-strategy",
-      "title": "Review Kraken trading bot for daily profitable automation",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-07-11T23:10:27Z",
-      "updated": "2026-07-11T23:10:27Z",
-      "started_at": "2026-07-11T23:10:27Z"
-    },
-    {
-      "id": "audit-kraken-daily-strategy",
-      "title": "Read-only audit of Kraken trading bot for daily positive expectancy",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-07-11T23:11:03Z",
-      "updated": "2026-07-11T23:11:03Z",
-      "started_at": "2026-07-11T23:11:03Z"
-    },
-    {
-      "id": "audit-kraken-daily-profitability",
-      "title": "Read-only quantitative audit of Kraken trading bot profitability methodology",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-07-11T23:11:11Z",
-      "updated": "2026-07-11T23:11:11Z",
-      "started_at": "2026-07-11T23:11:11Z"
     }
   ]
 }
