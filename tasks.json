@@ -159,6 +159,18 @@
       "created": "2026-07-11T23:11:03Z",
       "updated": "2026-07-11T23:11:03Z",
       "started_at": "2026-07-11T23:11:03Z"
+    },
+    {
+      "id": "audit-kraken-daily-profitability",
+      "title": "Read-only quantitative audit of Kraken trading bot profitability methodology",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "trading-command-center",
+      "created": "2026-07-11T23:11:11Z",
+      "updated": "2026-07-11T23:11:11Z",
+      "started_at": "2026-07-11T23:11:11Z"
     }
   ]
 }
