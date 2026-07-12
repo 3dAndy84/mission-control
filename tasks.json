@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "re-review-automatexm-motion-fixes",
-      "title": "re-review-automatexm-motion-fixes",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-12T06:21:15Z",
-      "updated": "2026-07-12T06:21:15Z",
-      "started_at": "2026-07-12T06:21:15Z"
     }
   ]
 }
