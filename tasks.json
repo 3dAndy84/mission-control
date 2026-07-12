@@ -147,6 +147,18 @@
       "created": "2026-07-12T16:55:30Z",
       "updated": "2026-07-12T16:55:30Z",
       "started_at": "2026-07-12T16:55:30Z"
+    },
+    {
+      "id": "help",
+      "title": "--help",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-12T16:55:48Z",
+      "updated": "2026-07-12T16:55:48Z",
+      "started_at": "2026-07-12T16:55:48Z"
     }
   ]
 }
