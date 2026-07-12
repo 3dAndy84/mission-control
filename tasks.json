@@ -138,15 +138,15 @@
     },
     {
       "id": "automatexm-cinematic-motion",
-      "title": "rebuild AutomateXM cinematic motion system",
+      "title": "automatexm-cinematic-motion",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
-      "project": "automatexm",
-      "created": "2026-07-12T06:01:52Z",
-      "updated": "2026-07-12T06:01:52Z",
-      "started_at": "2026-07-12T06:01:52Z"
+      "project": "general",
+      "created": "2026-07-12T06:05:09Z",
+      "updated": "2026-07-12T06:05:09Z",
+      "started_at": "2026-07-12T06:05:09Z"
     }
   ]
 }
