@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "research-openclaw-gpt56-path",
+      "title": "Research GPT-5.6 support path for OpenClaw",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "openclaw",
+      "created": "2026-07-12T16:51:32Z",
+      "updated": "2026-07-12T16:51:32Z",
+      "started_at": "2026-07-12T16:51:32Z"
     }
   ]
 }
