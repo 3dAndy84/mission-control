@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "enable-openclaw-gpt56-sol",
+      "title": "Enable GPT-5.6 Sol in OpenClaw via native Codex runtime",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "openclaw",
+      "created": "2026-07-12T16:55:30Z",
+      "updated": "2026-07-12T16:55:30Z",
+      "started_at": "2026-07-12T16:55:30Z"
     }
   ]
 }
