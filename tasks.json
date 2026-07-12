@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "automatexm-motion-review-blockers",
+      "title": "automatexm-motion-review-blockers",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-12T06:18:03Z",
+      "updated": "2026-07-12T06:18:03Z",
+      "started_at": "2026-07-12T06:18:03Z"
     }
   ]
 }
