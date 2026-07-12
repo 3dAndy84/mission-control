@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-automatexm-cinematic-motion",
+      "title": "review-automatexm-cinematic-motion",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-12T06:13:44Z",
+      "updated": "2026-07-12T06:13:44Z",
+      "started_at": "2026-07-12T06:13:44Z"
     }
   ]
 }
