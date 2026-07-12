@@ -147,6 +147,18 @@
       "created": "2026-07-12T05:26:16Z",
       "updated": "2026-07-12T05:26:16Z",
       "started_at": "2026-07-12T05:26:16Z"
+    },
+    {
+      "id": "automatexm-chat-launcher-overlap",
+      "title": "Fix AutomateXM chat launcher overlap",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "automatexm",
+      "created": "2026-07-12T05:27:00Z",
+      "updated": "2026-07-12T05:27:00Z",
+      "started_at": "2026-07-12T05:27:00Z"
     }
   ]
 }
