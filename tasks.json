@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "automatexm-pause-pixel-flake",
-      "title": "Harden paused-frame pixel comparison against PNG noise",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "automatexm",
-      "created": "2026-07-12T17:16:44Z",
-      "updated": "2026-07-12T17:16:44Z",
-      "started_at": "2026-07-12T17:16:44Z"
     }
   ]
 }
