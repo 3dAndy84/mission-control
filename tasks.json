@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "automatexm-full-motion-hero",
-      "title": "Replace AutomateXM hero with full-viewport four-scene motion composition",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "automatexm",
-      "created": "2026-07-12T06:39:09Z",
-      "updated": "2026-07-12T06:39:09Z",
-      "started_at": "2026-07-12T06:39:09Z"
     }
   ]
 }
