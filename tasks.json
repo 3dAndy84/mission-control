@@ -147,6 +147,18 @@
       "created": "2026-07-12T05:23:14Z",
       "updated": "2026-07-12T05:23:14Z",
       "started_at": "2026-07-12T05:23:14Z"
+    },
+    {
+      "id": "audit-automatexm-humanizer",
+      "title": "Audit AutomateXM redesign against frontend-humanizer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "automatexm",
+      "created": "2026-07-12T05:23:37Z",
+      "updated": "2026-07-12T05:23:37Z",
+      "started_at": "2026-07-12T05:23:37Z"
     }
   ]
 }
