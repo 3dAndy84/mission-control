@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-production-hardening",
-      "title": "Fix production-relevant case screening hardening failures",
+      "id": "redesign-automatexm-pinterest-motionsites",
+      "title": "Add UX references and redesign AutomateXM",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-07-12T04:41:20Z",
-      "updated": "2026-07-12T04:41:20Z",
-      "started_at": "2026-07-12T04:41:20Z"
+      "agent": "max",
+      "project": "automatexm",
+      "created": "2026-07-12T04:53:50Z",
+      "updated": "2026-07-12T04:53:50Z",
+      "started_at": "2026-07-12T04:53:50Z"
     }
   ]
 }
