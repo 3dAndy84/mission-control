@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "automatexm-workflow-story",
+      "title": "replace AutomateXM hero popup with workflow story",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "automatexm",
+      "created": "2026-07-12T06:37:06Z",
+      "updated": "2026-07-12T06:37:06Z",
+      "started_at": "2026-07-12T06:37:06Z"
     }
   ]
 }
