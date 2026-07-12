@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-production-hardening",
+      "title": "Fix production-relevant case screening hardening failures",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-07-12T04:41:20Z",
+      "updated": "2026-07-12T04:41:20Z",
+      "started_at": "2026-07-12T04:41:20Z"
     }
   ]
 }
