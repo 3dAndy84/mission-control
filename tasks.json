@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "automatexm-motion-frame-fixes",
+      "title": "Fix AutomateXM hero transition safe zones and theme timing",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "automatexm",
+      "created": "2026-07-12T06:51:06Z",
+      "updated": "2026-07-12T06:51:06Z",
+      "started_at": "2026-07-12T06:51:06Z"
     }
   ]
 }
