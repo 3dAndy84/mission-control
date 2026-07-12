@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-dangerous-site-investigation",
-      "title": "Investigate dangerous-site warning for Case Screening",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-07-12T05:03:24Z",
-      "updated": "2026-07-12T05:03:24Z",
-      "started_at": "2026-07-12T05:03:24Z"
     }
   ]
 }
