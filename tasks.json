@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-automatexm-humanizer-correction",
-      "title": "Review latest AutomateXM humanizer correction diff",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "automatexm",
-      "created": "2026-07-12T05:34:08Z",
-      "updated": "2026-07-12T05:34:08Z",
-      "started_at": "2026-07-12T05:34:08Z"
-    },
-    {
-      "id": "automatexm-chat-right-only",
-      "title": "Remove AutomateXM chat launcher left-edge fallback",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "automatexm",
-      "created": "2026-07-12T05:35:00Z",
-      "updated": "2026-07-12T05:35:00Z",
-      "started_at": "2026-07-12T05:35:00Z"
     }
   ]
 }
