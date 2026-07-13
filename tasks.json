@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "deploy-validated-automatexm-14s-hero-motion-change",
+      "title": "Deploy validated AutomateXM 14s hero-motion change and verify production",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "infra",
+      "project": "automatexm-website",
+      "created": "2026-07-13T20:40:24Z",
+      "updated": "2026-07-13T20:40:24Z",
+      "started_at": "2026-07-13T20:40:24Z"
     }
   ]
 }
