@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "slow-automatexm-website-motion-while-preserving-ch",
+      "title": "Slow AutomateXM website motion while preserving choreography",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Patch",
+      "project": "automatexm-website",
+      "created": "2026-07-13T14:01:50Z",
+      "updated": "2026-07-13T14:01:50Z",
+      "started_at": "2026-07-13T14:01:50Z"
     }
   ]
 }
