@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-openclaw-20260714",
+      "title": "Diagnose and restore OpenClaw gateway outage",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "openclaw",
+      "created": "2026-07-14T19:47:09Z",
+      "updated": "2026-07-14T19:47:09Z",
+      "started_at": "2026-07-14T19:47:09Z"
     }
   ]
 }
