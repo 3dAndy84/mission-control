@@ -159,6 +159,18 @@
       "created": "2026-07-14T19:48:07Z",
       "updated": "2026-07-14T19:48:07Z",
       "started_at": "2026-07-14T19:48:07Z"
+    },
+    {
+      "id": "infra-recovery-repair-and-restart-openclaw-gateway",
+      "title": "Infra recovery: repair and restart OpenClaw gateway, verify 18789 and gpt-5.6-sol probe",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "openclaw",
+      "created": "2026-07-14T19:56:47Z",
+      "updated": "2026-07-14T19:56:47Z",
+      "started_at": "2026-07-14T19:56:47Z"
     }
   ]
 }
