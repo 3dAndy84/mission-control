@@ -135,42 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "restore-openclaw-20260714",
-      "title": "Diagnose and restore OpenClaw gateway outage",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "openclaw",
-      "created": "2026-07-14T19:47:09Z",
-      "updated": "2026-07-14T19:47:09Z",
-      "started_at": "2026-07-14T19:47:09Z"
-    },
-    {
-      "id": "fix-openclaw-gateway-node-runtime-outage",
-      "title": "Fix OpenClaw gateway Node runtime outage",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "openclaw",
-      "created": "2026-07-14T19:48:07Z",
-      "updated": "2026-07-14T19:48:07Z",
-      "started_at": "2026-07-14T19:48:07Z"
-    },
-    {
-      "id": "infra-recovery-repair-and-restart-openclaw-gateway",
-      "title": "Infra recovery: repair and restart OpenClaw gateway, verify 18789 and gpt-5.6-sol probe",
-      "description": "",
-      "status": "blocked",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "openclaw",
-      "created": "2026-07-14T19:56:47Z",
-      "updated": "2026-07-14T20:05:59Z",
-      "started_at": "2026-07-14T19:56:47Z"
     }
   ]
 }
