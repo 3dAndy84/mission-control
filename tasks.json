@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-agentmail-transfer-20260715",
+      "title": "Send Case Screening v0.1.0 secure transfer package via AgentMail",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "case-screening-app",
+      "created": "2026-07-15T18:00:55Z",
+      "updated": "2026-07-15T18:00:55Z",
+      "started_at": "2026-07-15T18:00:55Z"
     }
   ]
 }
