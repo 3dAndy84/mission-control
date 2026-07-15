@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-autoreview-20260715",
-      "title": "Read-only autoreview of case screening app",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-07-15T11:47:43Z",
-      "updated": "2026-07-15T11:47:43Z",
-      "started_at": "2026-07-15T11:47:43Z"
-    },
-    {
-      "id": "phase-2-memory-consolidation-for-codex-memories",
-      "title": "Phase 2 memory consolidation for .codex/memories",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "memory",
-      "created": "2026-07-15T11:48:07Z",
-      "updated": "2026-07-15T11:48:07Z",
-      "started_at": "2026-07-15T11:48:07Z"
     }
   ]
 }
