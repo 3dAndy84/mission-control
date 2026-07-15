@@ -147,6 +147,18 @@
       "created": "2026-07-15T12:00:19Z",
       "updated": "2026-07-15T12:00:19Z",
       "started_at": "2026-07-15T12:00:19Z"
+    },
+    {
+      "id": "case-screening-infra-containment-20260715",
+      "title": "Contain Case Screening production infrastructure and tracked-data incident",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex-infra",
+      "project": "case-screening-app",
+      "created": "2026-07-15T12:00:19Z",
+      "updated": "2026-07-15T12:00:19Z",
+      "started_at": "2026-07-15T12:00:19Z"
     }
   ]
 }
