@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-secure-download-20260715",
-      "title": "Publish secure temporary Case Screening transfer download",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "case-screening",
-      "created": "2026-07-15T20:35:42Z",
-      "updated": "2026-07-15T20:35:42Z",
-      "started_at": "2026-07-15T20:35:42Z"
     }
   ]
 }
