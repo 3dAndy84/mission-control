@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-app-hardening-followup",
-      "title": "Finish and deploy Case Screening application hardening",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "case-screening-app",
-      "created": "2026-07-15T12:25:20Z",
-      "updated": "2026-07-15T12:25:20Z",
-      "started_at": "2026-07-15T12:25:20Z"
     }
   ]
 }
