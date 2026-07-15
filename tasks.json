@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-agentmail-transfer-20260715",
-      "title": "Resolve bounced Case Screening transfer email and confirm delivery",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "case-screening-app",
-      "created": "2026-07-15T18:04:06Z",
-      "updated": "2026-07-15T18:04:06Z",
-      "started_at": "2026-07-15T18:04:06Z"
     }
   ]
 }
