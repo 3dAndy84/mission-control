@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "valley-estate-autoreview",
-      "title": "Autoreview Valley Estate motion and media release",
+      "id": "valley-estate-motion-review",
+      "title": "Review Valley Estate motion/media release",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "valley-estate-site",
-      "created": "2026-07-16T21:31:10Z",
-      "updated": "2026-07-16T21:31:10Z",
-      "started_at": "2026-07-16T21:31:10Z"
-    },
-    {
-      "id": "consolidate-phase-2-agent-memories-in-home-clawd-c",
-      "title": "Consolidate Phase 2 agent memories in /home/clawd/.codex/memories",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "codex-memory",
-      "created": "2026-07-16T21:31:42Z",
-      "updated": "2026-07-16T21:31:42Z",
-      "started_at": "2026-07-16T21:31:42Z"
+      "created": "2026-07-16T21:32:08Z",
+      "updated": "2026-07-16T21:32:08Z",
+      "started_at": "2026-07-16T21:32:08Z"
     }
   ]
 }
