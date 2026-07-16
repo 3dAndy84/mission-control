@@ -147,6 +147,18 @@
       "created": "2026-07-16T21:31:10Z",
       "updated": "2026-07-16T21:31:10Z",
       "started_at": "2026-07-16T21:31:10Z"
+    },
+    {
+      "id": "consolidate-phase-2-agent-memories-in-home-clawd-c",
+      "title": "Consolidate Phase 2 agent memories in /home/clawd/.codex/memories",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "codex",
+      "project": "codex-memory",
+      "created": "2026-07-16T21:31:42Z",
+      "updated": "2026-07-16T21:31:42Z",
+      "started_at": "2026-07-16T21:31:42Z"
     }
   ]
 }
