@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "add-the-referenced-x-post-to-the-existing-modern-w",
-      "title": "Add the referenced X post to the existing modern-web skill proposal",
+      "id": "audit-openclaw-markdown-task-dropoff-20260716",
+      "title": "Audit Markdown instructions causing OpenClaw task drop-off",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "ops",
-      "project": "skills",
-      "created": "2026-07-16T14:11:04Z",
-      "updated": "2026-07-16T14:11:04Z",
-      "started_at": "2026-07-16T14:11:04Z"
+      "agent": "codex",
+      "project": "openclaw",
+      "created": "2026-07-16T14:13:13Z",
+      "updated": "2026-07-16T14:13:13Z",
+      "started_at": "2026-07-16T14:13:13Z"
     }
   ]
 }
