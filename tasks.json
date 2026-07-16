@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "diagnose-openclaw-task-stall-20260716",
-      "title": "Diagnose OpenClaw agent task lifecycle stall",
+      "id": "phase-2-memory-consolidation",
+      "title": "Phase 2 memory consolidation",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "openclaw",
-      "created": "2026-07-16T13:22:44Z",
-      "updated": "2026-07-16T13:22:44Z",
-      "started_at": "2026-07-16T13:22:44Z"
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "codex-memory",
+      "created": "2026-07-16T13:24:42Z",
+      "updated": "2026-07-16T13:24:42Z",
+      "started_at": "2026-07-16T13:24:42Z"
     }
   ]
 }
