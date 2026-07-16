@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "apply-openai-only-cron-models-20260716",
-      "title": "Apply OpenAI-only cron and heartbeat model assignments",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "openclaw",
-      "created": "2026-07-16T14:04:45Z",
-      "updated": "2026-07-16T14:04:45Z",
-      "started_at": "2026-07-16T14:04:45Z"
     }
   ]
 }
