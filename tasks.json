@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "phase-2-memory-consolidation",
-      "title": "Phase 2 memory consolidation",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "codex-memory",
-      "created": "2026-07-16T13:24:42Z",
-      "updated": "2026-07-16T13:24:42Z",
-      "started_at": "2026-07-16T13:24:42Z"
     }
   ]
 }
