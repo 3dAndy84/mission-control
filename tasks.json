@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "valley-estate-hero-motion-rereview",
+      "title": "Re-review Valley Estate hero motion E2E",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-07-16T21:49:46Z",
+      "updated": "2026-07-16T21:49:46Z",
+      "started_at": "2026-07-16T21:49:46Z"
     }
   ]
 }
