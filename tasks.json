@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "audit-the-three-referenced-modern-web-techniques-a",
+      "title": "Audit the three referenced modern-web techniques and build a verified responsive proof of concept",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "subagent",
+      "project": "modern-web-poc",
+      "created": "2026-07-16T11:50:32Z",
+      "updated": "2026-07-16T11:50:32Z",
+      "started_at": "2026-07-16T11:50:32Z"
     }
   ]
 }
