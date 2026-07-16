@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "valley-estate-motion-fixes",
-      "title": "Fix Valley Estate hero motion review findings",
+      "id": "valley-estate-hero-motion-review",
+      "title": "Review Valley Estate hero motion fixes",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "valley-estate-site",
-      "created": "2026-07-16T21:40:41Z",
-      "updated": "2026-07-16T21:40:41Z",
-      "started_at": "2026-07-16T21:40:41Z"
+      "created": "2026-07-16T21:45:51Z",
+      "updated": "2026-07-16T21:45:51Z",
+      "started_at": "2026-07-16T21:45:51Z"
     }
   ]
 }
