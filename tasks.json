@@ -140,13 +140,15 @@
       "id": "audit-openclaw-cron-model-costs-20260716",
       "title": "Audit OpenClaw cron and heartbeat model costs",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "codex",
       "project": "openclaw",
       "created": "2026-07-16T13:36:21Z",
-      "updated": "2026-07-16T13:36:21Z",
-      "started_at": "2026-07-16T13:36:21Z"
+      "updated": "2026-07-16T13:37:34Z",
+      "started_at": "2026-07-16T13:36:21Z",
+      "completed_at": "2026-07-16T13:37:34Z",
+      "proof": "Audited 10 OpenClaw cron jobs and heartbeat on 2026-07-16. Heartbeat uses openai/gpt-5.6-sol; 9 agentTurn cron jobs explicitly use openai/gpt-5.5; morning-briefing is command-only. Classified command/check jobs as safe candidates for gpt-5.4-mini or MiniMax, bounded review jobs as gpt-5.4-mini candidates, and memory/self-eval mutation jobs as keep-on-gpt-5.5 until validated. No model assignments changed."
     }
   ]
 }
