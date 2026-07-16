@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "audit-the-three-referenced-modern-web-techniques-a",
-      "title": "Audit the three referenced modern-web techniques and build a verified responsive proof of concept",
+      "id": "diagnose-openclaw-task-stall-20260716",
+      "title": "Diagnose OpenClaw agent task lifecycle stall",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "subagent",
-      "project": "modern-web-poc",
-      "created": "2026-07-16T11:50:32Z",
-      "updated": "2026-07-16T11:50:32Z",
-      "started_at": "2026-07-16T11:50:32Z"
+      "agent": "codex",
+      "project": "openclaw",
+      "created": "2026-07-16T13:22:44Z",
+      "updated": "2026-07-16T13:22:44Z",
+      "started_at": "2026-07-16T13:22:44Z"
     }
   ]
 }
