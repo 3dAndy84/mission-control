@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "valley-estate-web-rebuild",
+      "title": "Rebuild Valley Estate pre-sale website using frontend design workflow",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "valley-estate-site",
+      "created": "2026-07-16T14:24:01Z",
+      "updated": "2026-07-16T14:24:01Z",
+      "started_at": "2026-07-16T14:24:01Z"
     }
   ]
 }
