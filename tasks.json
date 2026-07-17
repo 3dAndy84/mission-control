@@ -140,13 +140,15 @@
       "id": "werk-managementdocument-public-complaint-portal-bi",
       "title": "Werk managementdocument Public Complaint Portal bij met digitale aangifteloketten",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "case-screening",
       "created": "2026-07-17T23:03:06Z",
-      "updated": "2026-07-17T23:03:06Z",
-      "started_at": "2026-07-17T23:03:06Z"
+      "updated": "2026-07-17T23:04:04Z",
+      "started_at": "2026-07-17T23:03:06Z",
+      "completed_at": "2026-07-17T23:04:04Z",
+      "proof": "documents/public-complaint-portal-management-voorstel.md bijgewerkt met digitale aangifteloketten, latere KPSM-webintegratie, automatische eerste controle, e-mailbevestiging en routering naar relevante afdeling; 236 regels, 2190 woorden; markdown- en humanizer-controles geslaagd; SHA-256 f4e75648b196730b4d5bbf5f5bd05be687d66b3c1fcaf3f09bb63364c420d2b8"
     }
   ]
 }
