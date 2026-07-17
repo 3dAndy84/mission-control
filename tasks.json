@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "update-docker-hosted-n8n-and-verify-health",
-      "title": "Update Docker-hosted n8n and verify health",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "infrastructure",
-      "created": "2026-07-17T21:19:14Z",
-      "updated": "2026-07-17T21:19:14Z",
-      "started_at": "2026-07-17T21:19:14Z"
     }
   ]
 }
