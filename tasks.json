@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "hr-cyclus-v3-selfhosted-backend",
+      "title": "Replace Supabase with self-hosted PostgreSQL, Keycloak, and MinIO for HR Cyclus v3",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "hr-cyclus",
+      "created": "2026-07-17T21:59:00Z",
+      "updated": "2026-07-17T21:59:00Z",
+      "started_at": "2026-07-17T21:59:00Z"
     }
   ]
 }
