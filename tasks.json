@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "hr-cyclus-v3-selfhosted-backend",
+      "title": "Resume HR Cyclus Supabase migration to self-hosted backend",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "hr-cyclus",
+      "created": "2026-07-17T22:35:16Z",
+      "updated": "2026-07-17T22:35:16Z",
+      "started_at": "2026-07-17T22:35:16Z"
     }
   ]
 }
