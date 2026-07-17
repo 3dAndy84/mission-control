@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "schrijf-managementdocument-voor-public-complaint-p",
-      "title": "Schrijf managementdocument voor Public Complaint Portal en Case Screening",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "case-screening",
-      "created": "2026-07-17T22:49:40Z",
-      "updated": "2026-07-17T22:49:40Z",
-      "started_at": "2026-07-17T22:49:40Z"
     }
   ]
 }
