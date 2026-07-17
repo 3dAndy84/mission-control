@@ -140,13 +140,15 @@
       "id": "daily-self-eval-journal",
       "title": "Daily self-eval journal",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "codex",
       "project": "memory",
       "created": "2026-07-17T06:00:50Z",
-      "updated": "2026-07-17T06:00:50Z",
-      "started_at": "2026-07-17T06:00:50Z"
+      "updated": "2026-07-17T06:01:40Z",
+      "started_at": "2026-07-17T06:00:50Z",
+      "completed_at": "2026-07-17T06:01:40Z",
+      "proof": "commit 26d816a"
     }
   ]
 }
