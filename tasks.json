@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "resolve-n8n-showing-one-version-behind",
-      "title": "Resolve n8n showing one version behind",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "infrastructure",
-      "created": "2026-07-17T21:35:29Z",
-      "updated": "2026-07-17T21:35:45Z",
-      "started_at": "2026-07-17T21:35:29Z"
     }
   ]
 }
