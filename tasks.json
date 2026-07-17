@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "werk-managementdocument-public-complaint-portal-bi",
+      "title": "Werk managementdocument Public Complaint Portal bij met digitale aangifteloketten",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "case-screening",
+      "created": "2026-07-17T23:03:06Z",
+      "updated": "2026-07-17T23:03:06Z",
+      "started_at": "2026-07-17T23:03:06Z"
     }
   ]
 }
