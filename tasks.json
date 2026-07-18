@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "name-residence-the-ridge-at-valley-estate-and-depl",
+      "title": "Name residence The Ridge at Valley Estate and deploy website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "valley-estate",
+      "created": "2026-07-18T14:34:26Z",
+      "updated": "2026-07-18T14:34:26Z",
+      "started_at": "2026-07-18T14:34:26Z"
     }
   ]
 }
