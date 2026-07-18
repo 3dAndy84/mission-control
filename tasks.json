@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "audit-the-ridge-at-valley-estate-purchase-prices-a",
-      "title": "Audit The Ridge at Valley Estate purchase prices against current Sint Maarten comparables",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "scout",
-      "project": "valley-estate",
-      "created": "2026-07-18T17:35:59Z",
-      "updated": "2026-07-18T17:35:59Z",
-      "started_at": "2026-07-18T17:35:59Z"
     }
   ]
 }
