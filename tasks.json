@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "autoreview-hyperframes-router-skill",
+      "title": "Autoreview Hyperframes router skill",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "ops",
+      "created": "2026-07-18T12:55:24Z",
+      "updated": "2026-07-18T12:55:24Z",
+      "started_at": "2026-07-18T12:55:24Z"
     }
   ]
 }
