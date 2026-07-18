@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "create-automatexm-hyperframes-logo-sting",
+      "title": "Create AutomateXM HyperFrames logo sting",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "automatexm-brand",
+      "created": "2026-07-18T13:08:34Z",
+      "updated": "2026-07-18T13:08:34Z",
+      "started_at": "2026-07-18T13:08:34Z"
     }
   ]
 }
