@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-transparent-master-for-automatexm-logo-sting",
-      "title": "Fix transparent master for AutomateXM logo sting",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "automatexm-brand",
-      "created": "2026-07-18T13:23:52Z",
-      "updated": "2026-07-18T13:23:52Z",
-      "started_at": "2026-07-18T13:23:52Z"
     }
   ]
 }
