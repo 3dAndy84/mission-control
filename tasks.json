@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "create-and-integrate-hyperframes-video-for-valley-",
+      "title": "Create and integrate HyperFrames video for Valley Estate website; name residence",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "valley-estate",
+      "created": "2026-07-18T13:33:59Z",
+      "updated": "2026-07-18T13:33:59Z",
+      "started_at": "2026-07-18T13:33:59Z"
     }
   ]
 }
