@@ -137,17 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-self-eval",
-      "title": "Daily self-eval",
+      "id": "install-and-verify-hyperframes-skill",
+      "title": "Install and verify Hyperframes skill",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-18T06:00:42Z",
-      "updated": "2026-07-18T06:01:45Z",
-      "started_at": "2026-07-18T06:00:42Z",
-      "completed_at": "2026-07-18T06:01:45Z"
+      "agent": "Max",
+      "project": "ops",
+      "created": "2026-07-18T12:47:49Z",
+      "updated": "2026-07-18T12:47:49Z",
+      "started_at": "2026-07-18T12:47:49Z"
     }
   ]
 }
