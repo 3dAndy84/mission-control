@@ -147,6 +147,18 @@
       "created": "2026-07-18T13:35:36Z",
       "updated": "2026-07-18T13:35:36Z",
       "started_at": "2026-07-18T13:35:36Z"
+    },
+    {
+      "id": "build-and-integrate-vallet-estate-hyperframes-vide",
+      "title": "Build and integrate Vallet Estate HyperFrames video and residence naming shortlist",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-18T13:36:05Z",
+      "updated": "2026-07-18T13:36:05Z",
+      "started_at": "2026-07-18T13:36:05Z"
     }
   ]
 }
