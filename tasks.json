@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "install-and-verify-hyperframes-skill",
-      "title": "Install and verify Hyperframes skill",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "ops",
-      "created": "2026-07-18T12:47:49Z",
-      "updated": "2026-07-18T12:47:49Z",
-      "started_at": "2026-07-18T12:47:49Z"
     }
   ]
 }
