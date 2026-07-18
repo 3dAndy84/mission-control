@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "security-review-hyperframes-media-use-and-pr-to-vi",
-      "title": "Security review Hyperframes media-use and pr-to-video skills",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "ops",
-      "created": "2026-07-18T12:50:55Z",
-      "updated": "2026-07-18T12:50:55Z",
-      "started_at": "2026-07-18T12:50:55Z"
     }
   ]
 }
