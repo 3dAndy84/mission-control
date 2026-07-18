@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "name-residence-the-ridge-at-valley-estate-and-depl",
-      "title": "Name residence The Ridge at Valley Estate and deploy website",
+      "id": "audit-the-ridge-at-valley-estate-purchase-prices-a",
+      "title": "Audit The Ridge at Valley Estate purchase prices against current Sint Maarten comparables",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "max",
+      "agent": "scout",
       "project": "valley-estate",
-      "created": "2026-07-18T14:34:26Z",
-      "updated": "2026-07-18T14:34:26Z",
-      "started_at": "2026-07-18T14:34:26Z"
-    },
-    {
-      "id": "rename-valley-estate-residence-to-the-ridge-at-val",
-      "title": "Rename Valley Estate residence to The Ridge at Valley Estate and deploy production",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "valley-estate-site",
-      "created": "2026-07-18T14:35:16Z",
-      "updated": "2026-07-18T14:35:16Z",
-      "started_at": "2026-07-18T14:35:16Z"
+      "created": "2026-07-18T17:35:59Z",
+      "updated": "2026-07-18T17:35:59Z",
+      "started_at": "2026-07-18T17:35:59Z"
     }
   ]
 }
