@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "capital-demo-replace",
-      "title": "Replace legacy Polymarket, OKX, and Kraken bots with Capital.com demo commodity bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-07-20T01:35:09Z",
-      "updated": "2026-07-20T01:35:09Z",
-      "started_at": "2026-07-20T01:35:09Z"
     }
   ]
 }
