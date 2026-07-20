@@ -147,6 +147,18 @@
       "created": "2026-07-20T01:30:15Z",
       "updated": "2026-07-20T01:30:15Z",
       "started_at": "2026-07-20T01:30:15Z"
+    },
+    {
+      "id": "replace-polymarket-scanner-with-capital-com-commod",
+      "title": "Replace Polymarket scanner with Capital.com commodity demo bot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-07-20T01:31:08Z",
+      "updated": "2026-07-20T01:31:08Z",
+      "started_at": "2026-07-20T01:31:08Z"
     }
   ]
 }
