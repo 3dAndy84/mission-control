@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "rereview-capital-demo-adapter-safety",
+      "title": "Re-review updated Capital demo adapter diff",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-07-21T17:14:08Z",
+      "updated": "2026-07-21T17:14:08Z",
+      "started_at": "2026-07-21T17:14:08Z"
     }
   ]
 }
