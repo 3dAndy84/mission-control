@@ -135,32 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "rereview-capital-demo-adapter-safety",
-      "title": "Re-review updated Capital demo adapter diff",
-      "description": "",
-      "status": "done",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-07-21T17:14:08Z",
-      "updated": "2026-07-21T17:14:43Z",
-      "started_at": "2026-07-21T17:14:08Z",
-      "completed_at": "2026-07-21T17:14:43Z",
-      "proof": "Reviewed complete updated two-file diff; independently ran 58/58 Capital unit tests successfully; no source edits and no Capital endpoint calls; review risk low with no blockers."
-    },
-    {
-      "id": "finalize-capital-demo-safety",
-      "title": "Finalize Capital demo safety patch",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-07-21T17:15:38Z",
-      "updated": "2026-07-21T17:15:38Z",
-      "started_at": "2026-07-21T17:15:38Z"
     }
   ]
 }
