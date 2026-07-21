@@ -147,6 +147,18 @@
       "created": "2026-07-21T23:41:00Z",
       "updated": "2026-07-21T23:41:00Z",
       "started_at": "2026-07-21T23:41:00Z"
+    },
+    {
+      "id": "audit-and-prepare-capital-com-trading-bot-for-dry-",
+      "title": "Audit and prepare Capital.com trading bot for dry-run deployment",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-21T23:41:31Z",
+      "updated": "2026-07-21T23:41:31Z",
+      "started_at": "2026-07-21T23:41:31Z"
     }
   ]
 }
