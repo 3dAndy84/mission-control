@@ -140,13 +140,15 @@
       "id": "rereview-capital-demo-adapter-safety",
       "title": "Re-review updated Capital demo adapter diff",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "trading-command-center",
       "created": "2026-07-21T17:14:08Z",
-      "updated": "2026-07-21T17:14:08Z",
-      "started_at": "2026-07-21T17:14:08Z"
+      "updated": "2026-07-21T17:14:43Z",
+      "started_at": "2026-07-21T17:14:08Z",
+      "completed_at": "2026-07-21T17:14:43Z",
+      "proof": "Reviewed complete updated two-file diff; independently ran 58/58 Capital unit tests successfully; no source edits and no Capital endpoint calls; review risk low with no blockers."
     }
   ]
 }
