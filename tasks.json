@@ -140,13 +140,15 @@
       "id": "final-review-capital-currency-fallback",
       "title": "Final review Capital currency fallback diff",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "trading-command-center",
       "created": "2026-07-21T17:24:08Z",
-      "updated": "2026-07-21T17:24:08Z",
-      "started_at": "2026-07-21T17:24:08Z"
+      "updated": "2026-07-21T17:24:22Z",
+      "started_at": "2026-07-21T17:24:08Z",
+      "completed_at": "2026-07-21T17:24:22Z",
+      "proof": "Reviewed only current 27-line post-commit diff; confirmed scalar fallback applies only when currencies is absent/empty and conflict test rejects populated EUR list plus scalar USD; 61/61 tests passed; no source edits or endpoint calls."
     }
   ]
 }
