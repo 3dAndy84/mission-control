@@ -149,6 +149,18 @@
       "started_at": "2026-07-21T17:24:08Z",
       "completed_at": "2026-07-21T17:24:22Z",
       "proof": "Reviewed only current 27-line post-commit diff; confirmed scalar fallback applies only when currencies is absent/empty and conflict test rejects populated EUR list plus scalar USD; 61/61 tests passed; no source edits or endpoint calls."
+    },
+    {
+      "id": "finalize-capital-scalar-currency",
+      "title": "Finalize Capital scalar currency parser patch",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-07-21T17:24:54Z",
+      "updated": "2026-07-21T17:24:54Z",
+      "started_at": "2026-07-21T17:24:54Z"
     }
   ]
 }
