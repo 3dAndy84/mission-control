@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "check-trading-bot-api-health",
+      "title": "Check trading bot API health",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "trading-bot",
+      "created": "2026-07-21T20:59:23Z",
+      "updated": "2026-07-21T20:59:23Z",
+      "started_at": "2026-07-21T20:59:23Z"
     }
   ]
 }
