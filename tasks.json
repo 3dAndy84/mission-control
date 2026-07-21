@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "verify-trading-bot-news-feed-and-strategy-updates",
+      "title": "Verify trading bot news feed and strategy updates",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "trading-bot",
+      "created": "2026-07-21T21:17:22Z",
+      "updated": "2026-07-21T21:17:22Z",
+      "started_at": "2026-07-21T21:17:22Z"
     }
   ]
 }
