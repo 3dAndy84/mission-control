@@ -147,6 +147,18 @@
       "created": "2026-07-21T21:17:22Z",
       "updated": "2026-07-21T21:17:22Z",
       "started_at": "2026-07-21T21:17:22Z"
+    },
+    {
+      "id": "read-only-verify-trading-bot-news-feed-and-loaded-",
+      "title": "Read-only verify trading bot news feed and loaded strategy updates",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "trading-bot",
+      "created": "2026-07-21T21:18:08Z",
+      "updated": "2026-07-21T21:18:08Z",
+      "started_at": "2026-07-21T21:18:08Z"
     }
   ]
 }
