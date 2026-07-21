@@ -147,6 +147,18 @@
       "created": "2026-07-21T20:59:23Z",
       "updated": "2026-07-21T20:59:23Z",
       "started_at": "2026-07-21T20:59:23Z"
+    },
+    {
+      "id": "check-okx-trading-bot-api",
+      "title": "check-okx-trading-bot-api",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-21T20:59:51Z",
+      "updated": "2026-07-21T20:59:51Z",
+      "started_at": "2026-07-21T20:59:51Z"
     }
   ]
 }
