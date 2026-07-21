@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-capital-scalar-currency-fallback",
+      "title": "Review Capital scalar currency fallback diff",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-07-21T17:21:51Z",
+      "updated": "2026-07-21T17:21:51Z",
+      "started_at": "2026-07-21T17:21:51Z"
     }
   ]
 }
