@@ -147,6 +147,18 @@
       "created": "2026-07-21T17:34:18Z",
       "updated": "2026-07-21T17:34:18Z",
       "started_at": "2026-07-21T17:34:18Z"
+    },
+    {
+      "id": "audit-capital-calendar-multiplier",
+      "title": "Audit Capital economic calendar and BTCUSD loss-per-point setup",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "trading-command-center",
+      "created": "2026-07-21T17:34:50Z",
+      "updated": "2026-07-21T17:34:50Z",
+      "started_at": "2026-07-21T17:34:50Z"
     }
   ]
 }
