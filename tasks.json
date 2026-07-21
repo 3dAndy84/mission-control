@@ -154,13 +154,15 @@
       "id": "finalize-capital-scalar-currency",
       "title": "Finalize Capital scalar currency parser patch",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "trading-command-center",
       "created": "2026-07-21T17:24:54Z",
-      "updated": "2026-07-21T17:24:54Z",
-      "started_at": "2026-07-21T17:24:54Z"
+      "updated": "2026-07-21T17:25:38Z",
+      "started_at": "2026-07-21T17:24:54Z",
+      "completed_at": "2026-07-21T17:25:38Z",
+      "proof": "Commit 8af9a9542f2229cc5abda14923e92493cead1538 contains exactly capital_demo_bot.py and test_capital_demo_bot.py; staged TDD check passed; 61 Capital tests passed; py_compile passed; staged diff-check passed; target files and staging clean."
     }
   ]
 }
