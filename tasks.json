@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "validate-capital-demo-bot",
+      "title": "Validate Capital.com trading bot in demo mode",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-07-21T16:54:21Z",
+      "updated": "2026-07-21T16:54:21Z",
+      "started_at": "2026-07-21T16:54:21Z"
     }
   ]
 }
