@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "verify-and-explain-trading-bot-dry-run-rollout-pla",
+      "title": "Verify and explain trading bot dry-run rollout plan",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-07-22T20:32:12Z",
+      "updated": "2026-07-22T20:32:12Z",
+      "started_at": "2026-07-22T20:32:12Z"
     }
   ]
 }
