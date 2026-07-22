@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-capital-demo-calibration-identity-matching",
-      "title": "Fix Capital demo calibration identity matching",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-22T01:15:31Z",
-      "updated": "2026-07-22T01:15:31Z",
-      "started_at": "2026-07-22T01:15:31Z"
     }
   ]
 }
