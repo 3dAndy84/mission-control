@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "acquire-fmp-calendar-api-key-and-calibrate-capital",
-      "title": "Acquire FMP calendar API key and calibrate Capital demo BTCUSD/GOLD multipliers",
+      "id": "compare-economic-calendar-data-options-for-capital",
+      "title": "Compare economic-calendar data options for Capital trading bot",
       "description": "",
-      "status": "done",
-      "priority": "high",
-      "agent": "max",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
       "project": "trading-bot",
-      "created": "2026-07-22T01:38:23Z",
-      "updated": "2026-07-22T01:38:23Z",
-      "started_at": "2026-07-22T01:38:23Z",
-      "completed_at": "2026-07-22T01:38:23Z",
-      "proof": "Corrected proof: FMP account verified; free key stored mode 600. Free key calendar endpoint returns HTTP 402. Starter price verified as 29 USD monthly or 228 USD yearly. Capital fixes abc6393 and b0919ac; 131 tests pass; BTCUSD multiplier 1.0; GOLD multiplier 1.0; both demo calibration closes confirmed; account flat; ignored env mode 600 configured."
+      "created": "2026-07-22T10:32:54Z",
+      "updated": "2026-07-22T10:32:54Z",
+      "started_at": "2026-07-22T10:32:54Z"
     }
   ]
 }
