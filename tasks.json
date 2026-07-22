@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "discover-additional-capital-demo-bot-markets",
-      "title": "Discover additional Capital demo bot markets",
+      "id": "add-and-calibrate-silver-oil-crude-ethusd",
+      "title": "Add and calibrate SILVER OIL_CRUDE ETHUSD",
       "description": "",
-      "status": "done",
-      "priority": "medium",
+      "status": "in-progress",
+      "priority": "high",
       "agent": "max",
       "project": "trading-bot",
-      "created": "2026-07-22T14:22:24Z",
-      "updated": "2026-07-22T14:22:25Z",
-      "started_at": "2026-07-22T14:22:24Z",
-      "completed_at": "2026-07-22T14:22:25Z",
-      "proof": "Read-only Capital demo discovery: SILVER, OIL_CRUDE, OIL_BRENT, NATURALGAS, ETHUSD, SOLUSD, XRPUSD, BCHUSD confirmed tradeable; no config changes"
+      "created": "2026-07-22T14:24:53Z",
+      "updated": "2026-07-22T14:24:53Z",
+      "started_at": "2026-07-22T14:24:53Z"
     }
   ]
 }
