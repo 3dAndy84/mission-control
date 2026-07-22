@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "acquire-fmp-calendar-api-key-and-calibrate-capital",
+      "title": "Acquire FMP calendar API key and calibrate Capital demo BTCUSD/GOLD multipliers",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-bot",
+      "created": "2026-07-22T01:12:18Z",
+      "updated": "2026-07-22T01:12:18Z",
+      "started_at": "2026-07-22T01:12:18Z"
     }
   ]
 }
