@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "compare-economic-calendar-data-options-for-capital",
-      "title": "Compare economic-calendar data options for Capital trading bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-07-22T10:32:54Z",
-      "updated": "2026-07-22T10:32:54Z",
-      "started_at": "2026-07-22T10:32:54Z"
     }
   ]
 }
