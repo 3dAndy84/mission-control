@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "build-hybrid-economic-calendar-feed-for-trading-bo",
-      "title": "Build hybrid economic calendar feed for trading bot",
+      "id": "implement-free-hybrid-economic-calendar-with-stale",
+      "title": "Implement free hybrid economic calendar with stale-trade blocking",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-07-22T13:01:58Z",
-      "updated": "2026-07-22T13:01:58Z",
-      "started_at": "2026-07-22T13:01:58Z"
+      "priority": "medium",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-07-22T13:02:31Z",
+      "updated": "2026-07-22T13:02:31Z",
+      "started_at": "2026-07-22T13:02:31Z"
     }
   ]
 }
