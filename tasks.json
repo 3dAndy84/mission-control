@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "build-hybrid-economic-calendar-feed-for-trading-bo",
+      "title": "Build hybrid economic calendar feed for trading bot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-bot",
+      "created": "2026-07-22T13:01:58Z",
+      "updated": "2026-07-22T13:01:58Z",
+      "started_at": "2026-07-22T13:01:58Z"
     }
   ]
 }
