@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "start-daily-dry-run-testing-for-capital-trading-bo",
-      "title": "Start daily dry-run testing for Capital trading bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-07-22T13:28:39Z",
-      "updated": "2026-07-22T13:28:39Z",
-      "started_at": "2026-07-22T13:28:39Z"
-    },
-    {
-      "id": "start-trading-bot-dry-run-and-verify-first-evaluat",
-      "title": "Start trading bot dry-run and verify first evaluation cycle",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "trading-bot",
-      "created": "2026-07-22T13:29:19Z",
-      "updated": "2026-07-22T13:29:19Z",
-      "started_at": "2026-07-22T13:29:19Z"
     }
   ]
 }
