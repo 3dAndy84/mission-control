@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "add-and-calibrate-silver-oil-crude-ethusd",
-      "title": "Add and calibrate SILVER OIL_CRUDE ETHUSD",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-07-22T14:24:53Z",
-      "updated": "2026-07-22T14:24:53Z",
-      "started_at": "2026-07-22T14:24:53Z"
-    },
-    {
-      "id": "add-and-calibrate-silver-oil-crude-ethusd-in-tradi",
-      "title": "Add and calibrate SILVER OIL_CRUDE ETHUSD in trading bot dry-run",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-22T14:25:19Z",
-      "updated": "2026-07-22T14:25:19Z",
-      "started_at": "2026-07-22T14:25:19Z"
     }
   ]
 }
