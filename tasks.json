@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "recover-capital-demo-credentials-from-prior-codex-",
+      "title": "Recover Capital demo credentials from prior Codex session and start safe dry-run",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-bot",
+      "created": "2026-07-22T00:41:02Z",
+      "updated": "2026-07-22T00:41:02Z",
+      "started_at": "2026-07-22T00:41:02Z"
     }
   ]
 }
