@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "scope-a-python-pdf-complaint-pattern-recognition-s",
+      "title": "Scope a Python PDF complaint pattern-recognition system",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "complaint-pattern-analysis",
+      "created": "2026-07-23T11:44:16Z",
+      "updated": "2026-07-23T11:44:16Z",
+      "started_at": "2026-07-23T11:44:16Z"
     }
   ]
 }
