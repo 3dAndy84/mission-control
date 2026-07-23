@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "change-complaint-pattern-analyzer-access-password",
+      "title": "Change Complaint Pattern Analyzer access password",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T17:45:41Z",
+      "updated": "2026-07-23T17:45:41Z",
+      "started_at": "2026-07-23T17:45:41Z"
     }
   ]
 }
