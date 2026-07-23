@@ -140,13 +140,15 @@
       "id": "send-complaint-pattern-analyzer-windows-zip-to-and",
       "title": "Send Complaint Pattern Analyzer Windows ZIP to Andy via Telegram DM",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-23T16:34:30Z",
-      "updated": "2026-07-23T16:34:30Z",
-      "started_at": "2026-07-23T16:34:30Z"
+      "updated": "2026-07-23T16:34:51Z",
+      "started_at": "2026-07-23T16:34:30Z",
+      "completed_at": "2026-07-23T16:34:51Z",
+      "proof": "Telegram DM delivery confirmed: messageId 2640, file complaint-pattern-analyzer-windows.zip"
     }
   ]
 }
