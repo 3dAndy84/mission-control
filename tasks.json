@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-one-click-windows-access-for-complaint-analyze",
+      "title": "Add one-click Windows access for complaint analyzer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "complaint-pattern-analysis",
+      "created": "2026-07-23T14:58:31Z",
+      "updated": "2026-07-23T14:58:31Z",
+      "started_at": "2026-07-23T14:58:31Z"
     }
   ]
 }
