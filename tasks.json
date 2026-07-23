@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "verify-and-explain-trading-bot-dry-run-rollout-pla",
-      "title": "Verify and explain trading bot dry-run rollout plan",
+      "id": "report-current-trading-bot-dry-run-performance-and",
+      "title": "Report current trading bot dry-run performance and rollout readiness",
       "description": "",
-      "status": "done",
-      "priority": "medium",
+      "status": "in-progress",
+      "priority": "high",
       "agent": "Max",
       "project": "trading-bot",
-      "created": "2026-07-22T20:32:12Z",
-      "updated": "2026-07-22T20:33:05Z",
-      "started_at": "2026-07-22T20:32:12Z",
-      "completed_at": "2026-07-22T20:33:05Z",
-      "proof": "Verified README, mandate, deployed task log: current container is dry-run only; no automatic live date exists; live requires separate explicit decision and Andy approval."
+      "created": "2026-07-23T11:08:25Z",
+      "updated": "2026-07-23T11:08:25Z",
+      "started_at": "2026-07-23T11:08:25Z"
     }
   ]
 }
