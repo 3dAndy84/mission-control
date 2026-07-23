@@ -147,6 +147,18 @@
       "created": "2026-07-23T18:13:14Z",
       "updated": "2026-07-23T18:13:14Z",
       "started_at": "2026-07-23T18:13:14Z"
+    },
+    {
+      "id": "add-high-contrast-metrics-and-automatic-bulk-pdf-i",
+      "title": "Add high-contrast metrics and automatic bulk PDF ingestion worker",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T18:14:04Z",
+      "updated": "2026-07-23T18:14:04Z",
+      "started_at": "2026-07-23T18:14:04Z"
     }
   ]
 }
