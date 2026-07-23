@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "build-offline-complaint-pdf-pattern-analysis-mvp",
-      "title": "Build offline complaint PDF pattern-analysis MVP",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "complaint-pattern-analysis",
-      "created": "2026-07-23T13:25:27Z",
-      "updated": "2026-07-23T13:25:27Z",
-      "started_at": "2026-07-23T13:25:27Z"
     }
   ]
 }
