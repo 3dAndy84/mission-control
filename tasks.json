@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-300-file-automatic-ingestion-and-fix-metric-co",
+      "title": "Add 300-file automatic ingestion and fix metric contrast",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T18:13:14Z",
+      "updated": "2026-07-23T18:13:14Z",
+      "started_at": "2026-07-23T18:13:14Z"
     }
   ]
 }
