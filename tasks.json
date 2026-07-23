@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "complaint-analyzer-color-audit",
+      "title": "Complete and verify full color/readability audit for Complaint Pattern Analyzer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T22:52:09Z",
+      "updated": "2026-07-23T22:52:09Z",
+      "started_at": "2026-07-23T22:52:09Z"
     }
   ]
 }
