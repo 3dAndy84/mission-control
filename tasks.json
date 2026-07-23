@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-complaint-pattern-analyzer-color-and-contrast-",
+      "title": "Rebuild and post-change visual audit Complaint Pattern Analyzer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T23:39:23Z",
+      "updated": "2026-07-23T23:39:23Z",
+      "started_at": "2026-07-23T23:39:23Z"
     }
   ]
 }
