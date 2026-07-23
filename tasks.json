@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-unreadable-menu-text-in-complaint-pattern-anal",
+      "title": "Fix unreadable menu text in Complaint Pattern Analyzer and redeploy",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T19:24:56Z",
+      "updated": "2026-07-23T19:24:56Z",
+      "started_at": "2026-07-23T19:24:56Z"
     }
   ]
 }
