@@ -147,6 +147,18 @@
       "created": "2026-07-23T23:30:29Z",
       "updated": "2026-07-23T23:30:29Z",
       "started_at": "2026-07-23T23:30:29Z"
+    },
+    {
+      "id": "fix-complaint-pattern-analyzer-color-and-contrast-",
+      "title": "Fix Complaint Pattern Analyzer color and contrast issues",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T23:31:04Z",
+      "updated": "2026-07-23T23:31:04Z",
+      "started_at": "2026-07-23T23:31:04Z"
     }
   ]
 }
