@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-complaint-analyzer-top-clipping-and-text-contr",
-      "title": "Fix complaint analyzer top clipping and text contrast",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-23T17:52:21Z",
-      "updated": "2026-07-23T17:52:21Z",
-      "started_at": "2026-07-23T17:52:21Z"
     }
   ]
 }
