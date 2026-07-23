@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "send-complaint-pattern-analyzer-windows-zip-to-and",
+      "title": "Send Complaint Pattern Analyzer Windows ZIP to Andy via Telegram DM",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-23T16:34:30Z",
+      "updated": "2026-07-23T16:34:30Z",
+      "started_at": "2026-07-23T16:34:30Z"
     }
   ]
 }
