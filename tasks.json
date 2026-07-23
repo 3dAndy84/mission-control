@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "deploy-complaint-analyzer-menu-contrast-fix-and-ve",
-      "title": "Deploy complaint analyzer menu contrast fix and verify full-database matching",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-23T19:28:54Z",
-      "updated": "2026-07-23T19:28:54Z",
-      "started_at": "2026-07-23T19:28:54Z"
     }
   ]
 }
