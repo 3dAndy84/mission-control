@@ -140,13 +140,15 @@
       "id": "scope-a-python-pdf-complaint-pattern-recognition-s",
       "title": "Scope a Python PDF complaint pattern-recognition system",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "complaint-pattern-analysis",
       "created": "2026-07-23T11:44:16Z",
-      "updated": "2026-07-23T11:44:16Z",
-      "started_at": "2026-07-23T11:44:16Z"
+      "updated": "2026-07-23T11:45:31Z",
+      "started_at": "2026-07-23T11:44:16Z",
+      "completed_at": "2026-07-23T11:45:31Z",
+      "proof": "Completed technical scope: on-prem Python pipeline covering PDF/OCR ingestion, entity extraction, explainable incident linking, analyst review, privacy controls, MVP stack and validation questions."
     }
   ]
 }
