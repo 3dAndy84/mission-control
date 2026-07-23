@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-complaint-analyzer-public-link",
+      "title": "Restore complaint analyzer public link",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-23T17:43:42Z",
+      "updated": "2026-07-23T17:43:42Z",
+      "started_at": "2026-07-23T17:43:42Z"
     }
   ]
 }
