@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "improve-vehicle-model-plate-extraction-20260724",
-      "title": "Improve Kia Soul and Dutch plate extraction",
+      "id": "fix-kia-soul-number-first-plate-20260724",
+      "title": "Fix Kia Soul and Dutch number-first plate extraction",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
+      "agent": "Patch",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T19:30:06Z",
-      "updated": "2026-07-24T19:30:06Z",
-      "started_at": "2026-07-24T19:30:06Z"
+      "created": "2026-07-24T19:30:34Z",
+      "updated": "2026-07-24T19:30:34Z",
+      "started_at": "2026-07-24T19:30:34Z"
     }
   ]
 }
