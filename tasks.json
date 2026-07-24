@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "handle-production-location-terminators-20260724",
-      "title": "Handle production OCR location header terminators",
-      "description": "",
-      "status": "done",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T20:11:18Z",
-      "updated": "2026-07-24T20:12:03Z",
-      "started_at": "2026-07-24T20:11:18Z",
-      "completed_at": "2026-07-24T20:12:03Z",
-      "proof": "Uncommitted changes limited to extraction.py and test_extraction.py. RED: 3 failed, 40 passed. GREEN: 43 focused passed. Full pytest: 134 passed. compileall and git diff --check passed. Known Plaats delict headers now terminate with colon, semicolon, or no punctuation."
     }
   ]
 }
