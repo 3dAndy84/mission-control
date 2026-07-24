@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-incident-date-location-extraction-20260724",
+      "title": "Extract incident dates times and locations from complaint reports",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T19:50:05Z",
+      "updated": "2026-07-24T19:50:05Z",
+      "started_at": "2026-07-24T19:50:05Z"
     }
   ]
 }
