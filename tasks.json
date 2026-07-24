@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "harden-complaint-analyzer-pair-delete",
-      "title": "Harden complaint analyzer pair pagination and deletion ordering",
+      "id": "harden-complaint-analyzer-delete-errors",
+      "title": "Harden complaint analyzer deletion error boundary",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T10:28:31Z",
-      "updated": "2026-07-24T10:29:42Z",
-      "started_at": "2026-07-24T10:28:31Z",
-      "completed_at": "2026-07-24T10:29:42Z",
-      "proof": "RED: 2 focused failures for unbounded pair list and swallowed FTS error; GREEN: 4 focused passed, full pytest 71 passed, compileall and git diff --check passed; app changes remain uncommitted"
+      "created": "2026-07-24T10:30:42Z",
+      "updated": "2026-07-24T10:30:42Z",
+      "started_at": "2026-07-24T10:30:42Z"
     }
   ]
 }
