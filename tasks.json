@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "autoreview-complaint-pattern-analyzer-20260724",
+      "title": "Autoreview complaint pattern analyzer after grouped queue build",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T00:31:51Z",
+      "updated": "2026-07-24T00:31:51Z",
+      "started_at": "2026-07-24T00:31:51Z"
     }
   ]
 }
