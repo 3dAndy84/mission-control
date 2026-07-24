@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-in-app-document-deletion-for-complaint-analyze",
+      "title": "Add in-app document deletion for complaint analyzer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T00:15:21Z",
+      "updated": "2026-07-24T00:15:21Z",
+      "started_at": "2026-07-24T00:15:21Z"
     }
   ]
 }
