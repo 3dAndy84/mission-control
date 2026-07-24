@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "independent-full-diff-review-complaint-matching-pa",
-      "title": "Independent full diff review: complaint matching patch",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T16:11:17Z",
-      "updated": "2026-07-24T16:11:17Z",
-      "started_at": "2026-07-24T16:11:17Z"
     }
   ]
 }
