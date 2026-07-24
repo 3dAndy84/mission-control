@@ -140,13 +140,15 @@
       "id": "final-harden-flattened-address-fields-20260724",
       "title": "Final hardening for flattened personal address fields",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Patch",
       "project": "complaint-pattern-analyzer",
       "created": "2026-07-24T20:04:54Z",
-      "updated": "2026-07-24T20:04:54Z",
-      "started_at": "2026-07-24T20:04:54Z"
+      "updated": "2026-07-24T20:05:52Z",
+      "started_at": "2026-07-24T20:04:54Z",
+      "completed_at": "2026-07-24T20:05:52Z",
+      "proof": "Uncommitted changes remain limited to src/complaint_analyzer/extraction.py and tests/test_extraction.py. RED: 3 failed, 37 passed. GREEN: 40 focused passed. Full pytest: 131 passed. compileall and git diff --check passed. Flattened personal field labels use most recent colon boundary; empty normalized locations are not appended."
     }
   ]
 }
