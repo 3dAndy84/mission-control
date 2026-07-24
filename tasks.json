@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "add-complaint-auto-refresh-20260724",
-      "title": "Add automatic queue status refresh to Complaint Pattern Analyzer",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T15:30:25Z",
-      "updated": "2026-07-24T15:30:25Z",
-      "started_at": "2026-07-24T15:30:25Z"
-    },
-    {
-      "id": "complaint-analyzer-live-refresh-20260724",
-      "title": "Add safe automatic status refresh to complaint pattern analyzer",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T15:31:53Z",
-      "updated": "2026-07-24T15:31:53Z",
-      "started_at": "2026-07-24T15:31:53Z"
     }
   ]
 }
