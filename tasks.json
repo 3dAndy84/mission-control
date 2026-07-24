@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "final-harden-flattened-address-fields-20260724",
+      "title": "Final hardening for flattened personal address fields",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T20:04:54Z",
+      "updated": "2026-07-24T20:04:54Z",
+      "started_at": "2026-07-24T20:04:54Z"
     }
   ]
 }
