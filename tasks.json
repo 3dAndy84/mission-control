@@ -147,6 +147,18 @@
       "created": "2026-07-24T16:51:30Z",
       "updated": "2026-07-24T16:51:30Z",
       "started_at": "2026-07-24T16:51:30Z"
+    },
+    {
+      "id": "redesign-pattern-queue-comparison-20260724",
+      "title": "Redesign complaint analyzer Pattern Queue comparison presentation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T16:52:04Z",
+      "updated": "2026-07-24T16:52:04Z",
+      "started_at": "2026-07-24T16:52:04Z"
     }
   ]
 }
