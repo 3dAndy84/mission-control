@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "reconcile-complaint-queue-display-20260724",
-      "title": "Reconcile Complaint Pattern Analyzer queue display with live worker state",
+      "id": "add-complaint-auto-refresh-20260724",
+      "title": "Add automatic queue status refresh to Complaint Pattern Analyzer",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Max",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T15:26:44Z",
-      "updated": "2026-07-24T15:27:44Z",
-      "started_at": "2026-07-24T15:26:44Z",
-      "completed_at": "2026-07-24T15:27:44Z",
-      "proof": "Verified live DB and clean public browser: document #1 st.peters.pdf processed with 1 incident; document #2 processing; documents #3-#5 queued. Worker active at ~227% CPU with 0 restarts. Fresh public page shows 5 documents, 1 incident, 3 queued, 1 processing and correct per-document statuses. Root cause is stale Streamlit session; no data/worker mismatch."
+      "created": "2026-07-24T15:30:25Z",
+      "updated": "2026-07-24T15:30:25Z",
+      "started_at": "2026-07-24T15:30:25Z"
     }
   ]
 }
