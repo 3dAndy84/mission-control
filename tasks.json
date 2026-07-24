@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "resolve-synthetic-batch-independent-review-blocker",
+      "title": "Resolve synthetic batch independent review blockers",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T20:49:07Z",
+      "updated": "2026-07-24T20:49:07Z",
+      "started_at": "2026-07-24T20:49:07Z"
     }
   ]
 }
