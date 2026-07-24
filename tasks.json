@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "complaint-analyzer-ocr-page-timeout-20260724",
+      "title": "Add bounded per-page OCR timeout to complaint analyzer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T15:15:32Z",
+      "updated": "2026-07-24T15:15:32Z",
+      "started_at": "2026-07-24T15:15:32Z"
     }
   ]
 }
