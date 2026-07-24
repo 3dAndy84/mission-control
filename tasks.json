@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "reconcile-complaint-queue-display-20260724",
+      "title": "Reconcile Complaint Pattern Analyzer queue display with live worker state",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T15:26:44Z",
+      "updated": "2026-07-24T15:26:44Z",
+      "started_at": "2026-07-24T15:26:44Z"
     }
   ]
 }
