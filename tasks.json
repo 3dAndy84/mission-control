@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "improve-vehicle-model-plate-extraction-20260724",
+      "title": "Improve Kia Soul and Dutch plate extraction",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T19:30:06Z",
+      "updated": "2026-07-24T19:30:06Z",
+      "started_at": "2026-07-24T19:30:06Z"
     }
   ]
 }
