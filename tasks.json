@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "synthetic-100-aangiftes-20260724",
-      "title": "Generate and ingest 100 synthetic complaint reports",
+      "id": "build-synthetic-report-generator-20260724",
+      "title": "Build deterministic 100-report synthetic PDF generator",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
+      "priority": "high",
+      "agent": "Patch",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T20:19:15Z",
-      "updated": "2026-07-24T20:19:15Z",
-      "started_at": "2026-07-24T20:19:15Z"
+      "created": "2026-07-24T20:21:36Z",
+      "updated": "2026-07-24T20:21:36Z",
+      "started_at": "2026-07-24T20:21:36Z"
     }
   ]
 }
