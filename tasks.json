@@ -140,13 +140,15 @@
       "id": "rereview-pattern-queue-remediation-20260724",
       "title": "rereview-pattern-queue-remediation-20260724",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-24T17:14:18Z",
-      "updated": "2026-07-24T17:14:18Z",
-      "started_at": "2026-07-24T17:14:18Z"
+      "updated": "2026-07-24T17:15:13Z",
+      "started_at": "2026-07-24T17:14:18Z",
+      "completed_at": "2026-07-24T17:15:13Z",
+      "proof": "Reviewed complete current uncommitted Pattern Queue diff. Prior N+1 blocker resolved: one bulk mention query before group rendering, indexed mentions.incident_id, 1,000-ID regression test. No new must-fix or should-fix findings. Provided checks: 94 pytest, compileall, diff --check, desktop/mobile browser validation."
     }
   ]
 }
