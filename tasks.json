@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "produce-current-trading-bot-status-update",
-      "title": "Produce current Trading Bot status update",
+      "id": "diagnose-complaint-processing-20260724",
+      "title": "Diagnose prolonged Complaint Pattern Analyzer document processing",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-07-24T15:10:34Z",
-      "updated": "2026-07-24T15:10:34Z",
-      "started_at": "2026-07-24T15:10:34Z"
-    },
-    {
-      "id": "inspect-live-trading-bot-and-capital-com-demo-stat",
-      "title": "Inspect live Trading Bot and Capital.com demo state",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-24T15:11:09Z",
-      "updated": "2026-07-24T15:11:09Z",
-      "started_at": "2026-07-24T15:11:09Z"
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T15:13:30Z",
+      "updated": "2026-07-24T15:13:30Z",
+      "started_at": "2026-07-24T15:13:30Z"
     }
   ]
 }
