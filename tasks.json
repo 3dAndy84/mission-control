@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "harden-incident-location-boundaries-20260724",
-      "title": "Harden incident location field boundaries",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T20:01:36Z",
-      "updated": "2026-07-24T20:01:36Z",
-      "started_at": "2026-07-24T20:01:36Z"
     }
   ]
 }
