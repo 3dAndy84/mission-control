@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-complaint-analyzer-review-blockers",
-      "title": "Fix complaint-pattern-analyzer review blockers with TDD",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T10:16:53Z",
-      "updated": "2026-07-24T10:16:53Z",
-      "started_at": "2026-07-24T10:16:53Z"
     }
   ]
 }
