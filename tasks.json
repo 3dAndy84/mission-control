@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-flattened-ocr-location-boundary-in-synthetic-r",
+      "title": "Fix flattened OCR location boundary in synthetic reports",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T20:45:27Z",
+      "updated": "2026-07-24T20:45:27Z",
+      "started_at": "2026-07-24T20:45:27Z"
     }
   ]
 }
