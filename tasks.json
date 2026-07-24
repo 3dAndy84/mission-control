@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "remove-extraction-hook-comment-20260724",
-      "title": "Remove extraction hook coverage comment",
+      "id": "handle-production-location-terminators-20260724",
+      "title": "Handle production OCR location header terminators",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Patch",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T20:09:11Z",
-      "updated": "2026-07-24T20:09:32Z",
-      "started_at": "2026-07-24T20:09:11Z",
-      "completed_at": "2026-07-24T20:09:32Z",
-      "proof": "Removed only the unnecessary coverage comment from tests/test_extraction.py; restored the pre-comment spacing; no other app changes made and no commit created for app changes."
+      "created": "2026-07-24T20:11:18Z",
+      "updated": "2026-07-24T20:11:18Z",
+      "started_at": "2026-07-24T20:11:18Z"
     }
   ]
 }
