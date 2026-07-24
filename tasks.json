@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "build-grouped-pattern-queue-for-complaint-analyzer",
-      "title": "Build grouped pattern queue for complaint analyzer",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T00:27:33Z",
-      "updated": "2026-07-24T00:27:33Z",
-      "started_at": "2026-07-24T00:27:33Z"
     }
   ]
 }
