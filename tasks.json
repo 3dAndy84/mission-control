@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "synthetic-100-aangiftes-20260724",
+      "title": "Generate and ingest 100 synthetic complaint reports",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-24T20:19:15Z",
+      "updated": "2026-07-24T20:19:15Z",
+      "started_at": "2026-07-24T20:19:15Z"
     }
   ]
 }
