@@ -140,13 +140,15 @@
       "id": "remove-extraction-hook-comment-20260724",
       "title": "Remove extraction hook coverage comment",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Patch",
       "project": "complaint-pattern-analyzer",
       "created": "2026-07-24T20:09:11Z",
-      "updated": "2026-07-24T20:09:11Z",
-      "started_at": "2026-07-24T20:09:11Z"
+      "updated": "2026-07-24T20:09:32Z",
+      "started_at": "2026-07-24T20:09:11Z",
+      "completed_at": "2026-07-24T20:09:32Z",
+      "proof": "Removed only the unnecessary coverage comment from tests/test_extraction.py; restored the pre-comment spacing; no other app changes made and no commit created for app changes."
     }
   ]
 }
