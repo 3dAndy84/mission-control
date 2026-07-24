@@ -147,6 +147,18 @@
       "created": "2026-07-24T15:10:34Z",
       "updated": "2026-07-24T15:10:34Z",
       "started_at": "2026-07-24T15:10:34Z"
+    },
+    {
+      "id": "inspect-live-trading-bot-and-capital-com-demo-stat",
+      "title": "Inspect live Trading Bot and Capital.com demo state",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-24T15:11:09Z",
+      "updated": "2026-07-24T15:11:09Z",
+      "started_at": "2026-07-24T15:11:09Z"
     }
   ]
 }
