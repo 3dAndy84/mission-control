@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-complaint-analyzer-live-delete-20260724",
-      "title": "Diagnose and fix live document deletion failure in Complaint Pattern Analyzer",
+      "id": "fix-complaint-analyzer-pyarrow-table-crash-20260724",
+      "title": "Fix complaint analyzer PyArrow dataframe crash with escaped HTML tables",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
+      "agent": "Codex",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-24T14:52:40Z",
-      "updated": "2026-07-24T14:52:40Z",
-      "started_at": "2026-07-24T14:52:40Z"
+      "created": "2026-07-24T15:01:06Z",
+      "updated": "2026-07-24T15:01:06Z",
+      "started_at": "2026-07-24T15:01:06Z"
     }
   ]
 }
