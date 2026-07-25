@@ -135,42 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "move-trading-bot-daily-update-to-08-00-ast-and-pro",
-      "title": "Move Trading Bot daily update to 08:00 AST and produce current status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-07-25T12:42:51Z",
-      "updated": "2026-07-25T12:42:51Z",
-      "started_at": "2026-07-25T12:42:51Z"
-    },
-    {
-      "id": "move-trading-bot-daily-update-to-08-00-ast-and-rep",
-      "title": "Move Trading Bot daily update to 08:00 AST and report fresh status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-25T12:43:12Z",
-      "updated": "2026-07-25T12:43:12Z",
-      "started_at": "2026-07-25T12:43:12Z"
-    },
-    {
-      "id": "find-codex-improvement-recommendations-for-complai",
-      "title": "Find Codex improvement recommendations for Complaint Pattern Analyzer",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-25T12:43:55Z",
-      "updated": "2026-07-25T12:43:55Z",
-      "started_at": "2026-07-25T12:43:55Z"
     }
   ]
 }
