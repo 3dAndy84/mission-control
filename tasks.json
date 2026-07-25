@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "heartbeat-wake-check",
+      "title": "Heartbeat wake check",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "codex",
+      "project": "ops",
+      "created": "2026-07-25T19:32:11Z",
+      "updated": "2026-07-25T19:32:11Z",
+      "started_at": "2026-07-25T19:32:11Z"
     }
   ]
 }
