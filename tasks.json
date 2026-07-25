@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "build-sint-maarten-saint-martin-osm-gazetteer-for-",
-      "title": "Build Sint Maarten/Saint-Martin OSM gazetteer for Complaint Pattern Analyzer",
+      "id": "build-offline-sint-maarten-saint-martin-osm-gazett",
+      "title": "Build offline Sint Maarten/Saint-Martin OSM gazetteer for Complaint Pattern Analyzer",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Patch",
+      "agent": "Codex",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-25T13:27:24Z",
-      "updated": "2026-07-25T13:27:24Z",
-      "started_at": "2026-07-25T13:27:24Z"
+      "created": "2026-07-25T13:28:15Z",
+      "updated": "2026-07-25T13:28:15Z",
+      "started_at": "2026-07-25T13:28:15Z"
     }
   ]
 }
