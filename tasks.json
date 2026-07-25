@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "rereview-incremental-test-20260725",
-      "title": "Re-review incremental matching crash retry test",
+      "id": "deploy-complaint-analyzer-incremental-20260725",
+      "title": "Deploy incremental complaint analyzer matching to existing public Docker Compose stack",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
-      "agent": "Codex",
+      "agent": "infra",
       "project": "complaint-pattern-analyzer",
-      "created": "2026-07-25T14:05:38Z",
-      "updated": "2026-07-25T14:05:55Z",
-      "started_at": "2026-07-25T14:05:38Z",
-      "completed_at": "2026-07-25T14:05:55Z",
-      "proof": "Reviewed abb4cee; targeted incremental+worker suite run locally: 19 passed. Prior crash/retry coverage gap is closed; no defects found."
+      "created": "2026-07-25T14:07:13Z",
+      "updated": "2026-07-25T14:07:13Z",
+      "started_at": "2026-07-25T14:07:13Z"
     }
   ]
 }
