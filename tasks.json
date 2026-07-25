@@ -159,6 +159,18 @@
       "created": "2026-07-25T12:43:12Z",
       "updated": "2026-07-25T12:43:12Z",
       "started_at": "2026-07-25T12:43:12Z"
+    },
+    {
+      "id": "find-codex-improvement-recommendations-for-complai",
+      "title": "Find Codex improvement recommendations for Complaint Pattern Analyzer",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-25T12:43:55Z",
+      "updated": "2026-07-25T12:43:55Z",
+      "started_at": "2026-07-25T12:43:55Z"
     }
   ]
 }
