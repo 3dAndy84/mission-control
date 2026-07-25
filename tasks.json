@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "heartbeat-wake-check",
-      "title": "Heartbeat wake check",
+      "id": "research-dominica-executive-lounge-and-create-reta",
+      "title": "Research Dominica Executive Lounge and create retail boutique rendering",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "ops",
-      "created": "2026-07-25T19:32:11Z",
-      "updated": "2026-07-25T19:32:35Z",
-      "started_at": "2026-07-25T19:32:11Z",
-      "completed_at": "2026-07-25T19:32:35Z",
-      "proof": "Verified HEARTBEAT.md is a skip stub; MEMORY.md, HEARTBEAT.md, and TOOLS.md exist; today's memory note is missing: /home/clawd/workspace/ops/memory/2026-07-25.md"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "Dominica Executive Lounge",
+      "created": "2026-07-25T23:24:36Z",
+      "updated": "2026-07-25T23:24:36Z",
+      "started_at": "2026-07-25T23:24:36Z"
     }
   ]
 }
