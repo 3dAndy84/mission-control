@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "evaluate-ocr-app-improvements-20260725",
+      "title": "Evaluate OCR and app improvement priorities",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-25T11:51:45Z",
+      "updated": "2026-07-25T11:51:45Z",
+      "started_at": "2026-07-25T11:51:45Z"
     }
   ]
 }
