@@ -147,6 +147,18 @@
       "created": "2026-07-25T12:42:51Z",
       "updated": "2026-07-25T12:42:51Z",
       "started_at": "2026-07-25T12:42:51Z"
+    },
+    {
+      "id": "move-trading-bot-daily-update-to-08-00-ast-and-rep",
+      "title": "Move Trading Bot daily update to 08:00 AST and report fresh status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-25T12:43:12Z",
+      "updated": "2026-07-25T12:43:12Z",
+      "started_at": "2026-07-25T12:43:12Z"
     }
   ]
 }
