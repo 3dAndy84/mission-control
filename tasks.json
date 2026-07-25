@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "incremental-document-matching-20260725",
-      "title": "Make document matching incremental",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-25T13:46:56Z",
-      "updated": "2026-07-25T13:46:56Z",
-      "started_at": "2026-07-25T13:46:56Z"
-    },
-    {
-      "id": "incremental-incident-matching-20260725",
-      "title": "Implement durable incremental incident matching",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-25T13:48:04Z",
-      "updated": "2026-07-25T13:48:04Z",
-      "started_at": "2026-07-25T13:48:04Z"
     }
   ]
 }
