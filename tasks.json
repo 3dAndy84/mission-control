@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "complaint-pattern-analyzer-implement-accuracy-expl",
+      "title": "Complaint Pattern Analyzer: implement accuracy, explainable pattern review, operational reliability, and 100-report validation for department-server deployment",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "complaint-pattern-analyzer",
+      "created": "2026-07-25T12:52:57Z",
+      "updated": "2026-07-25T12:52:57Z",
+      "started_at": "2026-07-25T12:52:57Z"
     }
   ]
 }
