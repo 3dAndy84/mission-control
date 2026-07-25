@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-incremental-matching-20260725",
-      "title": "Review incremental matching implementation",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "complaint-pattern-analyzer",
-      "created": "2026-07-25T14:01:15Z",
-      "updated": "2026-07-25T14:01:15Z",
-      "started_at": "2026-07-25T14:01:15Z"
     }
   ]
 }
