@@ -140,13 +140,15 @@
       "id": "review-and-finalize-daspa-consultancy-letter",
       "title": "Review and finalize DASPA consultancy letter",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "AI Consultancy Startup",
       "created": "2026-07-26T14:46:54Z",
-      "updated": "2026-07-26T14:46:54Z",
-      "started_at": "2026-07-26T14:46:54Z"
+      "updated": "2026-07-26T14:47:28Z",
+      "started_at": "2026-07-26T14:46:54Z",
+      "completed_at": "2026-07-26T14:47:28Z",
+      "proof": "Reviewed and rewrote DASPA expression-of-interest letter; added Ernie's retail-management capability without unverifiable years/employers, defined six core services, and added destination-retail vision for airport and seaport."
     }
   ]
 }
