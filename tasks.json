@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "create-revised-lounge-wall-renderings-with-adjuste",
+      "title": "Create revised lounge wall renderings with adjusted bay widths",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "dominica-lounge-retail",
+      "created": "2026-07-26T15:57:50Z",
+      "updated": "2026-07-26T15:57:50Z",
+      "started_at": "2026-07-26T15:57:50Z"
     }
   ]
 }
