@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-and-finalize-daspa-consultancy-letter",
+      "title": "Review and finalize DASPA consultancy letter",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "AI Consultancy Startup",
+      "created": "2026-07-26T14:46:54Z",
+      "updated": "2026-07-26T14:46:54Z",
+      "started_at": "2026-07-26T14:46:54Z"
     }
   ]
 }
