@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "research-dominica-executive-lounge-and-create-reta",
-      "title": "Research Dominica Executive Lounge and create retail boutique rendering",
+      "id": "dominica-lounge-retail-render",
+      "title": "Create Dominica Executive Lounge curated retail boutique rendering",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "Dominica Executive Lounge",
-      "created": "2026-07-25T23:24:36Z",
-      "updated": "2026-07-25T23:24:36Z",
-      "started_at": "2026-07-25T23:24:36Z"
+      "agent": "max",
+      "project": "dominica",
+      "created": "2026-07-26T10:57:12Z",
+      "updated": "2026-07-26T10:57:12Z",
+      "started_at": "2026-07-26T10:57:12Z"
     }
   ]
 }
