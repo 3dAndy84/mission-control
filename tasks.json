@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "professionally-format-daspa-letter-package",
-      "title": "Professionally format DASPA letter package",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "AI Consultancy Startup",
-      "created": "2026-07-26T15:44:41Z",
-      "updated": "2026-07-26T15:44:41Z",
-      "started_at": "2026-07-26T15:44:41Z"
-    },
-    {
-      "id": "format-daspa-letter-package-as-professional-execut",
-      "title": "Format DASPA letter package as professional executive document",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "dominica-lounge-retail",
-      "created": "2026-07-26T15:45:29Z",
-      "updated": "2026-07-26T15:45:29Z",
-      "started_at": "2026-07-26T15:45:29Z"
     }
   ]
 }
