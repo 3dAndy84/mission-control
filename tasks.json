@@ -147,6 +147,18 @@
       "created": "2026-07-26T15:07:21Z",
       "updated": "2026-07-26T15:07:21Z",
       "started_at": "2026-07-26T15:07:21Z"
+    },
+    {
+      "id": "create-daspa-letter-docx-pdf-with-lounge-render-ap",
+      "title": "Create DASPA letter DOCX/PDF with lounge render appendix",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-26T15:07:44Z",
+      "updated": "2026-07-26T15:07:44Z",
+      "started_at": "2026-07-26T15:07:44Z"
     }
   ]
 }
