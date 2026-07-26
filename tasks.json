@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "render-duty-free-world-feature-wall-concept",
+      "title": "Render Duty Free World feature wall concept",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "AI Consultancy Startup",
+      "created": "2026-07-26T14:04:51Z",
+      "updated": "2026-07-26T14:04:51Z",
+      "started_at": "2026-07-26T14:04:51Z"
     }
   ]
 }
