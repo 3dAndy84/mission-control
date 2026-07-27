@@ -147,6 +147,18 @@
       "created": "2026-07-27T13:08:30Z",
       "updated": "2026-07-27T13:08:30Z",
       "started_at": "2026-07-27T13:08:30Z"
+    },
+    {
+      "id": "verify-complete-trading-bot-status-for-27-jul-upda",
+      "title": "Verify complete Trading Bot status for 27 Jul update",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-27T13:08:50Z",
+      "updated": "2026-07-27T13:08:50Z",
+      "started_at": "2026-07-27T13:08:50Z"
     }
   ]
 }
