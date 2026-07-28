@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "trace-hr-cyclus-assistant-document-storage",
-      "title": "Trace HR Cyclus Assistant document storage",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-28T13:28:42Z",
-      "updated": "2026-07-28T13:28:42Z",
-      "started_at": "2026-07-28T13:28:42Z"
     }
   ]
 }
