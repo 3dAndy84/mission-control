@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "update-docker-hosted-n8n-to-current-stable",
-      "title": "Update Docker-hosted n8n to current stable",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "infrastructure",
-      "created": "2026-07-28T14:26:15Z",
-      "updated": "2026-07-28T14:26:15Z",
-      "started_at": "2026-07-28T14:26:15Z"
     }
   ]
 }
