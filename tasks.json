@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "re-review-fixed-case-screening-uptime-monitor",
-      "title": "Re-review fixed Case Screening uptime monitor",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-28T20:25:53Z",
-      "updated": "2026-07-28T20:25:53Z",
-      "started_at": "2026-07-28T20:25:53Z"
     }
   ]
 }
