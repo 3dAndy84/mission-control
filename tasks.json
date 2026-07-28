@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "keep-case-screening-client-link-active-and-monitor",
-      "title": "Finish tested uptime monitor commit",
+      "id": "final-review-case-screening-uptime-staged-diff-and",
+      "title": "Final review Case Screening uptime staged diff and tests",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-07-28T20:27:31Z",
-      "updated": "2026-07-28T20:27:31Z",
-      "started_at": "2026-07-28T20:27:31Z"
+      "created": "2026-07-28T20:34:10Z",
+      "updated": "2026-07-28T20:34:10Z",
+      "started_at": "2026-07-28T20:34:10Z"
     }
   ]
 }
