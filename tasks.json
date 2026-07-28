@@ -137,30 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "deliver-regenerated-nicol-laurence-document",
-      "title": "Deliver regenerated Nicol Laurence document",
-      "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-28T14:24:12Z",
-      "updated": "2026-07-28T14:24:12Z",
-      "started_at": "2026-07-28T14:24:12Z",
-      "completed_at": "2026-07-28T14:24:12Z",
-      "proof": "--proof"
-    },
-    {
       "id": "update-docker-hosted-n8n-to-current-stable",
       "title": "Update Docker-hosted n8n to current stable",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
+      "agent": "Infra",
       "project": "infrastructure",
-      "created": "2026-07-28T14:25:45Z",
-      "updated": "2026-07-28T14:25:45Z",
-      "started_at": "2026-07-28T14:25:45Z"
+      "created": "2026-07-28T14:26:15Z",
+      "updated": "2026-07-28T14:26:15Z",
+      "started_at": "2026-07-28T14:26:15Z"
     }
   ]
 }
