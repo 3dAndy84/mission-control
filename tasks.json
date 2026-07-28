@@ -140,13 +140,15 @@
       "id": "review-case-screening-uptime-monitor-and-systemd-u",
       "title": "Review Case Screening uptime monitor and systemd units",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-28T20:22:51Z",
-      "updated": "2026-07-28T20:22:51Z",
-      "started_at": "2026-07-28T20:22:51Z"
+      "updated": "2026-07-28T20:23:42Z",
+      "started_at": "2026-07-28T20:22:51Z",
+      "completed_at": "2026-07-28T20:23:42Z",
+      "proof": "Reviewed script and both units; systemd verify passed; found two HIGH alert-delivery defects, one MEDIUM threshold validation defect, one LOW log-growth issue; findings sent to parent."
     }
   ]
 }
