@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "find-nicole-laurence-hr-cyclus-document",
+      "title": "Find Nicole Laurence HR Cyclus document",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-28T13:33:50Z",
+      "updated": "2026-07-28T13:33:50Z",
+      "started_at": "2026-07-28T13:33:50Z"
     }
   ]
 }
