@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-trading-bot-status-update-2026-07-28-12-00-u",
-      "title": "Daily Trading Bot status update — 2026-07-28 12:00 UTC",
+      "id": "trace-hr-cyclus-assistant-document-storage",
+      "title": "Trace HR Cyclus Assistant document storage",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-07-28T12:00:26Z",
-      "updated": "2026-07-28T12:00:26Z",
-      "started_at": "2026-07-28T12:00:26Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-28T13:28:42Z",
+      "updated": "2026-07-28T13:28:42Z",
+      "started_at": "2026-07-28T13:28:42Z"
     }
   ]
 }
