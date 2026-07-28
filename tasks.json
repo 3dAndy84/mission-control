@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "regenerate-nicol-laurence-hr-cyclus-document",
-      "title": "Regenerate Nicol Laurence HR Cyclus document",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-28T14:17:13Z",
-      "updated": "2026-07-28T14:17:13Z",
-      "started_at": "2026-07-28T14:17:13Z"
     }
   ]
 }
