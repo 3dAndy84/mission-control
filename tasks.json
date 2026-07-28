@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "keep-case-screening-client-link-active-and-monitor",
+      "title": "Finish tested uptime monitor commit",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-28T20:27:31Z",
+      "updated": "2026-07-28T20:27:31Z",
+      "started_at": "2026-07-28T20:27:31Z"
     }
   ]
 }
