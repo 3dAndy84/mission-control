@@ -140,13 +140,15 @@
       "id": "final-review-case-screening-uptime-staged-diff-and",
       "title": "Final review Case Screening uptime staged diff and tests",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-28T20:34:10Z",
-      "updated": "2026-07-28T20:34:10Z",
-      "started_at": "2026-07-28T20:34:10Z"
+      "updated": "2026-07-28T20:34:43Z",
+      "started_at": "2026-07-28T20:34:10Z",
+      "completed_at": "2026-07-28T20:34:43Z",
+      "proof": "PASS: inspected staged production script and 4-test suite; bash syntax, git diff check, and node tests all passed; tests validly cover threshold behavior plus failed outage/recovery alert retry states; no production regression from function declaration change."
     }
   ]
 }
