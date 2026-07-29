@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "recover-missed-trading-bot-updates-for-28-29-july-",
-      "title": "Recover missed Trading Bot updates for 28-29 July and diagnose reporting scheduler",
+      "id": "complete-seven-day-trading-bot-evaluation-and-reco",
+      "title": "Complete seven-day Trading Bot evaluation and reconcile two BTCUSD calibration records before execute-demo",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
+      "agent": "Infra",
       "project": "trading-bot",
-      "created": "2026-07-29T12:03:18Z",
-      "updated": "2026-07-29T12:03:18Z",
-      "started_at": "2026-07-29T12:03:18Z"
+      "created": "2026-07-29T13:43:30Z",
+      "updated": "2026-07-29T13:43:30Z",
+      "started_at": "2026-07-29T13:43:30Z"
     }
   ]
 }
