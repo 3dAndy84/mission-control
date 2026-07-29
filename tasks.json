@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "backtest-trading-bot-calibrate-spread-gates-and-en",
-      "title": "Backtest Trading Bot, calibrate spread gates, and enable controlled Capital.com demo execution",
+      "id": "trading-bot-calibration-deploy",
+      "title": "Review and deploy trading command center calibration and risk changes",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "patch",
-      "project": "trading-bot",
-      "created": "2026-07-29T20:07:02Z",
-      "updated": "2026-07-29T20:07:02Z",
-      "started_at": "2026-07-29T20:07:02Z"
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-07-29T20:15:32Z",
+      "updated": "2026-07-29T20:15:32Z",
+      "started_at": "2026-07-29T20:15:32Z"
     }
   ]
 }
