@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "codex-full-diff-review-hr-cyclus-self-hosted-migra",
+      "title": "Codex final narrow review: HR Cyclus fixes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "hr-cyclus-selfhosted",
+      "created": "2026-07-29T01:02:10Z",
+      "updated": "2026-07-29T01:02:10Z",
+      "started_at": "2026-07-29T01:02:10Z"
     }
   ]
 }
