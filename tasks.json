@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-v1-attachment-ocr",
-      "title": "Implement v1 attachment OCR securely through reviewer-ready diff",
+      "id": "codex-full-diff-review-hr-cyclus-self-hosted-migra",
+      "title": "Codex full diff review: HR Cyclus self-hosted migration",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-07-28T23:58:03Z",
-      "updated": "2026-07-28T23:58:03Z",
-      "started_at": "2026-07-28T23:58:03Z"
+      "project": "hr-cyclus-selfhosted",
+      "created": "2026-07-29T00:22:38Z",
+      "updated": "2026-07-29T00:22:38Z",
+      "started_at": "2026-07-29T00:22:38Z"
     }
   ]
 }
