@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "enable-and-verify-capital-com-demo-trading",
-      "title": "Enable and verify Capital.com demo trading",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "trading-bot",
-      "created": "2026-07-29T23:30:21Z",
-      "updated": "2026-07-29T23:30:21Z",
-      "started_at": "2026-07-29T23:30:21Z"
     }
   ]
 }
