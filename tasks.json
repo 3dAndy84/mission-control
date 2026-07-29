@@ -138,17 +138,15 @@
     },
     {
       "id": "case-screening-v1-attachment-ocr",
-      "title": "Finish reviewer-ready v1 attachment OCR verification and cleanup",
+      "title": "Address second-review OCR hardening findings",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "codex",
       "project": "case-screening",
-      "created": "2026-07-29T02:01:14Z",
-      "updated": "2026-07-29T02:01:23Z",
-      "started_at": "2026-07-29T02:01:14Z",
-      "completed_at": "2026-07-29T02:01:23Z",
-      "proof": "Reviewer-ready uncommitted OCR diff verified: Node 211/211 plus 1 intentional skip; targeted OCR 157/157; PostgreSQL HTTP 11/11; Python 31/31; secure gate 17/17; npm audit 0; lint/ruff/Docker builds/migrations 001-004/bootstrap/update/OCR/EICAR/least-privilege/backup-restore passed; transfer snapshot b9b760274e4bba1a4b0d8da7d12ea438703b0ecc verified; 16 responsive UI captures inspected; diff-check/manual review/simplify passed; isolated test containers, volumes, images, temp secrets and pycache cleaned; live stack untouched."
+      "created": "2026-07-29T02:11:53Z",
+      "updated": "2026-07-29T02:11:53Z",
+      "started_at": "2026-07-29T02:11:53Z"
     }
   ]
 }
