@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "codex-full-diff-review-hr-cyclus-self-hosted-migra",
-      "title": "Codex full diff review: HR Cyclus self-hosted migration",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "hr-cyclus-selfhosted",
-      "created": "2026-07-29T00:22:38Z",
-      "updated": "2026-07-29T00:22:38Z",
-      "started_at": "2026-07-29T00:22:38Z"
     }
   ]
 }
