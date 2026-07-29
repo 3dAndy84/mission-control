@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restart-openclaw-gateway-relay-and-resume-trading-",
+      "title": "Restart OpenClaw gateway relay and resume Trading Bot demo-execution build",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-07-29T16:41:07Z",
+      "updated": "2026-07-29T16:41:07Z",
+      "started_at": "2026-07-29T16:41:07Z"
     }
   ]
 }
