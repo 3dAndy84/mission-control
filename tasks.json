@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "verify-prerequisites-to-enable-demo-trading",
-      "title": "Verify prerequisites to enable demo trading",
+      "id": "enable-and-verify-capital-com-demo-trading",
+      "title": "Enable and verify Capital.com demo trading",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-29T22:16:17Z",
-      "updated": "2026-07-29T22:18:05Z",
-      "started_at": "2026-07-29T22:16:17Z",
-      "completed_at": "2026-07-29T22:18:05Z",
-      "proof": "Verified deployed container healthy, 0 restarts, Cmd=[--run], credentials/account present, risk=0.001, five calibrated markets, state orders=0 unresolved=0 daily_pnl=0; enabling requires explicit --execute-demo and controlled recreate"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "trading-bot",
+      "created": "2026-07-29T23:30:21Z",
+      "updated": "2026-07-29T23:30:21Z",
+      "started_at": "2026-07-29T23:30:21Z"
     }
   ]
 }
