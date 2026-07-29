@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "verify-prerequisites-to-enable-demo-trading",
+      "title": "Verify prerequisites to enable demo trading",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-29T22:16:17Z",
+      "updated": "2026-07-29T22:16:17Z",
+      "started_at": "2026-07-29T22:16:17Z"
     }
   ]
 }
