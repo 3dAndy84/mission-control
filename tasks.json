@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-trading-bot-status-update-2026-07-29-12-00-u",
-      "title": "Daily Trading Bot status update — 2026-07-29 12:00 UTC",
+      "id": "recover-missed-trading-bot-updates-for-28-29-july-",
+      "title": "Recover missed Trading Bot updates for 28-29 July and diagnose reporting scheduler",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Max",
       "project": "trading-bot",
-      "created": "2026-07-29T12:00:25Z",
-      "updated": "2026-07-29T12:00:25Z",
-      "started_at": "2026-07-29T12:00:25Z"
-    },
-    {
-      "id": "audit-live-trading-bot-runtime-and-telemetry-for-d",
-      "title": "Audit live Trading Bot runtime and telemetry for daily status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-07-29T12:00:46Z",
-      "updated": "2026-07-29T12:00:46Z",
-      "started_at": "2026-07-29T12:00:46Z"
+      "created": "2026-07-29T12:03:18Z",
+      "updated": "2026-07-29T12:03:18Z",
+      "started_at": "2026-07-29T12:03:18Z"
     }
   ]
 }
