@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-v1-ocr-production-20260729",
-      "title": "Ship approved Case Screening v1 attachment OCR to production",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "case-screening-app",
-      "created": "2026-07-29T03:21:12Z",
-      "updated": "2026-07-29T03:21:12Z",
-      "started_at": "2026-07-29T03:21:12Z"
     }
   ]
 }
