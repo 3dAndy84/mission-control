@@ -147,6 +147,18 @@
       "created": "2026-07-29T12:00:25Z",
       "updated": "2026-07-29T12:00:25Z",
       "started_at": "2026-07-29T12:00:25Z"
+    },
+    {
+      "id": "audit-live-trading-bot-runtime-and-telemetry-for-d",
+      "title": "Audit live Trading Bot runtime and telemetry for daily status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-29T12:00:46Z",
+      "updated": "2026-07-29T12:00:46Z",
+      "started_at": "2026-07-29T12:00:46Z"
     }
   ]
 }
