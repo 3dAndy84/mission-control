@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-v1-attachment-ocr",
+      "title": "Finish reviewer-ready v1 attachment OCR verification and cleanup",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "case-screening",
+      "created": "2026-07-29T01:47:45Z",
+      "updated": "2026-07-29T01:47:45Z",
+      "started_at": "2026-07-29T01:47:45Z"
     }
   ]
 }
