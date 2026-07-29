@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "restart-openclaw-gateway-relay-and-resume-trading-",
-      "title": "Resume Trading Bot implementation after gateway restart",
+      "id": "backtest-trading-bot-calibrate-spread-gates-and-en",
+      "title": "Backtest Trading Bot, calibrate spread gates, and enable controlled Capital.com demo execution",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "codex",
+      "agent": "patch",
       "project": "trading-bot",
-      "created": "2026-07-29T16:48:04Z",
-      "updated": "2026-07-29T16:48:04Z",
-      "started_at": "2026-07-29T16:48:04Z"
+      "created": "2026-07-29T17:41:58Z",
+      "updated": "2026-07-29T17:41:58Z",
+      "started_at": "2026-07-29T17:41:58Z"
     }
   ]
 }
