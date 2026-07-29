@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "audit-trading-bot-seven-day-evaluation-value-and-v",
-      "title": "Audit Trading Bot seven-day evaluation value and verify news signal impact on trading decisions",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-bot",
-      "created": "2026-07-29T14:51:45Z",
-      "updated": "2026-07-29T14:51:45Z",
-      "started_at": "2026-07-29T14:51:45Z"
     }
   ]
 }
