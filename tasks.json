@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "trading-bot-calibration-deploy",
-      "title": "Review and deploy trading command center calibration and risk changes",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-07-29T20:15:32Z",
-      "updated": "2026-07-29T20:15:32Z",
-      "started_at": "2026-07-29T20:15:32Z"
     }
   ]
 }
