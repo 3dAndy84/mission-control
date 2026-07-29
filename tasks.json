@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "audit-and-harden-trading-news-signal-safeguards",
-      "title": "Audit and harden trading news signal safeguards",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-07-29T23:40:38Z",
-      "updated": "2026-07-29T23:40:38Z",
-      "started_at": "2026-07-29T23:40:38Z"
     }
   ]
 }
