@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-v1-attachment-ocr",
-      "title": "Address second-review OCR hardening findings",
+      "id": "case-screening-v1-ocr-production-20260729",
+      "title": "Ship approved Case Screening v1 attachment OCR to production",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "codex",
-      "project": "case-screening",
-      "created": "2026-07-29T02:11:53Z",
-      "updated": "2026-07-29T03:15:46Z",
-      "started_at": "2026-07-29T02:11:53Z",
-      "completed_at": "2026-07-29T03:15:46Z",
-      "proof": "Uncommitted reviewer-ready OCR v1 diff; immutable O_NOFOLLOW download snapshot race fixed. Proof: Node 146/146 targeted, HTTP/PostgreSQL 12/12, full 222 pass + 1 env skip, Python 38/38, npm audit 0, ops gate 18/18, Docker/OCR/EICAR/migrations/bootstrap-update-rollback/backup-restore/UI/SBOM passed; transfer /home/clawd/workspace/deliverables/ocr-final-20260729 verified at a31513c4e8626713bcac1ffbba3e0c5fac9abe48; isolated resources cleaned; live stack unchanged."
+      "project": "case-screening-app",
+      "created": "2026-07-29T03:21:12Z",
+      "updated": "2026-07-29T03:21:12Z",
+      "started_at": "2026-07-29T03:21:12Z"
     }
   ]
 }
