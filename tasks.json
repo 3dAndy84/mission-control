@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "backtest-trading-bot-calibrate-spread-gates-and-en",
+      "title": "Backtest Trading Bot, calibrate spread gates, and enable controlled Capital.com demo execution",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-bot",
+      "created": "2026-07-29T16:28:46Z",
+      "updated": "2026-07-29T16:28:46Z",
+      "started_at": "2026-07-29T16:28:46Z"
     }
   ]
 }
