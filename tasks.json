@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-trading-bot-capital-deal-id-mapping-reconcile-",
-      "title": "Fix trading bot Capital deal-ID mapping, reconcile open BTC demo position, and restart clean observation window",
+      "id": "fix-capital-com-order-to-position-id-reconciliatio",
+      "title": "Fix Capital.com order-to-position ID reconciliation and verify open BTC demo position management",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
+      "agent": "Patch",
       "project": "trading-bot",
-      "created": "2026-07-30T14:27:53Z",
-      "updated": "2026-07-30T14:27:53Z",
-      "started_at": "2026-07-30T14:27:53Z"
+      "created": "2026-07-30T14:28:37Z",
+      "updated": "2026-07-30T14:28:37Z",
+      "started_at": "2026-07-30T14:28:37Z"
     }
   ]
 }
