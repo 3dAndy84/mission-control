@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-capital-canonical-position-dealid-persistence-",
-      "title": "Fix Capital canonical position dealId persistence and reconcile live order safely",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-07-30T14:32:26Z",
-      "updated": "2026-07-30T14:32:26Z",
-      "started_at": "2026-07-30T14:32:26Z"
     }
   ]
 }
