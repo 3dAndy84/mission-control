@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-trading-bot-capital-deal-id-mapping-reconcile-",
+      "title": "Fix trading bot Capital deal-ID mapping, reconcile open BTC demo position, and restart clean observation window",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-07-30T14:27:53Z",
+      "updated": "2026-07-30T14:27:53Z",
+      "started_at": "2026-07-30T14:27:53Z"
     }
   ]
 }
