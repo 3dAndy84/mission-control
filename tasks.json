@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-capital-com-order-to-position-id-reconciliatio",
-      "title": "Fix Capital.com order-to-position ID reconciliation and verify open BTC demo position management",
+      "id": "fix-capital-canonical-position-dealid-persistence-",
+      "title": "Fix Capital canonical position dealId persistence and reconcile live order safely",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-07-30T14:28:37Z",
-      "updated": "2026-07-30T14:28:37Z",
-      "started_at": "2026-07-30T14:28:37Z"
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-07-30T14:32:26Z",
+      "updated": "2026-07-30T14:32:26Z",
+      "started_at": "2026-07-30T14:32:26Z"
     }
   ]
 }
