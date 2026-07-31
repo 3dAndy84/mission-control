@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-trading-bot-market-scoped-reconciliation-block",
-      "title": "Fix trading bot market-scoped reconciliation blocker",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-07-31T13:30:44Z",
-      "updated": "2026-07-31T13:30:44Z",
-      "started_at": "2026-07-31T13:30:44Z"
-    },
-    {
-      "id": "fix-trading-bot-unresolved-order-market-scoping",
-      "title": "Fix trading bot unresolved-order market scoping",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-07-31T13:31:26Z",
-      "updated": "2026-07-31T13:31:26Z",
-      "started_at": "2026-07-31T13:31:26Z"
     }
   ]
 }
