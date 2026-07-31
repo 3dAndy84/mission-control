@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "run-repaired-trading-bot-demo-scan-across-all-conf",
-      "title": "Run repaired trading bot demo scan across all configured markets",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-07-31T14:27:33Z",
-      "updated": "2026-07-31T14:27:33Z",
-      "started_at": "2026-07-31T14:27:33Z"
     }
   ]
 }
