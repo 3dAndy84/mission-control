@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "find-recent-hr-cyclus-document-for-koolen",
-      "title": "Find recent HR Cyclus document for Koolen",
+      "id": "inspect-trading-bot-operational-status-read-only",
+      "title": "Inspect trading bot operational status read-only",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-07-31T14:50:14Z",
-      "updated": "2026-07-31T14:51:49Z",
-      "started_at": "2026-07-31T14:50:14Z",
-      "completed_at": "2026-07-31T14:51:49Z",
-      "proof": "--proof"
+      "created": "2026-07-31T21:52:15Z",
+      "updated": "2026-07-31T21:52:15Z",
+      "started_at": "2026-07-31T21:52:15Z"
     }
   ]
 }
