@@ -140,13 +140,15 @@
       "id": "add-direct-reconciliation-return-contract-test",
       "title": "Add direct reconciliation return-contract test",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Patch",
       "project": "trading-bot",
       "created": "2026-07-31T13:36:08Z",
-      "updated": "2026-07-31T13:36:08Z",
-      "started_at": "2026-07-31T13:36:08Z"
+      "updated": "2026-07-31T13:36:55Z",
+      "started_at": "2026-07-31T13:36:08Z",
+      "completed_at": "2026-07-31T13:36:55Z",
+      "proof": "Added direct StateStore.reconcile_positions return-contract test; focused test passed; full suite 156 passed; py_compile and git diff --check passed."
     }
   ]
 }
