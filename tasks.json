@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-direct-reconciliation-return-contract-test",
+      "title": "Add direct reconciliation return-contract test",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-bot",
+      "created": "2026-07-31T13:36:08Z",
+      "updated": "2026-07-31T13:36:08Z",
+      "started_at": "2026-07-31T13:36:08Z"
     }
   ]
 }
