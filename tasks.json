@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "rename-reconciliation-test-for-commit-hook",
-      "title": "Rename reconciliation test for commit hook",
+      "id": "run-repaired-trading-bot-demo-scan-across-all-conf",
+      "title": "Run repaired trading bot demo scan across all configured markets",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Patch",
       "project": "trading-bot",
-      "created": "2026-07-31T13:38:22Z",
-      "updated": "2026-07-31T13:38:54Z",
-      "started_at": "2026-07-31T13:38:22Z",
-      "completed_at": "2026-07-31T13:38:54Z",
-      "proof": "Renamed direct coverage to test_reconcile_positions; focused test passed; full suite 156 passed; py_compile and diff-check passed; exact name verified at test_capital_demo_bot.py:1501."
+      "created": "2026-07-31T14:27:33Z",
+      "updated": "2026-07-31T14:27:33Z",
+      "started_at": "2026-07-31T14:27:33Z"
     }
   ]
 }
