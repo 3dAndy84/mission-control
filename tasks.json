@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "find-recent-hr-cyclus-document-for-koolen",
+      "title": "Find recent HR Cyclus document for Koolen",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-31T14:50:14Z",
+      "updated": "2026-07-31T14:50:14Z",
+      "started_at": "2026-07-31T14:50:14Z"
     }
   ]
 }
