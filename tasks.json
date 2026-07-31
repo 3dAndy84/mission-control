@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "add-direct-reconciliation-return-contract-test",
-      "title": "Add direct reconciliation return-contract test",
+      "id": "rename-reconciliation-test-for-commit-hook",
+      "title": "Rename reconciliation test for commit hook",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Patch",
       "project": "trading-bot",
-      "created": "2026-07-31T13:36:08Z",
-      "updated": "2026-07-31T13:36:55Z",
-      "started_at": "2026-07-31T13:36:08Z",
-      "completed_at": "2026-07-31T13:36:55Z",
-      "proof": "Added direct StateStore.reconcile_positions return-contract test; focused test passed; full suite 156 passed; py_compile and git diff --check passed."
+      "created": "2026-07-31T13:38:22Z",
+      "updated": "2026-07-31T13:38:22Z",
+      "started_at": "2026-07-31T13:38:22Z"
     }
   ]
 }
