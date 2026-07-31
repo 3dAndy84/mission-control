@@ -140,13 +140,15 @@
       "id": "find-recent-hr-cyclus-document-for-koolen",
       "title": "Find recent HR Cyclus document for Koolen",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-07-31T14:50:14Z",
-      "updated": "2026-07-31T14:50:14Z",
-      "started_at": "2026-07-31T14:50:14Z"
+      "updated": "2026-07-31T14:51:49Z",
+      "started_at": "2026-07-31T14:50:14Z",
+      "completed_at": "2026-07-31T14:51:49Z",
+      "proof": "--proof"
     }
   ]
 }
