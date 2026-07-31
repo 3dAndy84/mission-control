@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "trading-bot-diagnose-btc-only-behavior-and-enable-",
+      "title": "Trading bot: diagnose BTC-only behavior and enable viable multi-market trade scanning",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-07-31T13:17:34Z",
+      "updated": "2026-07-31T13:17:34Z",
+      "started_at": "2026-07-31T13:17:34Z"
     }
   ]
 }
