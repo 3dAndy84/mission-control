@@ -147,6 +147,18 @@
       "created": "2026-07-31T21:52:15Z",
       "updated": "2026-07-31T21:52:15Z",
       "started_at": "2026-07-31T21:52:15Z"
+    },
+    {
+      "id": "check-trading-bot-live-demo-status-and-report-upda",
+      "title": "Check trading bot live demo status and report update",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-07-31T21:52:23Z",
+      "updated": "2026-07-31T21:52:23Z",
+      "started_at": "2026-07-31T21:52:23Z"
     }
   ]
 }
