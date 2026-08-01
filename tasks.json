@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "create-fully-free-mobile-first-coding-and-networki",
-      "title": "Create fully free mobile-first coding and networking learning path",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "personal-learning",
-      "created": "2026-08-01T16:06:40Z",
-      "updated": "2026-08-01T16:06:40Z",
-      "started_at": "2026-08-01T16:06:40Z"
     }
   ]
 }
