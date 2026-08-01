@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-trading-bot-stale-btc-order-reconciliation-and",
+      "title": "Activate and evaluate trading bot in demo mode",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-bot",
+      "created": "2026-08-01T13:30:14Z",
+      "updated": "2026-08-01T13:30:14Z",
+      "started_at": "2026-08-01T13:30:14Z"
     }
   ]
 }
