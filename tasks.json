@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "restore-native-hook-relay-and-complete-btc-review-",
-      "title": "Restore native hook relay and complete BTC review, tests, deployment, and live verification",
+      "id": "btc-relay-review-deploy",
+      "title": "Recover native hook relay and complete BTC review, tests, deployment, and live verification",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "max",
       "project": "infrastructure",
-      "created": "2026-08-01T13:03:41Z",
-      "updated": "2026-08-01T13:03:41Z",
-      "started_at": "2026-08-01T13:03:41Z"
+      "created": "2026-08-01T13:04:50Z",
+      "updated": "2026-08-01T13:04:50Z",
+      "started_at": "2026-08-01T13:04:50Z"
     }
   ]
 }
