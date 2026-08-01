@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-trading-bot-stale-btc-order-reconciliation-and",
-      "title": "Fix trading bot stale BTC order reconciliation and verify demo runtime",
+      "id": "restore-native-hook-relay-and-complete-btc-review-",
+      "title": "Restore native hook relay and complete BTC review, tests, deployment, and live verification",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-01T12:14:04Z",
-      "updated": "2026-08-01T12:14:04Z",
-      "started_at": "2026-08-01T12:14:04Z"
+      "agent": "max",
+      "project": "infrastructure",
+      "created": "2026-08-01T13:03:41Z",
+      "updated": "2026-08-01T13:03:41Z",
+      "started_at": "2026-08-01T13:03:41Z"
     }
   ]
 }
