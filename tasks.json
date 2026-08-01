@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "design-a-mobile-first-duolingo-style-coding-and-ne",
-      "title": "Design a mobile-first Duolingo-style coding and networking learning path",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "personal-learning",
-      "created": "2026-08-01T15:23:22Z",
-      "updated": "2026-08-01T15:23:22Z",
-      "started_at": "2026-08-01T15:23:22Z"
     }
   ]
 }
