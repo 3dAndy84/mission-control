@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "configure-daily-elitedesk-ram-and-nvme-deal-watche",
-      "title": "Configure daily EliteDesk RAM and NVMe deal watcher",
-      "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "ops",
-      "created": "2026-08-01T13:42:27Z",
-      "updated": "2026-08-01T13:43:24Z",
-      "started_at": "2026-08-01T13:42:27Z",
-      "completed_at": "2026-08-01T13:43:24Z",
-      "proof": "Verified enabled cron job 042e713c-0743-4805-aab3-36353bf9bc62; daily 09:00 America/Puerto_Rico; Telegram delivery to group -1003709913328 topic 1; next run recorded."
     }
   ]
 }
