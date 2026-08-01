@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "create-integrated-mimo-python-and-cisco-networking",
+      "title": "Create integrated Mimo Python and Cisco networking curriculum",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "personal-learning",
+      "created": "2026-08-01T15:53:59Z",
+      "updated": "2026-08-01T15:53:59Z",
+      "started_at": "2026-08-01T15:53:59Z"
     }
   ]
 }
