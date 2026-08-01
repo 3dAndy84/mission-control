@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "daily-trading-bot-status-update-2026-08-01-12-00-u",
-      "title": "Daily Trading Bot status update — 2026-08-01 12:00 UTC",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-01T12:00:24Z",
-      "updated": "2026-08-01T12:00:24Z",
-      "started_at": "2026-08-01T12:00:24Z"
     }
   ]
 }
