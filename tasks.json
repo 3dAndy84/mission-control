@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "daily-trading-bot-status-update-2026-08-02",
-      "title": "Daily Trading Bot status update 2026-08-02",
+      "id": "diagnose-missing-task-updates-and-recover-interrup",
+      "title": "Diagnose missing task updates and recover interrupted cron fix",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-02T12:24:28Z",
-      "updated": "2026-08-02T12:24:28Z",
-      "started_at": "2026-08-02T12:24:28Z"
-    },
-    {
-      "id": "inspect-live-trading-bot-runtime-and-telemetry-for",
-      "title": "Inspect live Trading Bot runtime and telemetry for daily status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-02T12:24:52Z",
-      "updated": "2026-08-02T12:24:52Z",
-      "started_at": "2026-08-02T12:24:52Z"
+      "priority": "high",
+      "agent": "Max",
+      "project": "infra",
+      "created": "2026-08-02T14:03:39Z",
+      "updated": "2026-08-02T14:03:39Z",
+      "started_at": "2026-08-02T14:03:39Z"
     }
   ]
 }
