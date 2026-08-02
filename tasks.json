@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "diagnose-missing-task-updates-and-recover-interrup",
-      "title": "Diagnose missing task updates and recover interrupted cron fix",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "infra",
-      "created": "2026-08-02T14:03:39Z",
-      "updated": "2026-08-02T14:03:39Z",
-      "started_at": "2026-08-02T14:03:39Z"
     }
   ]
 }
