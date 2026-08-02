@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "produce-daily-trading-bot-status-update-from-live-",
-      "title": "Produce daily Trading Bot status update from live state",
+      "id": "daily-trading-bot-status-update-2026-08-02",
+      "title": "Daily Trading Bot status update 2026-08-02",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
+      "priority": "medium",
       "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-02T12:14:38Z",
-      "updated": "2026-08-02T12:14:38Z",
-      "started_at": "2026-08-02T12:14:38Z"
+      "project": "general",
+      "created": "2026-08-02T12:24:28Z",
+      "updated": "2026-08-02T12:24:28Z",
+      "started_at": "2026-08-02T12:24:28Z"
     }
   ]
 }
