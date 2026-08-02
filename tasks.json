@@ -147,6 +147,18 @@
       "created": "2026-08-02T12:24:28Z",
       "updated": "2026-08-02T12:24:28Z",
       "started_at": "2026-08-02T12:24:28Z"
+    },
+    {
+      "id": "inspect-live-trading-bot-runtime-and-telemetry-for",
+      "title": "Inspect live Trading Bot runtime and telemetry for daily status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-02T12:24:52Z",
+      "updated": "2026-08-02T12:24:52Z",
+      "started_at": "2026-08-02T12:24:52Z"
     }
   ]
 }
