@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "audit-capital-com-trading-bot-code-runtime-logs-an",
+      "title": "Audit Capital.com trading bot code, runtime logs, and trade ledger; rank required fixes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "trading-bot",
+      "created": "2026-08-03T22:31:15Z",
+      "updated": "2026-08-03T22:31:15Z",
+      "started_at": "2026-08-03T22:31:15Z"
     }
   ]
 }
