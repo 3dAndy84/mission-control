@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-trading-bot-health-reconciliation-event-schema",
-      "title": "Fix trading bot health, reconciliation, event schema, and log retention",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-command-center",
-      "created": "2026-08-03T22:46:34Z",
-      "updated": "2026-08-03T22:46:34Z",
-      "started_at": "2026-08-03T22:46:34Z"
     }
   ]
 }
