@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "redesign-trading-bot-strategy-and-implement-shadow",
+      "title": "Redesign trading bot strategy and implement shadow/backtest validation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-bot",
+      "created": "2026-08-06T23:24:55Z",
+      "updated": "2026-08-06T23:24:55Z",
+      "started_at": "2026-08-06T23:24:55Z"
     }
   ]
 }
