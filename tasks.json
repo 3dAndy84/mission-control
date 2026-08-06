@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "analyze-trading-bot-losses-and-derive-evidence-bas",
-      "title": "Analyze trading-bot losses and derive evidence-based strategy changes",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-06T20:11:27Z",
-      "updated": "2026-08-06T20:11:27Z",
-      "started_at": "2026-08-06T20:11:27Z"
     }
   ]
 }
