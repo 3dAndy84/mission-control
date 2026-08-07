@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "verify-whether-trading-bot-is-currently-running",
-      "title": "Verify whether trading bot is currently running",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-07T21:00:36Z",
-      "updated": "2026-08-07T21:00:36Z",
-      "started_at": "2026-08-07T21:00:36Z"
     }
   ]
 }
