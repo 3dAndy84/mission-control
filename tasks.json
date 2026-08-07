@@ -147,6 +147,18 @@
       "created": "2026-08-07T23:17:29Z",
       "updated": "2026-08-07T23:17:29Z",
       "started_at": "2026-08-07T23:17:29Z"
+    },
+    {
+      "id": "deploy-hardened-trading-bot-build-to-demo-containe",
+      "title": "Deploy hardened trading-bot build to demo container",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-07T23:17:50Z",
+      "updated": "2026-08-07T23:17:50Z",
+      "started_at": "2026-08-07T23:17:50Z"
     }
   ]
 }
