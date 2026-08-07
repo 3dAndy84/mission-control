@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "deploy-reconciliation-fix-commit-3cb4a354-to-capit",
+      "title": "Deploy reconciliation fix commit 3cb4a354 to capital-demo-bot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "trading-bot",
+      "created": "2026-08-07T23:27:04Z",
+      "updated": "2026-08-07T23:27:04Z",
+      "started_at": "2026-08-07T23:27:04Z"
     }
   ]
 }
