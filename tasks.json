@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "redesign-trading-bot-strategy-and-implement-shadow",
-      "title": "Redesign trading bot strategy and implement shadow/backtest validation",
+      "id": "daily-trading-bot-status-update-2026-08-07-12-00-u",
+      "title": "Daily Trading Bot status update 2026-08-07 12:00 UTC",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-08-06T23:24:55Z",
-      "updated": "2026-08-06T23:24:55Z",
-      "started_at": "2026-08-06T23:24:55Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-07T12:00:17Z",
+      "updated": "2026-08-07T12:00:17Z",
+      "started_at": "2026-08-07T12:00:17Z"
     }
   ]
 }
