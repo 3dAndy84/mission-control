@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-trading-bot-reconciliation-position-limit-enfo",
-      "title": "Fix trading bot reconciliation, position-limit enforcement, and shadow observation gate",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-07T13:00:54Z",
-      "updated": "2026-08-07T13:00:54Z",
-      "started_at": "2026-08-07T13:00:54Z"
-    },
-    {
-      "id": "fix-trading-bot-reconciliation-position-limit-and-",
-      "title": "Fix trading bot reconciliation, position limit, and live-capital observation gate",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-08-07T13:01:37Z",
-      "updated": "2026-08-07T13:01:37Z",
-      "started_at": "2026-08-07T13:01:37Z"
     }
   ]
 }
