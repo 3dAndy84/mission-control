@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-demo-trading-bot-order-unreconciled-gate-deplo",
+      "title": "Fix demo trading bot order-unreconciled gate, deploy, and verify new-entry eligibility",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-07T23:21:16Z",
+      "updated": "2026-08-07T23:21:16Z",
+      "started_at": "2026-08-07T23:21:16Z"
     }
   ]
 }
