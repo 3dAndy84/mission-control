@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-trading-bot-strategy-exits-and-minimum-size-ri",
-      "title": "Fix trading bot strategy exits and minimum-size risk-budget blocking",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-08T19:26:11Z",
-      "updated": "2026-08-08T19:26:11Z",
-      "started_at": "2026-08-08T19:26:11Z"
     }
   ]
 }
