@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "restore-demo-trading-throughput-resolve-broker-led",
+      "title": "Restore demo trading throughput, resolve broker-ledger audit, and enumerate remaining blockers",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-08T16:26:10Z",
+      "updated": "2026-08-08T16:26:10Z",
+      "started_at": "2026-08-08T16:26:10Z"
     }
   ]
 }
