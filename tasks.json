@@ -142,11 +142,11 @@
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "patch",
-      "project": "trading-command-center",
-      "created": "2026-08-08T18:47:56Z",
-      "updated": "2026-08-08T18:47:56Z",
-      "started_at": "2026-08-08T18:47:56Z"
+      "agent": "max",
+      "project": "trading-bot",
+      "created": "2026-08-08T19:26:11Z",
+      "updated": "2026-08-08T19:26:11Z",
+      "started_at": "2026-08-08T19:26:11Z"
     }
   ]
 }
