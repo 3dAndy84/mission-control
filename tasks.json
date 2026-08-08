@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "capital-demo-throughput-repair",
-      "title": "Repair Capital demo bot trade throughput, reconcile stale positions, add prevention and blocker audit",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "patch",
-      "project": "trading-command-center",
-      "created": "2026-08-08T16:29:05Z",
-      "updated": "2026-08-08T16:29:05Z",
-      "started_at": "2026-08-08T16:29:05Z"
-    },
-    {
-      "id": "repair-capital-demo-bot-stale-position-reconciliat",
-      "title": "Repair Capital demo bot stale position reconciliation and throughput",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-08T16:29:43Z",
-      "updated": "2026-08-08T16:29:43Z",
-      "started_at": "2026-08-08T16:29:43Z"
     }
   ]
 }
