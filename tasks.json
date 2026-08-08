@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "restore-demo-trading-throughput-resolve-broker-led",
-      "title": "Restore demo trading throughput, resolve broker-ledger audit, and enumerate remaining blockers",
+      "id": "capital-demo-throughput-repair",
+      "title": "Repair Capital demo bot trade throughput, reconcile stale positions, add prevention and blocker audit",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-08T16:26:10Z",
-      "updated": "2026-08-08T16:26:10Z",
-      "started_at": "2026-08-08T16:26:10Z"
+      "agent": "patch",
+      "project": "trading-command-center",
+      "created": "2026-08-08T16:29:05Z",
+      "updated": "2026-08-08T16:29:05Z",
+      "started_at": "2026-08-08T16:29:05Z"
     }
   ]
 }
