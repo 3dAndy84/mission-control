@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "daily-trading-bot-status-update-2026-08-08-12-00-u",
-      "title": "Daily Trading Bot status update 2026-08-08 12:00 UTC",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-08T12:00:16Z",
-      "updated": "2026-08-08T12:00:16Z",
-      "started_at": "2026-08-08T12:00:16Z"
-    },
-    {
-      "id": "inspect-trading-bot-runtime-and-telemetry-for-dail",
-      "title": "Inspect Trading Bot runtime and telemetry for daily status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-08T12:00:46Z",
-      "updated": "2026-08-08T12:00:46Z",
-      "started_at": "2026-08-08T12:00:46Z"
     }
   ]
 }
