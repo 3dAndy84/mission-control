@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-csv-report-ship-20260809",
+      "title": "Ship approved Case Screening CSV report",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening-app",
+      "created": "2026-08-09T23:26:19Z",
+      "updated": "2026-08-09T23:26:19Z",
+      "started_at": "2026-08-09T23:26:19Z"
     }
   ]
 }
