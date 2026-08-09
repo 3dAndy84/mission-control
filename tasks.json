@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "verify-whether-trading-bot-exit-and-minimum-size-f",
+      "title": "Verify whether trading bot exit and minimum-size fixes were deployed",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-09T00:50:06Z",
+      "updated": "2026-08-09T00:50:06Z",
+      "started_at": "2026-08-09T00:50:06Z"
     }
   ]
 }
