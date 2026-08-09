@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-csv-report-v1",
-      "title": "Harden and independently verify Case Screening CSV report",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "case-screening",
-      "created": "2026-08-09T22:33:24Z",
-      "updated": "2026-08-09T22:33:24Z",
-      "started_at": "2026-08-09T22:33:24Z"
     }
   ]
 }
