@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "verify-trading-bot-exit-and-minimum-size-fixes",
-      "title": "Verify trading bot exit and minimum-size fixes",
+      "id": "check-today-s-trading-bot-closed-trades-and-realiz",
+      "title": "Check today's trading-bot closed trades and realized P&L",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-09T00:50:28Z",
-      "updated": "2026-08-09T00:50:28Z",
-      "started_at": "2026-08-09T00:50:28Z"
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-09T00:53:31Z",
+      "updated": "2026-08-09T00:53:31Z",
+      "started_at": "2026-08-09T00:53:31Z"
     }
   ]
 }
