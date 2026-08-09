@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-csv-report-v1",
-      "title": "Implement Case Screening dossier CSV export",
+      "id": "case-screening-csv-independent-review-20260809",
+      "title": "Independent read-only review of Case Screening CSV report diff",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "codex",
+      "agent": "Codex",
       "project": "case-screening-app",
-      "created": "2026-08-09T21:42:31Z",
-      "updated": "2026-08-09T21:42:31Z",
-      "started_at": "2026-08-09T21:42:31Z"
+      "created": "2026-08-09T22:01:45Z",
+      "updated": "2026-08-09T22:01:45Z",
+      "started_at": "2026-08-09T22:01:45Z"
     }
   ]
 }
