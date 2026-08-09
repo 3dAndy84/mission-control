@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-csv-independent-review-20260809",
-      "title": "Independent read-only review of Case Screening CSV report diff",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-08-09T22:01:45Z",
-      "updated": "2026-08-09T22:01:45Z",
-      "started_at": "2026-08-09T22:01:45Z"
     }
   ]
 }
