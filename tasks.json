@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "case-screening-csv-report-v1",
+      "title": "Implement Case Screening dossier CSV export",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "case-screening-app",
+      "created": "2026-08-09T21:42:31Z",
+      "updated": "2026-08-09T21:42:31Z",
+      "started_at": "2026-08-09T21:42:31Z"
     }
   ]
 }
