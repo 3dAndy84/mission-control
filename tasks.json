@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "diagnose-six-day-gold-and-silver-positions-and-exi",
+      "title": "Diagnose six-day GOLD and SILVER positions and exit safeguards",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-10T23:55:40Z",
+      "updated": "2026-08-10T23:55:40Z",
+      "started_at": "2026-08-10T23:55:40Z"
     }
   ]
 }
