@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "check-trading-bot-open-position-and-controlled-clo",
+      "title": "Check trading bot open-position and controlled-close status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-10T23:16:45Z",
+      "updated": "2026-08-10T23:16:45Z",
+      "started_at": "2026-08-10T23:16:45Z"
     }
   ]
 }
