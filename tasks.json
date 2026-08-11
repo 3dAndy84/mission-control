@@ -147,6 +147,18 @@
       "created": "2026-08-11T12:00:28Z",
       "updated": "2026-08-11T12:00:28Z",
       "started_at": "2026-08-11T12:00:28Z"
+    },
+    {
+      "id": "inspect-trading-bot-runtime-and-telemetry-for-dail",
+      "title": "Inspect Trading Bot runtime and telemetry for daily status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-11T12:00:49Z",
+      "updated": "2026-08-11T12:00:49Z",
+      "started_at": "2026-08-11T12:00:49Z"
     }
   ]
 }
