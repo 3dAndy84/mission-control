@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "isolate-trading-bot-maintenance-so-scoped-metals-c",
-      "title": "Isolate trading-bot maintenance so scoped metals changes cannot trigger unrelated exits",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-11T22:07:49Z",
-      "updated": "2026-08-11T22:07:49Z",
-      "started_at": "2026-08-11T22:07:49Z"
     }
   ]
 }
