@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "close-live-demo-gold-silver-reconcile-state-and-bl",
-      "title": "Close live demo GOLD/SILVER, reconcile state, and block metals entries",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-11T11:06:02Z",
-      "updated": "2026-08-11T11:06:02Z",
-      "started_at": "2026-08-11T11:06:02Z"
     }
   ]
 }
