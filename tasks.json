@@ -147,6 +147,18 @@
       "created": "2026-08-12T19:39:33Z",
       "updated": "2026-08-12T19:39:33Z",
       "started_at": "2026-08-12T19:39:33Z"
+    },
+    {
+      "id": "check-btc-eth-100-trade-gate-live-status",
+      "title": "Check BTC/ETH 100-trade gate live status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-12T19:40:03Z",
+      "updated": "2026-08-12T19:40:03Z",
+      "started_at": "2026-08-12T19:40:03Z"
     }
   ]
 }
