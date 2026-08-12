@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "check-live-trading-bot-100-trade-gate-status-and-r",
+      "title": "Check live trading bot 100-trade gate status and report proof",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-bot",
+      "created": "2026-08-12T19:39:33Z",
+      "updated": "2026-08-12T19:39:33Z",
+      "started_at": "2026-08-12T19:39:33Z"
     }
   ]
 }
