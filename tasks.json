@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "check-live-trading-bot-100-trade-gate-status-and-r",
-      "title": "Check live trading bot 100-trade gate status and report proof",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-12T19:39:33Z",
-      "updated": "2026-08-12T19:39:33Z",
-      "started_at": "2026-08-12T19:39:33Z"
-    },
-    {
-      "id": "check-btc-eth-100-trade-gate-live-status",
-      "title": "Check BTC/ETH 100-trade gate live status",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-12T19:40:03Z",
-      "updated": "2026-08-12T19:40:03Z",
-      "started_at": "2026-08-12T19:40:03Z"
     }
   ]
 }
