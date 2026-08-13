@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-trading-bot-unresolved-order-lock-and-exit-tim",
-      "title": "Fix trading bot unresolved-order lock and exit timestamp timezone handling",
+      "id": "restore-openclaw-native-hook-relay-and-resume-unre",
+      "title": "Restore OpenClaw native hook relay and resume unresolved-order/timezone/readiness fixes",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-08-13T12:29:31Z",
-      "updated": "2026-08-13T12:29:31Z",
-      "started_at": "2026-08-13T12:29:31Z"
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-08-13T13:53:40Z",
+      "updated": "2026-08-13T13:53:40Z",
+      "started_at": "2026-08-13T13:53:40Z"
     }
   ]
 }
