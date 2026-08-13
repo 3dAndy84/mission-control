@@ -142,11 +142,11 @@
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "infrastructure",
-      "created": "2026-08-13T13:53:40Z",
-      "updated": "2026-08-13T13:53:40Z",
-      "started_at": "2026-08-13T13:53:40Z"
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-08-13T14:50:57Z",
+      "updated": "2026-08-13T14:50:57Z",
+      "started_at": "2026-08-13T14:50:57Z"
     }
   ]
 }
