@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "restore-openclaw-native-hook-relay-and-resume-unre",
-      "title": "Restore OpenClaw native hook relay and resume unresolved-order/timezone/readiness fixes",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-13T14:50:57Z",
-      "updated": "2026-08-13T14:50:57Z",
-      "started_at": "2026-08-13T14:50:57Z"
     }
   ]
 }
