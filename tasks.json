@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-trading-bot-unresolved-order-lock-and-exit-tim",
+      "title": "Fix trading bot unresolved-order lock and exit timestamp timezone handling",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-bot",
+      "created": "2026-08-13T12:29:31Z",
+      "updated": "2026-08-13T12:29:31Z",
+      "started_at": "2026-08-13T12:29:31Z"
     }
   ]
 }
