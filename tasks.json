@@ -147,6 +147,18 @@
       "created": "2026-08-14T08:50:14Z",
       "updated": "2026-08-14T08:50:14Z",
       "started_at": "2026-08-14T08:50:14Z"
+    },
+    {
+      "id": "read-only-live-verification-of-trading-command-cen",
+      "title": "Read-only live verification of trading-command-center deployment 3f52dcb",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-14T08:50:41Z",
+      "updated": "2026-08-14T08:50:41Z",
+      "started_at": "2026-08-14T08:50:41Z"
     }
   ]
 }
