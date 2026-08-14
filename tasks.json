@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "configure-trading-bot-expected-starting-cash-at-00",
-      "title": "Configure trading bot expected starting cash at 000 and clear cash-history reconciliation audit",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-14T12:43:40Z",
-      "updated": "2026-08-14T12:43:40Z",
-      "started_at": "2026-08-14T12:43:40Z"
     }
   ]
 }
