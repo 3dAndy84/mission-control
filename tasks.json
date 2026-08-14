@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-vyrobot-io-for-product-credibility-pricing-",
-      "title": "Review vyrobot.io for product, credibility, pricing, and risks",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-14T13:53:26Z",
-      "updated": "2026-08-14T13:53:26Z",
-      "started_at": "2026-08-14T13:53:26Z"
     }
   ]
 }
