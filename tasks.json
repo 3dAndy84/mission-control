@@ -147,6 +147,18 @@
       "created": "2026-08-15T15:30:42Z",
       "updated": "2026-08-15T15:30:42Z",
       "started_at": "2026-08-15T15:30:42Z"
+    },
+    {
+      "id": "build-iltt-sick-leave-trends-analytics-and-n8n-wor",
+      "title": "Build ILTT sick-leave trends analytics and n8n workflow artifacts",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "iltt",
+      "created": "2026-08-15T15:31:33Z",
+      "updated": "2026-08-15T15:31:33Z",
+      "started_at": "2026-08-15T15:31:33Z"
     }
   ]
 }
