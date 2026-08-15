@@ -154,13 +154,15 @@
       "id": "confirm-iltt-fixture-security-scan-fix",
       "title": "Confirm ILTT fixture security scan fix",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "iltt",
       "created": "2026-08-15T16:43:38Z",
-      "updated": "2026-08-15T16:43:38Z",
-      "started_at": "2026-08-15T16:43:38Z"
+      "updated": "2026-08-15T16:43:43Z",
+      "started_at": "2026-08-15T16:43:38Z",
+      "completed_at": "2026-08-15T16:43:43Z",
+      "proof": "Verified tests/iltt-credential-migration.test.js:38 rejects contiguous 40+ hexadecimal credentials using a boolean assertion and static failure message; caller reports full suite 49/49."
     }
   ]
 }
