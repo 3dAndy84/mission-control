@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "build-iltt-sick-leave-trends-dashboard",
+      "title": "Build ILTT sick-leave trends dashboard",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Infra",
+      "project": "ILTT",
+      "created": "2026-08-15T15:30:42Z",
+      "updated": "2026-08-15T15:30:42Z",
+      "started_at": "2026-08-15T15:30:42Z"
     }
   ]
 }
