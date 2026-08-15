@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "tune-ops-ebay-watch-for-the-cheapest-viable-delive",
+      "title": "Tune OPS eBay watch for the cheapest viable delivered prices",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "ops",
+      "project": "ebay-watch",
+      "created": "2026-08-15T02:39:07Z",
+      "updated": "2026-08-15T02:39:07Z",
+      "started_at": "2026-08-15T02:39:07Z"
     }
   ]
 }
