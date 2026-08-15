@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "tune-ops-ebay-watch-for-the-cheapest-viable-delive",
-      "title": "Tune OPS eBay watch for the cheapest viable delivered prices",
+      "id": "daily-trading-bot-status-update-2026-08-15-12-00-u",
+      "title": "Daily Trading Bot status update 2026-08-15 12:00 UTC",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
-      "agent": "ops",
-      "project": "ebay-watch",
-      "created": "2026-08-15T02:39:07Z",
-      "updated": "2026-08-15T02:39:42Z",
-      "started_at": "2026-08-15T02:39:07Z",
-      "completed_at": "2026-08-15T02:39:42Z",
-      "proof": "Cron 042e713c-0743-4805-aab3-36353bf9bc62 verified: prioritizes lowest delivered total, searches auctions/Buy It Now/Best Offer and imperfect titles, and rejects parts-only/untested/incomplete listings."
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-15T12:00:16Z",
+      "updated": "2026-08-15T12:00:16Z",
+      "started_at": "2026-08-15T12:00:16Z"
     }
   ]
 }
