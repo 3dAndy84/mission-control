@@ -135,32 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "diagnose-codex-lock-for-iltt-sick-leave-bot",
-      "title": "Diagnose Codex lock for ILTT sick leave bot",
-      "description": "",
-      "status": "done",
-      "priority": "high",
-      "agent": "ops",
-      "project": "iltt-sick-leave-bot",
-      "created": "2026-08-15T19:22:23Z",
-      "updated": "2026-08-15T19:23:05Z",
-      "started_at": "2026-08-15T19:22:23Z",
-      "completed_at": "2026-08-15T19:23:05Z",
-      "proof": "Verified no live process holds the project watchdog.lock (fuser returned none). Found two concurrent VS Code Codex extension app-server processes: PIDs 232778 and 3948324, under separate extension hosts; duplicate Codex/VS Code sessions are the likely 'open in another app' source."
-    },
-    {
-      "id": "terminate-stale-codex-session-blocking-iltt-bot",
-      "title": "Terminate stale Codex session blocking ILTT bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "ops",
-      "project": "iltt-sick-leave-bot",
-      "created": "2026-08-15T19:24:02Z",
-      "updated": "2026-08-15T19:24:02Z",
-      "started_at": "2026-08-15T19:24:02Z"
     }
   ]
 }
