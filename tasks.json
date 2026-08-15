@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "check-iltt-airtable-manager-collaborator-status-an",
-      "title": "Check ILTT Airtable manager collaborator status and send one read-only invite only if absent",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "ILTT",
-      "created": "2026-08-15T20:26:17Z",
-      "updated": "2026-08-15T20:26:17Z",
-      "started_at": "2026-08-15T20:26:17Z"
     }
   ]
 }
