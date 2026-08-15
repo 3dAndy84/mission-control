@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "deploy-iltt-trends-production",
-      "title": "Deploy ILTT sick-leave trends backend, schema, credentials, backfill, analytics",
+      "id": "review-iltt-airtable-typecast-fix",
+      "title": "Review ILTT Airtable typecast fix",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Infra",
-      "project": "ILTT",
-      "created": "2026-08-15T16:46:14Z",
-      "updated": "2026-08-15T16:46:14Z",
-      "started_at": "2026-08-15T16:46:14Z"
+      "agent": "Codex",
+      "project": "iltt",
+      "created": "2026-08-15T17:02:37Z",
+      "updated": "2026-08-15T17:02:37Z",
+      "started_at": "2026-08-15T17:02:37Z"
     }
   ]
 }
