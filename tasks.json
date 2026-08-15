@@ -140,13 +140,15 @@
       "id": "review-iltt-airtable-typecast-fix",
       "title": "Review ILTT Airtable typecast fix",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "iltt",
       "created": "2026-08-15T17:02:37Z",
-      "updated": "2026-08-15T17:02:37Z",
-      "started_at": "2026-08-15T17:02:37Z"
+      "updated": "2026-08-15T17:02:57Z",
+      "started_at": "2026-08-15T17:02:37Z",
+      "completed_at": "2026-08-15T17:02:57Z",
+      "proof": "Verified build and generated artifacts: typecast=true only on four dynamic select-label create/update Airtable nodes; two string-only guarded backfill updates remain false. Pinned n8n 2.32.5 Airtable v2 create/update source confirms typecast enables skipValidation and sends body.typecast. Regression test enumerates exact four nodes; caller reports 50/50."
     }
   ]
 }
