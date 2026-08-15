@@ -140,13 +140,15 @@
       "id": "review-sanitized-iltt-migration-fixture",
       "title": "Review sanitized ILTT migration fixture",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "iltt",
       "created": "2026-08-15T16:42:10Z",
-      "updated": "2026-08-15T16:42:10Z",
-      "started_at": "2026-08-15T16:42:10Z"
+      "updated": "2026-08-15T16:42:44Z",
+      "started_at": "2026-08-15T16:42:10Z",
+      "completed_at": "2026-08-15T16:42:44Z",
+      "proof": "Reviewed only sanitized legacy fixture and first credential-migration test. Parsed 1 workflow/47 nodes; all 9 Airtable assignments, 6 Evolution assignments, code/native apikey headers use explicit placeholders; independent non-printing scan found 0 PAT-like and 0 long-hex values after placeholder removal; focused test passed. One test-regex coverage gap found at line 38."
     }
   ]
 }
