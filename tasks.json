@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-iltt-security-migration-implementation",
-      "title": "Review ILTT security migration implementation",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "iltt",
-      "created": "2026-08-15T16:18:48Z",
-      "updated": "2026-08-15T16:18:48Z",
-      "started_at": "2026-08-15T16:18:48Z"
     }
   ]
 }
