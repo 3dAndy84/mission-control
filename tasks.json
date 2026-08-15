@@ -140,13 +140,15 @@
       "id": "review-iltt-explicit-airtable-option-schemas",
       "title": "Review ILTT explicit Airtable option schemas",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "iltt",
       "created": "2026-08-15T17:04:38Z",
-      "updated": "2026-08-15T17:04:38Z",
-      "started_at": "2026-08-15T17:04:38Z"
+      "updated": "2026-08-15T17:05:05Z",
+      "started_at": "2026-08-15T17:04:38Z",
+      "completed_at": "2026-08-15T17:05:05Z",
+      "proof": "Verified explicit {name,value} resourceMapper option arrays in builder and generated workflows: Trend Signal Type/Level/Active-Resolved; Operations Active-Recovered and Full Day-Partial Day; all four remain typecast=false; backfill remains string-only/typecast=false. n8n 2.32.5 create path validates columns.value when typecast=false. Regression test checks exact node/choice sets; caller reports 50/50."
     }
   ]
 }
