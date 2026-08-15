@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "diagnose-codex-lock-for-iltt-sick-leave-bot",
+      "title": "Diagnose Codex lock for ILTT sick leave bot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "iltt-sick-leave-bot",
+      "created": "2026-08-15T19:22:23Z",
+      "updated": "2026-08-15T19:22:23Z",
+      "started_at": "2026-08-15T19:22:23Z"
     }
   ]
 }
