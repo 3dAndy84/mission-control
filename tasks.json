@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "provide-verified-debian-docker-engine-installation",
+      "title": "Provide verified Debian Docker Engine installation guide",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "homelab",
+      "created": "2026-08-16T22:05:03Z",
+      "updated": "2026-08-16T22:05:03Z",
+      "started_at": "2026-08-16T22:05:03Z"
     }
   ]
 }
