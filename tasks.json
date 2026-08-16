@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "recommend-homelab-stack-from-andy-s-current-apps-a",
+      "title": "Recommend homelab stack from Andy's current apps and shared ChatGPT plan",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "homelab",
+      "created": "2026-08-16T11:40:45Z",
+      "updated": "2026-08-16T11:40:45Z",
+      "started_at": "2026-08-16T11:40:45Z"
     }
   ]
 }
