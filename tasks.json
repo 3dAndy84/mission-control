@@ -140,13 +140,15 @@
       "id": "provide-verified-debian-docker-engine-installation",
       "title": "Provide verified Debian Docker Engine installation guide",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "homelab",
       "created": "2026-08-16T22:05:03Z",
-      "updated": "2026-08-16T22:05:03Z",
-      "started_at": "2026-08-16T22:05:03Z"
+      "updated": "2026-08-16T22:05:15Z",
+      "started_at": "2026-08-16T22:05:03Z",
+      "completed_at": "2026-08-16T22:05:15Z",
+      "proof": "Guide prepared from Docker's official Debian apt-repository procedure; includes hello-world and Compose verification commands: https://docs.docker.com/engine/install/debian/"
     }
   ]
 }
