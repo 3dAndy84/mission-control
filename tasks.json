@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "register-august-18-recovery-and-send-approved-what",
-      "title": "Register August 18 recovery and send approved WhatsApp confirmation",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "iltt-sick-leave",
-      "created": "2026-08-19T21:39:41Z",
-      "updated": "2026-08-19T21:39:56Z",
-      "started_at": "2026-08-19T21:39:41Z"
     }
   ]
 }
