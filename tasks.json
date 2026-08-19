@@ -140,13 +140,15 @@
       "id": "review-iltt-airtable-date-only-typecast-diff",
       "title": "Review ILTT Airtable date-only typecast diff",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Codex",
       "project": "iltt",
       "created": "2026-08-19T14:34:14Z",
-      "updated": "2026-08-19T14:34:14Z",
-      "started_at": "2026-08-19T14:34:14Z"
+      "updated": "2026-08-19T14:34:55Z",
+      "started_at": "2026-08-19T14:34:14Z",
+      "completed_at": "2026-08-19T14:34:55Z",
+      "proof": "Reviewed scoped diff in automatexm/n8n/iltt-trends/{build-workflow.js,iltt-sick-leave-operations.workflow.json} and tests/iltt-trends-workflow.test.js; node --test tests/iltt-trends-workflow.test.js passed 13/13; no must-fix or should-fix findings"
     }
   ]
 }
