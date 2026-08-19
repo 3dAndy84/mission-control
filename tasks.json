@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "increase-capital-com-demo-bot-trade-throughput-tow",
-      "title": "Increase Capital.com demo bot trade throughput toward 100 closed trades",
+      "id": "design-correct-homelab-service-placement-and-rollo",
+      "title": "Design correct homelab service placement and rollout plan",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-18T14:58:24Z",
-      "updated": "2026-08-18T14:58:24Z",
-      "started_at": "2026-08-18T14:58:24Z"
+      "agent": "Max",
+      "project": "homelab",
+      "created": "2026-08-19T00:29:46Z",
+      "updated": "2026-08-19T00:29:46Z",
+      "started_at": "2026-08-19T00:29:46Z"
     }
   ]
 }
