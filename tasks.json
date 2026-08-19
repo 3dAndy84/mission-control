@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "codex-review-gate-iltt-airtable-date-only-hotfix",
-      "title": "Codex review gate: ILTT Airtable date-only hotfix",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "automatexm",
-      "created": "2026-08-19T14:36:29Z",
-      "updated": "2026-08-19T14:36:29Z",
-      "started_at": "2026-08-19T14:36:29Z"
     }
   ]
 }
