@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "design-correct-homelab-service-placement-and-rollo",
-      "title": "Design correct homelab service placement and rollout plan",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "homelab",
-      "created": "2026-08-19T00:29:46Z",
-      "updated": "2026-08-19T00:29:46Z",
-      "started_at": "2026-08-19T00:29:46Z"
     }
   ]
 }
