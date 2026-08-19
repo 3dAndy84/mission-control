@@ -138,15 +138,15 @@
     },
     {
       "id": "apply-minimal-disruption-production-fix-for-iltt-a",
-      "title": "Apply minimal-disruption production fix for ILTT Airtable date writes",
+      "title": "Apply minimal-disruption production fix for ILTT Airtable date-only writes",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "iltt-sick-leave",
-      "created": "2026-08-19T14:31:57Z",
-      "updated": "2026-08-19T14:31:57Z",
-      "started_at": "2026-08-19T14:31:57Z"
+      "agent": "Patch",
+      "project": "iltt",
+      "created": "2026-08-19T14:32:18Z",
+      "updated": "2026-08-19T14:32:18Z",
+      "started_at": "2026-08-19T14:32:18Z"
     }
   ]
 }
