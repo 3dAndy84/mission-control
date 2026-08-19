@@ -142,11 +142,11 @@
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "iltt-sick-leave",
-      "created": "2026-08-19T12:24:03Z",
-      "updated": "2026-08-19T12:24:03Z",
-      "started_at": "2026-08-19T12:24:03Z"
+      "agent": "infra",
+      "project": "iltt",
+      "created": "2026-08-19T12:24:20Z",
+      "updated": "2026-08-19T12:24:20Z",
+      "started_at": "2026-08-19T12:24:20Z"
     }
   ]
 }
