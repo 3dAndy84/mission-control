@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "diagnose-codex-stale-session-ownership-for-fix-ilt",
+      "title": "Diagnose Codex stale session ownership for fix iltt sick leave report",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-08-19T14:20:32Z",
+      "updated": "2026-08-19T14:20:32Z",
+      "started_at": "2026-08-19T14:20:32Z"
     }
   ]
 }
