@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "apply-minimal-disruption-production-fix-for-iltt-a",
-      "title": "Apply minimal-disruption production fix for ILTT Airtable date-only writes",
+      "id": "review-iltt-airtable-date-only-typecast-diff",
+      "title": "Review ILTT Airtable date-only typecast diff",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
+      "priority": "medium",
+      "agent": "Codex",
       "project": "iltt",
-      "created": "2026-08-19T14:32:18Z",
-      "updated": "2026-08-19T14:32:19Z",
-      "started_at": "2026-08-19T14:32:18Z"
+      "created": "2026-08-19T14:34:14Z",
+      "updated": "2026-08-19T14:34:14Z",
+      "started_at": "2026-08-19T14:34:14Z"
     }
   ]
 }
