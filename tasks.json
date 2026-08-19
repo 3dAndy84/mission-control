@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "diagnose-iltt-sick-leave-whatsapp-bot-not-respondi",
+      "title": "Diagnose ILTT sick leave WhatsApp bot not responding",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "iltt-sick-leave",
+      "created": "2026-08-19T12:24:03Z",
+      "updated": "2026-08-19T12:24:03Z",
+      "started_at": "2026-08-19T12:24:03Z"
     }
   ]
 }
