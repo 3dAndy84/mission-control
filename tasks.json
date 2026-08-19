@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "apply-minimal-disruption-production-fix-for-iltt-a",
+      "title": "Apply minimal-disruption production fix for ILTT Airtable date writes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "iltt-sick-leave",
+      "created": "2026-08-19T14:49:33Z",
+      "updated": "2026-08-19T14:49:33Z",
+      "started_at": "2026-08-19T14:49:33Z"
     }
   ]
 }
