@@ -140,13 +140,15 @@
       "id": "apply-minimal-disruption-production-fix-for-iltt-a",
       "title": "Apply minimal-disruption production fix for ILTT Airtable date writes",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "iltt-sick-leave",
       "created": "2026-08-19T14:49:33Z",
-      "updated": "2026-08-19T14:49:33Z",
-      "started_at": "2026-08-19T14:49:33Z"
+      "updated": "2026-08-19T14:49:38Z",
+      "started_at": "2026-08-19T14:49:33Z",
+      "completed_at": "2026-08-19T14:49:38Z",
+      "proof": "Production shared ops version 6cede3fa-9f69-4d36-b8fb-45992de39b43; source commit 705e99d; 51/51 tests; 13 post-publish successes/0 errors; proof /tmp/iltt-hotfix-20260819T143219Z"
     }
   ]
 }
