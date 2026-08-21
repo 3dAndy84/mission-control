@@ -147,6 +147,18 @@
       "created": "2026-08-21T12:40:12Z",
       "updated": "2026-08-21T12:40:12Z",
       "started_at": "2026-08-21T12:40:12Z"
+    },
+    {
+      "id": "audit-trading-bot-cadence-and-observation-gate",
+      "title": "Audit trading bot cadence and observation gate",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-21T12:40:36Z",
+      "updated": "2026-08-21T12:40:36Z",
+      "started_at": "2026-08-21T12:40:36Z"
     }
   ]
 }
