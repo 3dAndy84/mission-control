@@ -159,6 +159,18 @@
       "created": "2026-08-21T13:05:52Z",
       "updated": "2026-08-21T13:05:52Z",
       "started_at": "2026-08-21T13:05:52Z"
+    },
+    {
+      "id": "design-rapid-validation-lane-for-trading-command-c",
+      "title": "Design rapid validation lane for trading-command-center",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-21T13:05:57Z",
+      "updated": "2026-08-21T13:05:57Z",
+      "started_at": "2026-08-21T13:05:57Z"
     }
   ]
 }
