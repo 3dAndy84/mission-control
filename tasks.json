@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "implement-rapid-trading-strategy-validation-lane-w",
-      "title": "Implement rapid trading strategy validation lane with deterministic walk-forward simulator",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-08-21T13:11:36Z",
-      "updated": "2026-08-21T13:11:36Z",
-      "started_at": "2026-08-21T13:11:36Z"
     }
   ]
 }
