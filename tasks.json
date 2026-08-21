@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "freeze-capital-com-demo-15m-30m-bars-for-five-epic",
+      "title": "Freeze Capital.com DEMO 15m/30m bars for five epics and run untouched walk-forward OOS validation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-21T13:31:15Z",
+      "updated": "2026-08-21T13:31:15Z",
+      "started_at": "2026-08-21T13:31:15Z"
     }
   ]
 }
