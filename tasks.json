@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "research-replacement-trading-strategies-and-fresh-",
-      "title": "Research replacement trading strategies and fresh nested walk-forward protocol",
+      "id": "audit-vps-apps-for-homelab-migration",
+      "title": "Audit VPS apps for homelab migration",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-21T13:50:06Z",
-      "updated": "2026-08-21T13:50:06Z",
-      "started_at": "2026-08-21T13:50:06Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-21T14:09:36Z",
+      "updated": "2026-08-21T14:09:36Z",
+      "started_at": "2026-08-21T14:09:36Z"
     }
   ]
 }
