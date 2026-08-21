@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "freeze-capital-com-demo-15m-30m-bars-for-five-epic",
-      "title": "Freeze Capital.com DEMO 15m/30m bars for five epics and run untouched walk-forward OOS validation",
+      "id": "harden-rapid-walk-forward-boundary-and-numeric-int",
+      "title": "Harden rapid walk-forward boundary and numeric integrity",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Codex",
+      "agent": "codex",
       "project": "trading-command-center",
-      "created": "2026-08-21T13:31:15Z",
-      "updated": "2026-08-21T13:31:15Z",
-      "started_at": "2026-08-21T13:31:15Z"
+      "created": "2026-08-21T13:32:49Z",
+      "updated": "2026-08-21T13:32:49Z",
+      "started_at": "2026-08-21T13:32:49Z"
     }
   ]
 }
