@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "research-replacement-trading-strategies-with-untou",
-      "title": "Research replacement trading strategies with untouched OOS validation",
+      "id": "research-replacement-trading-strategies-and-fresh-",
+      "title": "Research replacement trading strategies and fresh nested walk-forward protocol",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-21T13:47:41Z",
-      "updated": "2026-08-21T13:47:41Z",
-      "started_at": "2026-08-21T13:47:41Z"
-    },
-    {
-      "id": "design-replacement-trading-strategies-and-fresh-ne",
-      "title": "Design replacement trading strategies and fresh nested walk-forward protocol",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-21T13:48:05Z",
-      "updated": "2026-08-21T13:48:05Z",
-      "started_at": "2026-08-21T13:48:05Z"
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-21T13:50:06Z",
+      "updated": "2026-08-21T13:50:06Z",
+      "started_at": "2026-08-21T13:50:06Z"
     }
   ]
 }
