@@ -147,6 +147,18 @@
       "created": "2026-08-21T13:47:41Z",
       "updated": "2026-08-21T13:47:41Z",
       "started_at": "2026-08-21T13:47:41Z"
+    },
+    {
+      "id": "design-replacement-trading-strategies-and-fresh-ne",
+      "title": "Design replacement trading strategies and fresh nested walk-forward protocol",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-21T13:48:05Z",
+      "updated": "2026-08-21T13:48:05Z",
+      "started_at": "2026-08-21T13:48:05Z"
     }
   ]
 }
