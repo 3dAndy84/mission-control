@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "harden-rapid-walk-forward-boundary-and-numeric-int",
-      "title": "Harden rapid walk-forward boundary and numeric integrity",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-08-21T13:32:49Z",
-      "updated": "2026-08-21T13:32:49Z",
-      "started_at": "2026-08-21T13:32:49Z"
     }
   ]
 }
