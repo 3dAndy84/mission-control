@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "audit-trading-bot-observation-cadence-and-produce-",
-      "title": "Audit trading bot observation cadence and produce acceleration decision",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-21T12:40:12Z",
-      "updated": "2026-08-21T12:40:12Z",
-      "started_at": "2026-08-21T12:40:12Z"
-    },
-    {
-      "id": "audit-trading-bot-cadence-and-observation-gate",
-      "title": "Audit trading bot cadence and observation gate",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-21T12:40:36Z",
-      "updated": "2026-08-21T12:40:36Z",
-      "started_at": "2026-08-21T12:40:36Z"
     }
   ]
 }
