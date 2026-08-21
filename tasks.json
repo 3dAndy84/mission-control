@@ -135,42 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "close-failed-demo-positions-and-implement-rapid-st",
-      "title": "Close failed demo positions and implement rapid strategy validation plan",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-21T13:04:48Z",
-      "updated": "2026-08-21T13:04:48Z",
-      "started_at": "2026-08-21T13:04:48Z"
-    },
-    {
-      "id": "close-btcusd-and-ethusd-capital-com-demo-positions",
-      "title": "Close BTCUSD and ETHUSD Capital.com demo positions; verify zero exposure and reconciliation",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-21T13:05:52Z",
-      "updated": "2026-08-21T13:05:52Z",
-      "started_at": "2026-08-21T13:05:52Z"
-    },
-    {
-      "id": "design-rapid-validation-lane-for-trading-command-c",
-      "title": "Design rapid validation lane for trading-command-center",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-21T13:05:57Z",
-      "updated": "2026-08-21T13:05:57Z",
-      "started_at": "2026-08-21T13:05:57Z"
     }
   ]
 }
