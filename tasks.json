@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "close-failed-demo-positions-and-implement-rapid-st",
+      "title": "Close failed demo positions and implement rapid strategy validation plan",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-21T13:04:48Z",
+      "updated": "2026-08-21T13:04:48Z",
+      "started_at": "2026-08-21T13:04:48Z"
     }
   ]
 }
