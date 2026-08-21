@@ -147,6 +147,18 @@
       "created": "2026-08-21T13:04:48Z",
       "updated": "2026-08-21T13:04:48Z",
       "started_at": "2026-08-21T13:04:48Z"
+    },
+    {
+      "id": "close-btcusd-and-ethusd-capital-com-demo-positions",
+      "title": "Close BTCUSD and ETHUSD Capital.com demo positions; verify zero exposure and reconciliation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-21T13:05:52Z",
+      "updated": "2026-08-21T13:05:52Z",
+      "started_at": "2026-08-21T13:05:52Z"
     }
   ]
 }
