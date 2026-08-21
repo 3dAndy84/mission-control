@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "research-replacement-trading-strategies-with-untou",
+      "title": "Research replacement trading strategies with untouched OOS validation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-21T13:47:41Z",
+      "updated": "2026-08-21T13:47:41Z",
+      "started_at": "2026-08-21T13:47:41Z"
     }
   ]
 }
