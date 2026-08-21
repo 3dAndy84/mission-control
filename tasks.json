@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "audit-vps-apps-for-homelab-migration",
-      "title": "Audit VPS apps for homelab migration",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-21T14:09:36Z",
-      "updated": "2026-08-21T14:09:36Z",
-      "started_at": "2026-08-21T14:09:36Z"
     }
   ]
 }
