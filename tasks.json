@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "audit-trading-bot-observation-cadence-and-produce-",
+      "title": "Audit trading bot observation cadence and produce acceleration decision",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-21T12:40:12Z",
+      "updated": "2026-08-21T12:40:12Z",
+      "started_at": "2026-08-21T12:40:12Z"
     }
   ]
 }
