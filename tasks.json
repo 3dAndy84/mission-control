@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "run-reviewed-walk-forward-oos-validation-on-frozen",
-      "title": "Run reviewed walk-forward OOS validation on frozen Capital 15m and 30m datasets",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-21T13:39:07Z",
-      "updated": "2026-08-21T13:39:07Z",
-      "started_at": "2026-08-21T13:39:07Z"
     }
   ]
 }
