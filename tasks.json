@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "resume-reconciled-capital-crypto-demo-bot",
-      "title": "Resume reconciled Capital crypto demo bot",
+      "id": "restart-capital-demo-bot-after-reconciliation-chec",
+      "title": "Restart Capital demo bot after reconciliation checks",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Infra",
-      "project": "trading-bot",
-      "created": "2026-08-22T12:51:45Z",
-      "updated": "2026-08-22T12:51:45Z",
-      "started_at": "2026-08-22T12:51:45Z"
-    },
-    {
-      "id": "build-separate-alpaca-stock-paper-testing-lane",
-      "title": "Build separate Alpaca stock paper-testing lane",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-bot",
-      "created": "2026-08-22T12:51:47Z",
-      "updated": "2026-08-22T12:51:47Z",
-      "started_at": "2026-08-22T12:51:47Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-22T12:52:20Z",
+      "updated": "2026-08-22T12:52:20Z",
+      "started_at": "2026-08-22T12:52:20Z"
     }
   ]
 }
