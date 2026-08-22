@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "restart-capital-demo-bot-after-reconciliation-chec",
-      "title": "Restart Capital demo bot after reconciliation checks",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-22T12:52:20Z",
-      "updated": "2026-08-22T12:52:20Z",
-      "started_at": "2026-08-22T12:52:20Z"
-    },
-    {
-      "id": "build-isolated-alpaca-stock-paper-testing-lane",
-      "title": "Build isolated Alpaca stock paper-testing lane",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-command-center",
-      "created": "2026-08-22T12:52:55Z",
-      "updated": "2026-08-22T12:52:55Z",
-      "started_at": "2026-08-22T12:52:55Z"
     }
   ]
 }
