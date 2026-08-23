@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "audit-and-scope-expansion-of-existing-capital-com-",
-      "title": "Audit and scope expansion of existing Capital.com trading bot",
+      "id": "audit-vps-apps-and-recommend-homelab-access-proxy-",
+      "title": "Audit VPS apps and recommend homelab access/proxy stack",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
+      "priority": "medium",
       "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-22T18:25:07Z",
-      "updated": "2026-08-22T18:25:07Z",
-      "started_at": "2026-08-22T18:25:07Z"
+      "project": "homelab",
+      "created": "2026-08-23T09:33:41Z",
+      "updated": "2026-08-23T09:33:41Z",
+      "started_at": "2026-08-23T09:33:41Z"
     }
   ]
 }
