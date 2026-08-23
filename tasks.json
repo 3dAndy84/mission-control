@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "audit-vps-apps-and-recommend-homelab-access-proxy-",
-      "title": "Audit VPS apps and recommend homelab access/proxy stack",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "homelab",
-      "created": "2026-08-23T09:33:41Z",
-      "updated": "2026-08-23T09:33:41Z",
-      "started_at": "2026-08-23T09:33:41Z"
-    },
-    {
-      "id": "audit-vps-apps-and-recommend-homelab-access-proxy-",
-      "title": "Audit VPS apps and recommend homelab access/proxy stack",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-23T09:34:03Z",
-      "updated": "2026-08-23T09:34:03Z",
-      "started_at": "2026-08-23T09:34:03Z"
     }
   ]
 }
