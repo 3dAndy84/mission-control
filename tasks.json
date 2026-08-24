@@ -140,13 +140,15 @@
       "id": "review-proposed-hermes-centered-homelab-developmen",
       "title": "Review proposed Hermes-centered homelab development architecture",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "homelab",
       "created": "2026-08-24T10:58:29Z",
-      "updated": "2026-08-24T10:58:29Z",
-      "started_at": "2026-08-24T10:58:29Z"
+      "updated": "2026-08-24T10:59:36Z",
+      "started_at": "2026-08-24T10:58:29Z",
+      "completed_at": "2026-08-24T10:59:36Z",
+      "proof": "Architecture review completed: independent specialist critique plus security, backup, network, CI/CD, storage, and migration corrections; delivered in Telegram topic 17821."
     }
   ]
 }
