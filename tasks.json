@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-proposed-hermes-centered-homelab-developmen",
-      "title": "Review proposed Hermes-centered homelab development architecture",
+      "id": "produce-daily-trading-bot-status-update-from-live-",
+      "title": "Produce daily Trading Bot status update from live runtime and telemetry",
       "description": "",
-      "status": "done",
-      "priority": "medium",
+      "status": "in-progress",
+      "priority": "high",
       "agent": "Max",
-      "project": "homelab",
-      "created": "2026-08-24T10:58:29Z",
-      "updated": "2026-08-24T10:59:36Z",
-      "started_at": "2026-08-24T10:58:29Z",
-      "completed_at": "2026-08-24T10:59:36Z",
-      "proof": "Architecture review completed: independent specialist critique plus security, backup, network, CI/CD, storage, and migration corrections; delivered in Telegram topic 17821."
+      "project": "trading-bot",
+      "created": "2026-08-24T12:00:22Z",
+      "updated": "2026-08-24T12:00:22Z",
+      "started_at": "2026-08-24T12:00:22Z"
     }
   ]
 }
