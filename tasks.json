@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "produce-daily-trading-bot-status-update-from-live-",
-      "title": "Produce daily Trading Bot status update from live runtime and telemetry",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-24T12:00:22Z",
-      "updated": "2026-08-24T12:00:22Z",
-      "started_at": "2026-08-24T12:00:22Z"
     }
   ]
 }
