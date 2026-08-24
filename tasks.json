@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "review-proposed-hermes-centered-homelab-developmen",
+      "title": "Review proposed Hermes-centered homelab development architecture",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Max",
+      "project": "homelab",
+      "created": "2026-08-24T10:58:29Z",
+      "updated": "2026-08-24T10:58:29Z",
+      "started_at": "2026-08-24T10:58:29Z"
     }
   ]
 }
