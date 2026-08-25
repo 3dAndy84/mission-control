@@ -142,11 +142,11 @@
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
+      "agent": "max",
       "project": "trading-bot",
-      "created": "2026-08-25T19:59:37Z",
-      "updated": "2026-08-25T19:59:37Z",
-      "started_at": "2026-08-25T19:59:37Z"
+      "created": "2026-08-25T20:03:07Z",
+      "updated": "2026-08-25T20:03:07Z",
+      "started_at": "2026-08-25T20:03:07Z"
     }
   ]
 }
