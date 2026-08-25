@@ -147,6 +147,18 @@
       "created": "2026-08-25T23:24:49Z",
       "updated": "2026-08-25T23:24:49Z",
       "started_at": "2026-08-25T23:24:49Z"
+    },
+    {
+      "id": "export-complete-telegram-trading-bot-topic-15730-t",
+      "title": "Export complete Telegram Trading Bot topic 15730 to Markdown and deduplicated JSON",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-bot",
+      "created": "2026-08-25T23:25:17Z",
+      "updated": "2026-08-25T23:25:17Z",
+      "started_at": "2026-08-25T23:25:17Z"
     }
   ]
 }
