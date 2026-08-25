@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "export-complete-trading-bot-telegram-chat-for-andy",
-      "title": "Export complete Trading Bot Telegram chat for Andy",
+      "id": "export-complete-trading-bot-telegram-topic-transcr",
+      "title": "Export complete Trading Bot Telegram topic transcript",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-08-25T22:31:29Z",
-      "updated": "2026-08-25T22:31:29Z",
-      "started_at": "2026-08-25T22:31:29Z"
+      "created": "2026-08-25T22:34:49Z",
+      "updated": "2026-08-25T22:34:49Z",
+      "started_at": "2026-08-25T22:34:49Z"
     }
   ]
 }
