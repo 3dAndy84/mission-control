@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "capital-metals-oil-approved-fix",
+      "title": "Validate GOLD, SILVER, OIL individually and deploy only passing Capital.com markets with tested max-hold/profit-protection exits",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "trading-command-center",
+      "created": "2026-08-25T22:28:28Z",
+      "updated": "2026-08-25T22:28:28Z",
+      "started_at": "2026-08-25T22:28:28Z"
     }
   ]
 }
