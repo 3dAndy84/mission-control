@@ -147,6 +147,18 @@
       "created": "2026-08-25T15:50:48Z",
       "updated": "2026-08-25T15:50:48Z",
       "started_at": "2026-08-25T15:50:48Z"
+    },
+    {
+      "id": "audit-capital-com-bot-position-blocking-and-expans",
+      "title": "Audit Capital.com bot position blocking and expansion status",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-25T15:51:09Z",
+      "updated": "2026-08-25T15:51:09Z",
+      "started_at": "2026-08-25T15:51:09Z"
     }
   ]
 }
