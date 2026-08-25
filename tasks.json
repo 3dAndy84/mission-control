@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "validate-and-deploy-capital-com-market-expansion-a",
-      "title": "Validate and deploy Capital.com market expansion and position exit controls",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-bot",
-      "created": "2026-08-25T20:03:07Z",
-      "updated": "2026-08-25T20:03:07Z",
-      "started_at": "2026-08-25T20:03:07Z"
     }
   ]
 }
