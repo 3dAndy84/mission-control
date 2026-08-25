@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "explain-why-gold-silver-and-oil-expansion-was-not-",
+      "title": "Explain why GOLD, SILVER, and OIL expansion was not shipped",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-25T19:56:09Z",
+      "updated": "2026-08-25T19:56:09Z",
+      "started_at": "2026-08-25T19:56:09Z"
     }
   ]
 }
