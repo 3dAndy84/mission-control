@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "deploy-revised-capital-demo-trading-plan-with-safe",
-      "title": "Deploy revised Capital demo trading plan with safety gates",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-command-center",
-      "created": "2026-08-26T10:42:15Z",
-      "updated": "2026-08-26T10:42:15Z",
-      "started_at": "2026-08-26T10:42:15Z"
     }
   ]
 }
