@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "final-capital-v2-runtime-high-review",
+      "title": "Final Capital v2 runtime HIGH re-review",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-26T18:28:08Z",
+      "updated": "2026-08-26T18:28:08Z",
+      "started_at": "2026-08-26T18:28:08Z"
     }
   ]
 }
