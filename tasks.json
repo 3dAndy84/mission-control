@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "deploy-revised-capital-trading-research-and-demo-p",
-      "title": "Deploy revised Capital trading research and demo plan",
+      "id": "deploy-revised-capital-demo-trading-plan-with-safe",
+      "title": "Deploy revised Capital demo trading plan with safety gates",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-26T10:41:40Z",
-      "updated": "2026-08-26T10:41:40Z",
-      "started_at": "2026-08-26T10:41:40Z"
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-26T10:42:15Z",
+      "updated": "2026-08-26T10:42:15Z",
+      "started_at": "2026-08-26T10:42:15Z"
     }
   ]
 }
