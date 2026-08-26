@@ -140,13 +140,15 @@
       "id": "diagnose-and-clear-stale-codex-trading-bot-session",
       "title": "Diagnose and clear stale Codex trading-bot session lock",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Max",
       "project": "infrastructure",
       "created": "2026-08-26T19:02:13Z",
-      "updated": "2026-08-26T19:02:13Z",
-      "started_at": "2026-08-26T19:02:13Z"
+      "updated": "2026-08-26T19:03:14Z",
+      "started_at": "2026-08-26T19:02:13Z",
+      "completed_at": "2026-08-26T19:03:14Z",
+      "proof": "Verified obsolete VS Code Codex PID 2114753 terminated; current Codex PID 2513314 remains healthy; fuser reports owners=none for all four thread-writer locks."
     }
   ]
 }
