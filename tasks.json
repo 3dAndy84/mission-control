@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-shared-chatgpt-strategy-and-replace-trading",
-      "title": "Review shared ChatGPT strategy and replace Trading Bot plan",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-bot",
-      "created": "2026-08-26T10:08:16Z",
-      "updated": "2026-08-26T10:08:16Z",
-      "started_at": "2026-08-26T10:08:16Z"
     }
   ]
 }
