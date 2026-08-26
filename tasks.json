@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "run-2026-08-26-20-04-utc-ebay-ops-module-deal-watc",
-      "title": "Run 2026-08-26 20:04 UTC eBay OPS module deal watch",
-      "description": "",
-      "status": "done",
-      "priority": "low",
-      "agent": "ops",
-      "project": "ops",
-      "created": "2026-08-26T20:09:08Z",
-      "updated": "2026-08-26T20:09:43Z",
-      "started_at": "2026-08-26T20:09:08Z",
-      "completed_at": "2026-08-26T20:09:43Z",
-      "proof": "Verified live eBay search result pages for exact/shortened tracked models; no complete configuration under 00 delivered. Updated memory/elitedesk-deal-watch.json timestamp/notes; jq confirms exactly five tracked products."
     }
   ]
 }
