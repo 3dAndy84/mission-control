@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "implement-capital-v2-broker-runtime-bridge-with-fa",
+      "title": "Implement Capital v2 broker/runtime bridge with fake-only TDD",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-26T17:06:16Z",
+      "updated": "2026-08-26T17:06:16Z",
+      "started_at": "2026-08-26T17:06:16Z"
     }
   ]
 }
