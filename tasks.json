@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "final-high-audit-capital-v2-runtime-hardening-sinc",
-      "title": "Final HIGH audit Capital v2 runtime hardening since 3445ebb",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-26T17:55:15Z",
-      "updated": "2026-08-26T17:55:15Z",
-      "started_at": "2026-08-26T17:55:15Z"
     }
   ]
 }
