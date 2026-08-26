@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "final-capital-v2-runtime-high-review",
-      "title": "Final Capital v2 runtime HIGH re-review",
+      "id": "diagnose-and-clear-stale-codex-trading-bot-session",
+      "title": "Diagnose and clear stale Codex trading-bot session lock",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-26T18:28:08Z",
-      "updated": "2026-08-26T18:29:14Z",
-      "started_at": "2026-08-26T18:28:08Z",
-      "completed_at": "2026-08-26T18:29:14Z",
-      "proof": "Reviewed current runtime diff without edits. Exact copied-tag attack now blocked with 'signal does not match deterministic fresh-bar recomputation' and broker.placed remained empty. Focused runtime/control suite: 61 passed + 10 subtests. Relevant changed Python files Ruff clean; compileall and git diff --check pass. All prior HIGH safety paths rechecked; no HIGH remains."
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-08-26T19:02:13Z",
+      "updated": "2026-08-26T19:02:13Z",
+      "started_at": "2026-08-26T19:02:13Z"
     }
   ]
 }
