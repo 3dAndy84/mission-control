@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "implement-capital-trading-bot-v2-frozen-plan",
-      "title": "Implement Capital trading bot v2 frozen plan",
+      "id": "implement-capital-v2-research-and-deterministic-si",
+      "title": "Implement Capital v2 research and deterministic simulation core",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "Patch",
       "project": "trading-command-center",
-      "created": "2026-08-26T16:42:55Z",
-      "updated": "2026-08-26T16:42:55Z",
-      "started_at": "2026-08-26T16:42:55Z"
+      "created": "2026-08-26T16:44:26Z",
+      "updated": "2026-08-26T16:44:26Z",
+      "started_at": "2026-08-26T16:44:26Z"
     }
   ]
 }
