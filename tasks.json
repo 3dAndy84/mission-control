@@ -147,6 +147,18 @@
       "created": "2026-08-27T17:54:31Z",
       "updated": "2026-08-27T17:54:31Z",
       "started_at": "2026-08-27T17:54:31Z"
+    },
+    {
+      "id": "v2-minute-replay-capture",
+      "title": "Implement immutable resumable Capital minute replay capture",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-27T17:55:30Z",
+      "updated": "2026-08-27T17:55:30Z",
+      "started_at": "2026-08-27T17:55:30Z"
     }
   ]
 }
