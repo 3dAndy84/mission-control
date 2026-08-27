@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-capital-naive-utc-query-timestamp-regressio",
-      "title": "Review Capital naive UTC query timestamp regression fix",
-      "description": "",
-      "status": "done",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-27T12:11:19Z",
-      "updated": "2026-08-27T12:11:30Z",
-      "started_at": "2026-08-27T12:11:19Z",
-      "completed_at": "2026-08-27T12:11:30Z",
-      "proof": "Verified _capital_query_timestamp rejects non-UTC and emits second-precision naive UTC for Capital wire queries; adapter uses it for from/to while immutable provenance retains explicit +00:00. Focused history suite 14 passed; Ruff and diff-check passed. Regression review approved low risk."
     }
   ]
 }
