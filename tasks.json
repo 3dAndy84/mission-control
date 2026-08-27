@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "prepare-v2-step2-inputs",
-      "title": "Assemble and validate Capital v2 Step 2 source inputs",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "patch",
-      "project": "trading-command-center",
-      "created": "2026-08-27T18:38:58Z",
-      "updated": "2026-08-27T18:38:58Z",
-      "started_at": "2026-08-27T18:38:58Z"
-    },
-    {
-      "id": "v2-batch-dataset-qualification",
-      "title": "Implement batch canonical dataset qualification for v2",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-command-center",
-      "created": "2026-08-27T18:39:42Z",
-      "updated": "2026-08-27T18:39:42Z",
-      "started_at": "2026-08-27T18:39:42Z"
     }
   ]
 }
