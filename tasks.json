@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "start-capital-v2-bot",
-      "title": "Start Capital v2 bot through frozen evidence gates",
+      "id": "build-v2-shadow-bundle",
+      "title": "Build deterministic offline v2 shadow bundle workflow",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "max",
+      "agent": "codex",
       "project": "trading-command-center",
-      "created": "2026-08-27T13:59:20Z",
-      "updated": "2026-08-27T13:59:20Z",
-      "started_at": "2026-08-27T13:59:20Z"
+      "created": "2026-08-27T14:01:02Z",
+      "updated": "2026-08-27T14:01:02Z",
+      "started_at": "2026-08-27T14:01:02Z"
     }
   ]
 }
