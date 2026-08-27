@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "delete-capital-v1-bot",
+      "title": "Safely decommission and delete Capital v1 bot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-08-27T12:20:35Z",
+      "updated": "2026-08-27T12:20:35Z",
+      "started_at": "2026-08-27T12:20:35Z"
     }
   ]
 }
