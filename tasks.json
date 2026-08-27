@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "start-capital-v2-bot",
-      "title": "Start Capital v2 bot",
+      "id": "authorize-v2-account2-session-binding",
+      "title": "Authorize and implement exact Capital v2 account-2 session binding",
       "description": "",
-      "status": "blocked",
+      "status": "in-progress",
       "priority": "high",
       "agent": "max",
       "project": "trading-command-center",
-      "created": "2026-08-27T11:46:58Z",
-      "updated": "2026-08-27T11:46:59Z",
-      "started_at": "2026-08-27T11:46:58Z"
+      "created": "2026-08-27T11:49:27Z",
+      "updated": "2026-08-27T11:49:27Z",
+      "started_at": "2026-08-27T11:49:27Z"
     }
   ]
 }
