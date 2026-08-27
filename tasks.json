@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "recover-stuck-codex-session-and-verify-writer-lock",
-      "title": "Recover stuck Codex session and verify writer locks",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "infrastructure",
-      "created": "2026-08-27T19:25:32Z",
-      "updated": "2026-08-27T19:25:32Z",
-      "started_at": "2026-08-27T19:25:32Z"
     }
   ]
 }
