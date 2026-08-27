@@ -140,12 +140,12 @@
       "id": "start-and-verify-v2-trading-strategy-and-execution",
       "title": "Start and verify v2 trading strategy and execution services",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "ops",
       "project": "capital-trading-v2",
       "created": "2026-08-27T02:46:21Z",
-      "updated": "2026-08-27T02:46:21Z",
+      "updated": "2026-08-27T02:47:33Z",
       "started_at": "2026-08-27T02:46:21Z"
     }
   ]
