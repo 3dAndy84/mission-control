@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "prepare-v2-evidence-and-research",
+      "title": "Build immutable v2 research inputs from observed Capital evidence and conservative classified proxies, qualify the five passing datasets, and run deterministic research without enabling broker orders",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-command-center",
+      "created": "2026-08-27T17:54:05Z",
+      "updated": "2026-08-27T17:54:05Z",
+      "started_at": "2026-08-27T17:54:05Z"
     }
   ]
 }
