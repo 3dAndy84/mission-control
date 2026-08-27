@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "setup-capital-v2-bot-run-now",
-      "title": "Set up Capital v2 bot to run safely",
+      "id": "start-and-verify-v2-trading-strategy-and-execution",
+      "title": "Start and verify v2 trading strategy and execution services",
       "description": "",
-      "status": "blocked",
+      "status": "in-progress",
       "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-27T01:43:51Z",
-      "updated": "2026-08-27T01:43:51Z",
-      "started_at": "2026-08-27T01:43:51Z"
+      "agent": "ops",
+      "project": "capital-trading-v2",
+      "created": "2026-08-27T02:46:21Z",
+      "updated": "2026-08-27T02:46:21Z",
+      "started_at": "2026-08-27T02:46:21Z"
     }
   ]
 }
