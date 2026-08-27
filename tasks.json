@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "start-and-verify-v2-trading-strategy-and-execution",
-      "title": "Start and verify v2 trading strategy and execution services",
+      "id": "start-capital-v2-bot",
+      "title": "Start Capital v2 bot",
       "description": "",
-      "status": "blocked",
+      "status": "in-progress",
       "priority": "high",
-      "agent": "ops",
-      "project": "capital-trading-v2",
-      "created": "2026-08-27T02:46:21Z",
-      "updated": "2026-08-27T02:47:33Z",
-      "started_at": "2026-08-27T02:46:21Z"
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-08-27T11:46:58Z",
+      "updated": "2026-08-27T11:46:58Z",
+      "started_at": "2026-08-27T11:46:58Z"
     }
   ]
 }
