@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "diagnose-and-clear-recurring-stale-codex-trading-b",
+      "title": "Diagnose and clear recurring stale Codex trading-bot session lock",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-08-27T00:22:42Z",
+      "updated": "2026-08-27T00:22:42Z",
+      "started_at": "2026-08-27T00:22:42Z"
     }
   ]
 }
