@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "setup-capital-v2-bot-run-now",
-      "title": "Set up Capital v2 bot to run safely",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-27T01:12:18Z",
-      "updated": "2026-08-27T01:12:18Z",
-      "started_at": "2026-08-27T01:12:18Z"
     }
   ]
 }
