@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "v2-minute-replay-capture-review-fixes",
+      "title": "Harden v2 minute replay capture after independent review",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-27T18:15:04Z",
+      "updated": "2026-08-27T18:15:04Z",
+      "started_at": "2026-08-27T18:15:04Z"
     }
   ]
 }
