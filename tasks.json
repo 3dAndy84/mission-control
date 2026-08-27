@@ -140,13 +140,13 @@
       "id": "setup-capital-v2-bot-run-now",
       "title": "Set up Capital v2 bot to run safely",
       "description": "",
-      "status": "blocked",
+      "status": "in-progress",
       "priority": "high",
       "agent": "max",
       "project": "trading-command-center",
-      "created": "2026-08-27T01:24:58Z",
-      "updated": "2026-08-27T01:24:59Z",
-      "started_at": "2026-08-27T01:24:58Z"
+      "created": "2026-08-27T01:33:08Z",
+      "updated": "2026-08-27T01:33:08Z",
+      "started_at": "2026-08-27T01:33:08Z"
     }
   ]
 }
