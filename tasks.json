@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "v2-conversion-binding-hardening",
-      "title": "Fail closed on conversion and strengthen qualification bindings",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-27T19:03:07Z",
-      "updated": "2026-08-27T19:03:07Z",
-      "started_at": "2026-08-27T19:03:07Z"
     }
   ]
 }
