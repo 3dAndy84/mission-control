@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "prepare-v2-evidence-and-research",
-      "title": "Prepare v2 evidence and research",
+      "id": "prepare-v2-step2-inputs",
+      "title": "Assemble and validate Capital v2 Step 2 source inputs",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "max",
-      "project": "trading-v2",
-      "created": "2026-08-27T18:32:30Z",
-      "updated": "2026-08-27T18:32:30Z",
-      "started_at": "2026-08-27T18:32:30Z"
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-27T18:35:31Z",
+      "updated": "2026-08-27T18:35:31Z",
+      "started_at": "2026-08-27T18:35:31Z"
     }
   ]
 }
