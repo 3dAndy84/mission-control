@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "final-capture-history-durability-review",
-      "title": "Final capture-history durability review",
+      "id": "review-capital-naive-utc-query-timestamp-regressio",
+      "title": "Review Capital naive UTC query timestamp regression fix",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "trading-command-center",
-      "created": "2026-08-27T12:07:05Z",
-      "updated": "2026-08-27T12:07:25Z",
-      "started_at": "2026-08-27T12:07:05Z",
-      "completed_at": "2026-08-27T12:07:25Z",
-      "proof": "Verified checkpoint os.replace is immediately followed by parent-directory fsync; injected initial checkpoint directory-sync failure leaves no final output. Focused history tests: 13 passed; focused Ruff and diff-check passed. Final review approved low risk."
+      "created": "2026-08-27T12:11:19Z",
+      "updated": "2026-08-27T12:11:19Z",
+      "started_at": "2026-08-27T12:11:19Z"
     }
   ]
 }
