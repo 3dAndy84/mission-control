@@ -147,6 +147,18 @@
       "created": "2026-08-27T13:49:11Z",
       "updated": "2026-08-27T13:49:11Z",
       "started_at": "2026-08-27T13:49:11Z"
+    },
+    {
+      "id": "verify-trading-bot-v2-runtime-state-after-v1-delet",
+      "title": "Verify Trading Bot V2 runtime state after V1 deletion",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-bot",
+      "created": "2026-08-27T13:49:38Z",
+      "updated": "2026-08-27T13:49:38Z",
+      "started_at": "2026-08-27T13:49:38Z"
     }
   ]
 }
