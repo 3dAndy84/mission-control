@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-capture-history-implementation-diff",
-      "title": "Review capture-history implementation diff",
+      "id": "daily-trading-bot-status-update-2026-08-27-12-00-u",
+      "title": "Daily Trading Bot status update 2026-08-27 12:00 UTC",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-27T11:59:07Z",
-      "updated": "2026-08-27T11:59:07Z",
-      "started_at": "2026-08-27T11:59:07Z"
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-08-27T12:00:30Z",
+      "updated": "2026-08-27T12:00:30Z",
+      "started_at": "2026-08-27T12:00:30Z"
     }
   ]
 }
