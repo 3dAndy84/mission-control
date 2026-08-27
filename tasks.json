@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "v2-research-selection-binding",
-      "title": "Bind canonical qualification selection into v2 research",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-27T18:46:41Z",
-      "updated": "2026-08-27T18:46:41Z",
-      "started_at": "2026-08-27T18:46:41Z"
     }
   ]
 }
