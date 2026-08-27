@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "run-ebay-ops-module-deal-watch-2026-08-27-14-04-ut",
+      "title": "Run eBay OPS module deal watch (2026-08-27 14:04 UTC)",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "ops",
+      "project": "ops",
+      "created": "2026-08-27T14:05:19Z",
+      "updated": "2026-08-27T14:05:19Z",
+      "started_at": "2026-08-27T14:05:19Z"
     }
   ]
 }
