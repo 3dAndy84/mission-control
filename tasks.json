@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "authorize-v2-account2-session-binding",
-      "title": "Authorize and implement exact Capital v2 account-2 session binding",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-27T11:49:27Z",
-      "updated": "2026-08-27T11:49:27Z",
-      "started_at": "2026-08-27T11:49:27Z"
-    },
-    {
-      "id": "v2-exact-account-session-binding",
-      "title": "Implement exact Capital v2 account-2 session binding",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "v2_account_binding",
-      "project": "trading-command-center",
-      "created": "2026-08-27T11:49:53Z",
-      "updated": "2026-08-27T11:49:53Z",
-      "started_at": "2026-08-27T11:49:53Z"
     }
   ]
 }
