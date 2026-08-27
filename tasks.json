@@ -140,13 +140,15 @@
       "id": "re-review-fixed-capture-history-implementation",
       "title": "Re-review fixed capture-history implementation",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "trading-command-center",
       "created": "2026-08-27T12:04:50Z",
-      "updated": "2026-08-27T12:04:50Z",
-      "started_at": "2026-08-27T12:04:50Z"
+      "updated": "2026-08-27T12:05:45Z",
+      "started_at": "2026-08-27T12:04:50Z",
+      "completed_at": "2026-08-27T12:05:45Z",
+      "proof": "Re-reviewed current capture-history tree. Verified atomic hard-link promotion, >1000 resume rejection, importer roundtrip, account-bind failure, inclusive/exclusive-safe query bound, and Compose documentation. uv run pytest -q tests_v2_execution: 147 passed, 1 skipped, 23 subtests; focused Ruff and diff-check passed. Remaining review item: checkpoint rename lacks parent-directory fsync; negative hash-mismatch test absent."
     }
   ]
 }
