@@ -135,42 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "build-v2-shadow-bundle",
-      "title": "Build deterministic offline v2 shadow bundle workflow",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-08-27T14:01:02Z",
-      "updated": "2026-08-27T14:01:02Z",
-      "started_at": "2026-08-27T14:01:02Z"
-    },
-    {
-      "id": "build-v2-research-input-pack",
-      "title": "Build validated v2 research input pack workflow",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-27T14:01:08Z",
-      "updated": "2026-08-27T14:01:08Z",
-      "started_at": "2026-08-27T14:01:08Z"
-    },
-    {
-      "id": "fix-v2-capture-window",
-      "title": "Cap Capital history capture windows at seven days",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-08-27T14:01:55Z",
-      "updated": "2026-08-27T14:01:55Z",
-      "started_at": "2026-08-27T14:01:55Z"
     }
   ]
 }
