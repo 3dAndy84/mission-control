@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "implement-trading-v3-alpaca-paper-wheel-and-capita",
+      "title": "Implement trading v3 Alpaca paper wheel and Capital demo breakout-trail replacement",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-command-center",
+      "created": "2026-08-30T14:37:09Z",
+      "updated": "2026-08-30T14:37:09Z",
+      "started_at": "2026-08-30T14:37:09Z"
     }
   ]
 }
