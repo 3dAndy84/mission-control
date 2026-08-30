@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "trading-v3-final-diff-review",
-      "title": "Trading v3 final diff review",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex-reviewer",
-      "project": "trading-command-center",
-      "created": "2026-08-30T15:21:55Z",
-      "updated": "2026-08-30T15:21:55Z",
-      "started_at": "2026-08-30T15:21:55Z"
     }
   ]
 }
