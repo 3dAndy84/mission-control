@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "implement-and-launch-continuous-trading-v3-prospec",
-      "title": "Implement and launch continuous Trading v3 prospective shadow runtimes for Alpaca paper wheel and Capital demo breakout with zero broker mutations",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "trading-v3",
-      "created": "2026-08-30T23:09:13Z",
-      "updated": "2026-08-30T23:09:13Z",
-      "started_at": "2026-08-30T23:09:13Z"
-    },
-    {
-      "id": "design-continuous-prospective-shadow-phase-for-tra",
-      "title": "design continuous prospective shadow phase for trading v3",
+      "id": "review-v3-prospective-shadow-implementation-plan",
+      "title": "review v3 prospective shadow implementation plan",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-30T23:09:58Z",
-      "updated": "2026-08-30T23:09:58Z",
-      "started_at": "2026-08-30T23:09:58Z"
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-30T23:15:33Z",
+      "updated": "2026-08-30T23:15:33Z",
+      "started_at": "2026-08-30T23:15:33Z"
     }
   ]
 }
