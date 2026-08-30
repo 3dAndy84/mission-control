@@ -140,12 +140,12 @@
       "id": "provision-trading-v3-local-shadow-infrastructure-a",
       "title": "Provision Trading v3 local shadow infrastructure and account setup",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Max",
       "project": "trading-command-center",
       "created": "2026-08-30T21:10:07Z",
-      "updated": "2026-08-30T21:10:07Z",
+      "updated": "2026-08-30T21:11:01Z",
       "started_at": "2026-08-30T21:10:07Z"
     }
   ]
