@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "implement-and-launch-continuous-trading-v3-prospec",
+      "title": "Implement and launch continuous Trading v3 prospective shadow runtimes for Alpaca paper wheel and Capital demo breakout with zero broker mutations",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-v3",
+      "created": "2026-08-30T23:09:13Z",
+      "updated": "2026-08-30T23:09:13Z",
+      "started_at": "2026-08-30T23:09:13Z"
     }
   ]
 }
