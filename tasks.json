@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "provision-trading-v3-local-shadow-infrastructure-a",
+      "title": "Verify the sole Capital demo account is the intended ,000 Account 2, bind it, and capture the read-only v3 baseline",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-30T21:48:23Z",
+      "updated": "2026-08-30T21:48:23Z",
+      "started_at": "2026-08-30T21:48:23Z"
     }
   ]
 }
