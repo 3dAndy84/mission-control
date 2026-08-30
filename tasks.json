@@ -147,6 +147,18 @@
       "created": "2026-08-30T14:37:09Z",
       "updated": "2026-08-30T14:37:09Z",
       "started_at": "2026-08-30T14:37:09Z"
+    },
+    {
+      "id": "implement-trading-v3-alpaca-paper-wheel-and-capita",
+      "title": "Implement Trading v3 Alpaca paper wheel and Capital demo breakout-trail in shadow-only mode",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-30T14:37:47Z",
+      "updated": "2026-08-30T14:37:47Z",
+      "started_at": "2026-08-30T14:37:47Z"
     }
   ]
 }
