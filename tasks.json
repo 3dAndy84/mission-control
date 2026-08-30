@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "bind-v3-candidate-id-to-exact-candidate-artifact-c",
+      "title": "bind v3 candidate ID to exact candidate artifact contents",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-30T22:45:43Z",
+      "updated": "2026-08-30T22:45:43Z",
+      "started_at": "2026-08-30T22:45:43Z"
     }
   ]
 }
