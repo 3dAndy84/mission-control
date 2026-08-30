@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "milestone-1-diff-review-for-trading-command-center",
-      "title": "Milestone 1 diff review for trading-command-center",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-30T23:35:33Z",
-      "updated": "2026-08-30T23:35:33Z",
-      "started_at": "2026-08-30T23:35:33Z"
     }
   ]
 }
