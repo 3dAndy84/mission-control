@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "milestone-1-corrected-diff-re-review-for-trading-c",
-      "title": "Milestone 1 corrected diff re-review for trading-command-center",
-      "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-30T23:46:15Z",
-      "updated": "2026-08-30T23:47:36Z",
-      "started_at": "2026-08-30T23:46:15Z",
-      "completed_at": "2026-08-30T23:47:36Z",
-      "proof": "Re-reviewed scoped working-tree diff; verified corrected freeze invariants in trading_v3/research/freeze.py and confirmed old off-grid Capital batch 2026-08-30T14:07Z..14:22Z now fails with 'UTC 15-minute grid', direct invalid T0 artifact fails with 'T0 must equal'."
     }
   ]
 }
