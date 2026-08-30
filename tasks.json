@@ -147,6 +147,18 @@
       "created": "2026-08-30T23:09:13Z",
       "updated": "2026-08-30T23:09:13Z",
       "started_at": "2026-08-30T23:09:13Z"
+    },
+    {
+      "id": "design-continuous-prospective-shadow-phase-for-tra",
+      "title": "design continuous prospective shadow phase for trading v3",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-30T23:09:58Z",
+      "updated": "2026-08-30T23:09:58Z",
+      "started_at": "2026-08-30T23:09:58Z"
     }
   ]
 }
