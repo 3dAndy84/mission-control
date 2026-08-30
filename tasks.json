@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "implement-trading-v3-milestone-1-promotion-schemas",
+      "title": "Implement Trading v3 milestone 1 promotion schemas and prospective freeze",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-30T23:21:24Z",
+      "updated": "2026-08-30T23:21:24Z",
+      "started_at": "2026-08-30T23:21:24Z"
     }
   ]
 }
