@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "milestone-1-corrected-diff-re-review-for-trading-c",
+      "title": "Milestone 1 corrected diff re-review for trading-command-center",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-30T23:46:15Z",
+      "updated": "2026-08-30T23:46:15Z",
+      "started_at": "2026-08-30T23:46:15Z"
     }
   ]
 }
