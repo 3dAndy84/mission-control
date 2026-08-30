@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "provision-trading-v3-local-shadow-infrastructure-a",
+      "title": "Promote enabled Capital demo API key and complete the read-only v3 account baseline",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-30T21:43:04Z",
+      "updated": "2026-08-30T21:43:04Z",
+      "started_at": "2026-08-30T21:43:04Z"
     }
   ]
 }
