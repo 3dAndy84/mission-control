@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "implement-v3-account-binding-and-signed-shadow-pac",
-      "title": "Implement v3 account binding and signed shadow pack bridge",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-command-center",
-      "created": "2026-08-30T22:25:22Z",
-      "updated": "2026-08-30T22:25:22Z",
-      "started_at": "2026-08-30T22:25:22Z"
     }
   ]
 }
