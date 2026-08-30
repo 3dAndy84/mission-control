@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "provision-trading-v3-local-shadow-infrastructure-a",
+      "title": "Verify newly generated Capital demo API key status and complete v3 baseline capture without trading mutations",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-30T21:39:48Z",
+      "updated": "2026-08-30T21:39:48Z",
+      "started_at": "2026-08-30T21:39:48Z"
     }
   ]
 }
