@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-functionerings-document-generation-and-downloa",
-      "title": "Fix functionerings document generation and download links",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "infra",
-      "project": "hr-cyclus",
-      "created": "2026-08-30T22:55:03Z",
-      "updated": "2026-08-30T22:55:03Z",
-      "started_at": "2026-08-30T22:55:03Z"
     }
   ]
 }
