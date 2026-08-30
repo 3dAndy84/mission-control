@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-v3-prospective-shadow-implementation-plan",
-      "title": "review v3 prospective shadow implementation plan",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-30T23:15:33Z",
-      "updated": "2026-08-30T23:15:33Z",
-      "started_at": "2026-08-30T23:15:33Z"
     }
   ]
 }
