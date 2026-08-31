@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "independent-capital-research-dataset-evaluator-rev",
-      "title": "Independent capital research dataset/evaluator review",
+      "id": "trading-v3-capital-crossed-quote-quarantine",
+      "title": "trading-v3-capital-crossed-quote-quarantine",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-31T01:46:57Z",
-      "updated": "2026-08-31T01:46:57Z",
-      "started_at": "2026-08-31T01:46:57Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-31T01:49:59Z",
+      "updated": "2026-08-31T01:49:59Z",
+      "started_at": "2026-08-31T01:49:59Z"
     }
   ]
 }
