@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "implement-alpaca-credential-free-diagnostic-evalua",
-      "title": "Implement Alpaca credential-free diagnostic evaluator deployment plumbing",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-31T15:29:42Z",
-      "updated": "2026-08-31T15:29:42Z",
-      "started_at": "2026-08-31T15:29:42Z"
     }
   ]
 }
