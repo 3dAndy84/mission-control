@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "alpaca-registration-lazy-capital",
-      "title": "alpaca-registration-lazy-capital",
+      "id": "review-alpaca-packaging-import-isolation-fix",
+      "title": "Review Alpaca packaging import isolation fix",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T16:16:22Z",
-      "updated": "2026-08-31T16:16:23Z",
-      "started_at": "2026-08-31T16:16:22Z",
-      "completed_at": "2026-08-31T16:16:23Z",
-      "proof": "--proof"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "alpaca_activation_review",
+      "project": "trading-v3",
+      "created": "2026-08-31T16:20:51Z",
+      "updated": "2026-08-31T16:20:51Z",
+      "started_at": "2026-08-31T16:20:51Z"
     }
   ]
 }
