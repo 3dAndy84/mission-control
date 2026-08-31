@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "alpaca-wheel-independent-review-fixes",
-      "title": "alpaca-wheel-independent-review-fixes",
+      "id": "trading-v3-capital-evaluator-bootstrap-persistent-",
+      "title": "Trading v3 Capital evaluator bootstrap, persistent priority rate gate, and metadata supervisor",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T06:08:40Z",
-      "updated": "2026-08-31T06:08:40Z",
-      "started_at": "2026-08-31T06:08:40Z"
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-31T06:19:00Z",
+      "updated": "2026-08-31T06:19:00Z",
+      "started_at": "2026-08-31T06:19:00Z"
     }
   ]
 }
