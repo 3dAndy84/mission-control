@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "complete-trading-v3-prospective-shadow",
+      "title": "Verify and complete both Trading v3 prospective shadow runtimes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "HIGH",
+      "agent": "max",
+      "project": "trading-v3",
+      "created": "2026-08-31T04:42:24Z",
+      "updated": "2026-08-31T04:42:24Z",
+      "started_at": "2026-08-31T04:42:24Z"
     }
   ]
 }
