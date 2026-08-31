@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "capital-v3-final-independent-review",
+      "title": "Fresh independent final review of Capital v3 research milestone",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-command-center",
+      "created": "2026-08-31T02:34:23Z",
+      "updated": "2026-08-31T02:34:23Z",
+      "started_at": "2026-08-31T02:34:23Z"
     }
   ]
 }
