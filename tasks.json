@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-v3-capital-receipt-idempotence",
-      "title": "trading-v3-capital-receipt-idempotence",
+      "id": "trading-v3-alpaca-collector-audit",
+      "title": "trading-v3-alpaca-collector-audit",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-08-31T03:58:34Z",
-      "updated": "2026-08-31T03:58:34Z",
-      "started_at": "2026-08-31T03:58:34Z"
+      "created": "2026-08-31T04:00:47Z",
+      "updated": "2026-08-31T04:00:47Z",
+      "started_at": "2026-08-31T04:00:47Z"
     }
   ]
 }
