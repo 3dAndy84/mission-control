@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "research-capitol-trades-data-access-and-evaluator-",
-      "title": "Research Capitol Trades data access and evaluator fit",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Scout",
-      "project": "trading-bot",
-      "created": "2026-08-31T13:01:46Z",
-      "updated": "2026-08-31T13:01:46Z",
-      "started_at": "2026-08-31T13:01:46Z"
     }
   ]
 }
