@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "implement-trading-v3-append-only-observation-recei",
-      "title": "Implement Trading v3 append-only observation receipts and evaluator checkpoints",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading-v3",
-      "created": "2026-08-31T00:57:22Z",
-      "updated": "2026-08-31T00:57:22Z",
-      "started_at": "2026-08-31T00:57:22Z"
     }
   ]
 }
