@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-migrate-sql-percent-literal-hotfix",
-      "title": "Review migrate SQL percent-literal hotfix",
+      "id": "review-migrate-sql-text-cast-hotfix",
+      "title": "Review migrate SQL text-cast hotfix",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "alpaca_activation_review",
       "project": "trading-v3",
-      "created": "2026-08-31T16:34:27Z",
-      "updated": "2026-08-31T16:35:49Z",
-      "started_at": "2026-08-31T16:34:27Z",
-      "completed_at": "2026-08-31T16:35:49Z",
-      "proof": "PASS: psycopg requires %% for a literal percent when binding %s; adapter verification produced SELECT format('PASSWORD %L', ) with the secret kept in params. Regression test asserts both literal escapes/placeholders and no Python query interpolation. Focused test passed; Ruff, formatting, staged diff-check passed."
+      "created": "2026-08-31T16:39:21Z",
+      "updated": "2026-08-31T16:39:21Z",
+      "started_at": "2026-08-31T16:39:21Z"
     }
   ]
 }
