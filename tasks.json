@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "trading-v3-capital-crossed-quote-quarantine",
-      "title": "trading-v3-capital-crossed-quote-quarantine",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T01:49:59Z",
-      "updated": "2026-08-31T01:49:59Z",
-      "started_at": "2026-08-31T01:49:59Z"
     }
   ]
 }
