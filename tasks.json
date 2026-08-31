@@ -147,6 +147,18 @@
       "created": "2026-08-31T01:29:11Z",
       "updated": "2026-08-31T01:29:11Z",
       "started_at": "2026-08-31T01:29:11Z"
+    },
+    {
+      "id": "implement-deterministic-credential-free-capital-v3",
+      "title": "Implement deterministic credential-free Capital v3 dataset materializer and breakout evaluator",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "trading-v3",
+      "created": "2026-08-31T01:29:54Z",
+      "updated": "2026-08-31T01:29:54Z",
+      "started_at": "2026-08-31T01:29:54Z"
     }
   ]
 }
