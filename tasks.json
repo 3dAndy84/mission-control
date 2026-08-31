@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "alpaca-health-identity-gap",
+      "title": "alpaca-health-identity-gap",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-31T16:07:09Z",
+      "updated": "2026-08-31T16:07:09Z",
+      "started_at": "2026-08-31T16:07:09Z"
     }
   ]
 }
