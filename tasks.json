@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-v3-review-gate-quality-mtm",
-      "title": "trading-v3-review-gate-quality-mtm",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T03:12:55Z",
-      "updated": "2026-08-31T03:12:55Z",
-      "started_at": "2026-08-31T03:12:55Z"
-    },
-    {
-      "id": "trading-v3-prospective-shadow-runtime",
-      "title": "Implement continuous prospective-shadow collection runtime and Compose wiring",
+      "id": "capital-v3-schema-v2-mtm-review",
+      "title": "Independent review of Capital schema-v2 and executable MTM research changes",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "capital_research",
+      "agent": "Codex",
       "project": "trading-command-center",
-      "created": "2026-08-31T03:13:23Z",
-      "updated": "2026-08-31T03:13:23Z",
-      "started_at": "2026-08-31T03:13:23Z"
+      "created": "2026-08-31T03:27:14Z",
+      "updated": "2026-08-31T03:27:14Z",
+      "started_at": "2026-08-31T03:27:14Z"
     }
   ]
 }
