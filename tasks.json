@@ -154,13 +154,15 @@
       "id": "verify-causal-alpaca-health-identity-negative-test",
       "title": "Verify causal Alpaca health identity negative tests",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "alpaca_activation_review",
       "project": "trading-v3",
       "created": "2026-08-31T16:11:26Z",
-      "updated": "2026-08-31T16:11:26Z",
-      "started_at": "2026-08-31T16:11:26Z"
+      "updated": "2026-08-31T16:11:53Z",
+      "started_at": "2026-08-31T16:11:26Z",
+      "completed_at": "2026-08-31T16:11:53Z",
+      "proof": "PASS: health identity comparisons are exact; three self-valid causal negative cases independently cover candidate code_hash, candidate simulator_version, and attestation simulator_version. Focused tests 6 passed; Ruff, formatting, and diff-check passed."
     }
   ]
 }
