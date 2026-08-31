@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-v3-wheel-evaluator-design-audit",
-      "title": "trading-v3-wheel-evaluator-design-audit",
+      "id": "alpaca-wheel-prospective-shadow-core",
+      "title": "Implement Alpaca wheel prospective shadow snapshot and evaluator core",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T04:48:51Z",
-      "updated": "2026-08-31T04:49:51Z",
-      "started_at": "2026-08-31T04:48:51Z",
-      "completed_at": "2026-08-31T04:49:51Z",
-      "proof": "Read-only design audit complete. Existing OPRA observation rows carry only paired option/underlying bid-ask and timestamps; wheel selectors require delta, IV, prior volume plus immutable asset/calendar/corporate-action metadata absent from payload. Existing wheel rules/state/risk/order APIs reusable. Existing checkpoint persistence binds one observation chain and stores only hashes, insufficient for synchronized multi-contract wheel state/restart. Minimum faithful path needs expanded immutable OPRA universe snapshots, auxiliary metadata/cost/stress inputs, credential-free deterministic wheel evaluator with self-hashed state/output artifacts, synchronized input-set checkpointing, and internal-only Compose service. Market-open OPRA entitlement/quotes and assignment/call path time cannot be fabricated."
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "alpaca_wheel_build",
+      "project": "trading-v3",
+      "created": "2026-08-31T04:52:40Z",
+      "updated": "2026-08-31T04:52:40Z",
+      "started_at": "2026-08-31T04:52:40Z"
     }
   ]
 }
