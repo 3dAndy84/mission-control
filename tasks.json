@@ -140,13 +140,15 @@
       "id": "capital-v3-receipt-recovery-final-review",
       "title": "capital-v3-receipt-recovery-final-review",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-08-31T03:46:18Z",
-      "updated": "2026-08-31T03:46:18Z",
-      "started_at": "2026-08-31T03:46:18Z"
+      "updated": "2026-08-31T03:46:52Z",
+      "started_at": "2026-08-31T03:46:18Z",
+      "completed_at": "2026-08-31T03:46:52Z",
+      "proof": "--proof"
     }
   ]
 }
