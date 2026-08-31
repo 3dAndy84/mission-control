@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-capital-runtime-infrastructure-uncommitted-",
-      "title": "Review Capital runtime/infrastructure uncommitted diff",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading_v3",
-      "created": "2026-08-31T15:10:24Z",
-      "updated": "2026-08-31T15:10:24Z",
-      "started_at": "2026-08-31T15:10:24Z"
     }
   ]
 }
