@@ -137,32 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "alpaca-health-causal-tests",
-      "title": "alpaca-health-causal-tests",
+      "id": "activate-alpaca-basic-diagnostic",
+      "title": "Activate Alpaca Basic paper diagnostic runtime with zero broker mutations",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T16:11:03Z",
-      "updated": "2026-08-31T16:11:03Z",
-      "started_at": "2026-08-31T16:11:03Z",
-      "completed_at": "2026-08-31T16:11:03Z",
-      "proof": "--proof"
-    },
-    {
-      "id": "verify-causal-alpaca-health-identity-negative-test",
-      "title": "Verify causal Alpaca health identity negative tests",
-      "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
-      "agent": "alpaca_activation_review",
+      "agent": "max",
       "project": "trading-v3",
-      "created": "2026-08-31T16:11:26Z",
-      "updated": "2026-08-31T16:11:53Z",
-      "started_at": "2026-08-31T16:11:26Z",
-      "completed_at": "2026-08-31T16:11:53Z",
-      "proof": "PASS: health identity comparisons are exact; three self-valid causal negative cases independently cover candidate code_hash, candidate simulator_version, and attestation simulator_version. Focused tests 6 passed; Ruff, formatting, and diff-check passed."
+      "created": "2026-08-31T16:14:53Z",
+      "updated": "2026-08-31T16:14:53Z",
+      "started_at": "2026-08-31T16:14:53Z"
     }
   ]
 }
