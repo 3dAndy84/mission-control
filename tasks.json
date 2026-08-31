@@ -147,6 +147,18 @@
       "created": "2026-08-31T03:12:55Z",
       "updated": "2026-08-31T03:12:55Z",
       "started_at": "2026-08-31T03:12:55Z"
+    },
+    {
+      "id": "trading-v3-prospective-shadow-runtime",
+      "title": "Implement continuous prospective-shadow collection runtime and Compose wiring",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "capital_research",
+      "project": "trading-command-center",
+      "created": "2026-08-31T03:13:23Z",
+      "updated": "2026-08-31T03:13:23Z",
+      "started_at": "2026-08-31T03:13:23Z"
     }
   ]
 }
