@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "capital-v3-continuous-collection-review",
-      "title": "capital-v3-continuous-collection-review",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T03:31:27Z",
-      "updated": "2026-08-31T03:31:27Z",
-      "started_at": "2026-08-31T03:31:27Z"
     }
   ]
 }
