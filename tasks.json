@@ -140,13 +140,15 @@
       "id": "alpaca-health-causal-tests",
       "title": "alpaca-health-causal-tests",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-08-31T16:11:03Z",
       "updated": "2026-08-31T16:11:03Z",
-      "started_at": "2026-08-31T16:11:03Z"
+      "started_at": "2026-08-31T16:11:03Z",
+      "completed_at": "2026-08-31T16:11:03Z",
+      "proof": "--proof"
     }
   ]
 }
