@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-alpaca-clock-hardening-diff-in-trading-comm",
-      "title": "Review Alpaca clock hardening diff in trading-command-center",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "trading-command-center",
-      "created": "2026-08-31T04:29:26Z",
-      "updated": "2026-08-31T04:29:26Z",
-      "started_at": "2026-08-31T04:29:26Z"
     }
   ]
 }
