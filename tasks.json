@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "alpaca-wheel-prospective-shadow-core",
-      "title": "Implement Alpaca wheel prospective shadow snapshot and evaluator core",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "alpaca_wheel_build",
-      "project": "trading-v3",
-      "created": "2026-08-31T04:52:40Z",
-      "updated": "2026-08-31T04:52:40Z",
-      "started_at": "2026-08-31T04:52:40Z"
-    },
-    {
-      "id": "trading-v3-capital-market-metadata",
-      "title": "Implement Capital v3 immutable daily market metadata collection",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "capital-metadata",
-      "project": "trading-command-center",
-      "created": "2026-08-31T04:53:40Z",
-      "updated": "2026-08-31T04:53:40Z",
-      "started_at": "2026-08-31T04:53:40Z"
     }
   ]
 }
