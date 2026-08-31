@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "alpaca-diagnostic-activation-blockers",
-      "title": "alpaca-diagnostic-activation-blockers",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T15:39:39Z",
-      "updated": "2026-08-31T15:39:39Z",
-      "started_at": "2026-08-31T15:39:39Z"
     }
   ]
 }
