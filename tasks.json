@@ -149,6 +149,18 @@
       "started_at": "2026-08-31T16:11:03Z",
       "completed_at": "2026-08-31T16:11:03Z",
       "proof": "--proof"
+    },
+    {
+      "id": "verify-causal-alpaca-health-identity-negative-test",
+      "title": "Verify causal Alpaca health identity negative tests",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "alpaca_activation_review",
+      "project": "trading-v3",
+      "created": "2026-08-31T16:11:26Z",
+      "updated": "2026-08-31T16:11:26Z",
+      "started_at": "2026-08-31T16:11:26Z"
     }
   ]
 }
