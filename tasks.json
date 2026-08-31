@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "capital-v3-receipt-recovery-final-review",
-      "title": "capital-v3-receipt-recovery-final-review",
+      "id": "trading-v3-status-clock-normalization",
+      "title": "trading-v3-status-clock-normalization",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-08-31T03:46:18Z",
-      "updated": "2026-08-31T03:46:52Z",
-      "started_at": "2026-08-31T03:46:18Z",
-      "completed_at": "2026-08-31T03:46:52Z",
-      "proof": "--proof"
+      "created": "2026-08-31T03:53:53Z",
+      "updated": "2026-08-31T03:53:53Z",
+      "started_at": "2026-08-31T03:53:53Z"
     }
   ]
 }
