@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-alpaca-v3-diagnostic-activation-diff",
-      "title": "Review Alpaca v3 diagnostic activation diff",
+      "id": "fix-alpaca-diagnostic-checkpoint-schema-persistenc",
+      "title": "Fix Alpaca diagnostic checkpoint schema persistence blocker",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "alpaca_activation_review",
-      "project": "trading-v3",
-      "created": "2026-08-31T15:34:43Z",
-      "updated": "2026-08-31T15:34:43Z",
-      "started_at": "2026-08-31T15:34:43Z"
+      "agent": "Codex",
+      "project": "trading_v3",
+      "created": "2026-08-31T15:36:15Z",
+      "updated": "2026-08-31T15:36:15Z",
+      "started_at": "2026-08-31T15:36:15Z"
     }
   ]
 }
