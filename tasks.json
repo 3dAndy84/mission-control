@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "capital-v3-clock-normalization-review",
-      "title": "capital-v3-clock-normalization-review",
+      "id": "trading-v3-capital-receipt-idempotence",
+      "title": "trading-v3-capital-receipt-idempotence",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-08-31T03:54:33Z",
-      "updated": "2026-08-31T03:55:17Z",
-      "started_at": "2026-08-31T03:54:33Z",
-      "completed_at": "2026-08-31T03:55:17Z",
-      "proof": "--proof"
+      "created": "2026-08-31T03:58:34Z",
+      "updated": "2026-08-31T03:58:34Z",
+      "started_at": "2026-08-31T03:58:34Z"
     }
   ]
 }
