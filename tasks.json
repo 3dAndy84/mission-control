@@ -147,6 +147,18 @@
       "created": "2026-08-31T06:23:20Z",
       "updated": "2026-08-31T06:23:20Z",
       "started_at": "2026-08-31T06:23:20Z"
+    },
+    {
+      "id": "complete-trading-v3-prospective-shadow",
+      "title": "Complete Trading v3 prospective shadow runtimes",
+      "description": "",
+      "status": "in-progress",
+      "priority": "HIGH",
+      "agent": "max",
+      "project": "trading-command-center",
+      "created": "2026-08-31T06:23:51Z",
+      "updated": "2026-08-31T06:23:51Z",
+      "started_at": "2026-08-31T06:23:51Z"
     }
   ]
 }
