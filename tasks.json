@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "trading-v3-read-only-alpaca-option-snapshot-collec",
+      "title": "Trading v3 read-only Alpaca option snapshot collector",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Patch",
+      "project": "trading-command-center",
+      "created": "2026-08-31T00:55:14Z",
+      "updated": "2026-08-31T00:55:14Z",
+      "started_at": "2026-08-31T00:55:14Z"
     }
   ]
 }
