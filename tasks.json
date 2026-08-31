@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "evaluator-role-percent-escape",
-      "title": "evaluator-role-percent-escape",
+      "id": "review-migrate-sql-percent-literal-hotfix",
+      "title": "Review migrate SQL percent-literal hotfix",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T16:33:57Z",
-      "updated": "2026-08-31T16:33:58Z",
-      "started_at": "2026-08-31T16:33:57Z",
-      "completed_at": "2026-08-31T16:33:58Z",
-      "proof": "--proof"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "alpaca_activation_review",
+      "project": "trading-v3",
+      "created": "2026-08-31T16:34:27Z",
+      "updated": "2026-08-31T16:34:27Z",
+      "started_at": "2026-08-31T16:34:27Z"
     }
   ]
 }
