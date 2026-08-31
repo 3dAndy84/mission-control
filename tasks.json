@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-credential-free-evaluator-persistence-contract",
+      "title": "Add credential-free evaluator persistence contract to Trading v3 specification",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "trading-v3",
+      "created": "2026-08-31T01:21:05Z",
+      "updated": "2026-08-31T01:21:05Z",
+      "started_at": "2026-08-31T01:21:05Z"
     }
   ]
 }
