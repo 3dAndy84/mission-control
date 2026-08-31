@@ -147,6 +147,18 @@
       "created": "2026-08-31T04:42:24Z",
       "updated": "2026-08-31T04:42:24Z",
       "started_at": "2026-08-31T04:42:24Z"
+    },
+    {
+      "id": "trading-v3-completion-audit",
+      "title": "trading-v3-completion-audit",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-31T04:43:11Z",
+      "updated": "2026-08-31T04:43:11Z",
+      "started_at": "2026-08-31T04:43:11Z"
     }
   ]
 }
