@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-v3-capital-all-ten-pipeline",
-      "title": "Implement generic all-ten Capital v3 research pipeline",
+      "id": "review-capital-runtime-infrastructure-uncommitted-",
+      "title": "Review Capital runtime/infrastructure uncommitted diff",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "codex",
-      "project": "trading-v3",
-      "created": "2026-08-31T15:06:08Z",
-      "updated": "2026-08-31T15:06:08Z",
-      "started_at": "2026-08-31T15:06:08Z"
+      "agent": "Codex",
+      "project": "trading_v3",
+      "created": "2026-08-31T15:10:24Z",
+      "updated": "2026-08-31T15:10:24Z",
+      "started_at": "2026-08-31T15:10:24Z"
     }
   ]
 }
