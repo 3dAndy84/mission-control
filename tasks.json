@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "add-credential-free-evaluator-persistence-contract",
-      "title": "Add credential-free evaluator persistence contract to Trading v3 specification",
+      "id": "trading-v3-bulk-observation-spool-append",
+      "title": "Trading v3 bulk immutable observation spool append",
       "description": "",
-      "status": "done",
-      "priority": "medium",
+      "status": "in-progress",
+      "priority": "high",
       "agent": "Codex",
       "project": "trading-v3",
-      "created": "2026-08-31T01:21:05Z",
-      "updated": "2026-08-31T01:21:37Z",
-      "started_at": "2026-08-31T01:21:05Z",
-      "completed_at": "2026-08-31T01:21:37Z",
-      "proof": "Added credential-free append-only Postgres receipt/checkpoint contract to TRADING_V3_SPEC.md under Qualified observation spool; preserved concurrent Alpaca/Capital spec changes; git diff --check passed; no commit."
+      "created": "2026-08-31T01:29:11Z",
+      "updated": "2026-08-31T01:29:11Z",
+      "started_at": "2026-08-31T01:29:11Z"
     }
   ]
 }
