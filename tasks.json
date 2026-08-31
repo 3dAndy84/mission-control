@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-alpaca-v3-shadow-review",
-      "title": "Fix Alpaca v3 shadow review blockers",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-v3",
-      "created": "2026-08-31T06:27:50Z",
-      "updated": "2026-08-31T06:27:50Z",
-      "started_at": "2026-08-31T06:27:50Z"
     }
   ]
 }
