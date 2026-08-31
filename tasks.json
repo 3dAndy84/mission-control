@@ -140,13 +140,15 @@
       "id": "alpaca-registration-lazy-capital",
       "title": "alpaca-registration-lazy-capital",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-08-31T16:16:22Z",
-      "updated": "2026-08-31T16:16:22Z",
-      "started_at": "2026-08-31T16:16:22Z"
+      "updated": "2026-08-31T16:16:23Z",
+      "started_at": "2026-08-31T16:16:22Z",
+      "completed_at": "2026-08-31T16:16:23Z",
+      "proof": "--proof"
     }
   ]
 }
