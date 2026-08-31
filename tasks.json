@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-migrate-sql-text-cast-hotfix",
-      "title": "Review migrate SQL text-cast hotfix",
+      "id": "review-evaluator-checkpoint-legacy-constraint-migr",
+      "title": "Review evaluator checkpoint legacy constraint migration",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
       "agent": "alpaca_activation_review",
       "project": "trading-v3",
-      "created": "2026-08-31T16:39:21Z",
-      "updated": "2026-08-31T16:40:00Z",
-      "started_at": "2026-08-31T16:39:21Z",
-      "completed_at": "2026-08-31T16:40:00Z",
-      "proof": "PASS: explicit text casts resolve PostgreSQL format(any) parameter-type inference while preserving bound parameters and percent-literal escaping. Psycopg adapter produced percent-L with positional parameter text cast; secret remained parameterized. Focused test, Ruff, formatting, and staged diff-check passed."
+      "created": "2026-08-31T16:45:18Z",
+      "updated": "2026-08-31T16:45:18Z",
+      "started_at": "2026-08-31T16:45:18Z"
     }
   ]
 }
