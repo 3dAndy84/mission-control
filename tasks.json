@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-alpaca-packaging-import-isolation-fix",
-      "title": "Review Alpaca packaging import isolation fix",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "alpaca_activation_review",
-      "project": "trading-v3",
-      "created": "2026-08-31T16:20:51Z",
-      "updated": "2026-08-31T16:20:51Z",
-      "started_at": "2026-08-31T16:20:51Z"
     }
   ]
 }
