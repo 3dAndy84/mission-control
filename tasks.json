@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "activate-alpaca-basic-diagnostic",
-      "title": "Activate Alpaca Basic paper diagnostic runtime with zero broker mutations",
+      "id": "alpaca-registration-lazy-capital",
+      "title": "alpaca-registration-lazy-capital",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
+      "priority": "medium",
       "agent": "max",
-      "project": "trading-v3",
-      "created": "2026-08-31T16:14:53Z",
-      "updated": "2026-08-31T16:14:53Z",
-      "started_at": "2026-08-31T16:14:53Z"
+      "project": "general",
+      "created": "2026-08-31T16:16:22Z",
+      "updated": "2026-08-31T16:16:22Z",
+      "started_at": "2026-08-31T16:16:22Z"
     }
   ]
 }
