@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "independent-review-capital-research-validation-dif",
-      "title": "Independent review: Capital research validation diff",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "trading_v3",
-      "created": "2026-08-31T15:21:59Z",
-      "updated": "2026-08-31T15:21:59Z",
-      "started_at": "2026-08-31T15:21:59Z"
     }
   ]
 }
