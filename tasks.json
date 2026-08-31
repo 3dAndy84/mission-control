@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-v3-status-clock-normalization",
-      "title": "trading-v3-status-clock-normalization",
+      "id": "capital-v3-clock-normalization-review",
+      "title": "capital-v3-clock-normalization-review",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-08-31T03:53:53Z",
-      "updated": "2026-08-31T03:53:53Z",
-      "started_at": "2026-08-31T03:53:53Z"
+      "created": "2026-08-31T03:54:33Z",
+      "updated": "2026-08-31T03:54:33Z",
+      "started_at": "2026-08-31T03:54:33Z"
     }
   ]
 }
