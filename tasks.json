@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "determine-exact-activation-path-for-alpaca-paper-a",
+      "title": "Determine exact activation path for Alpaca paper and Capital demo bots",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-v3",
+      "created": "2026-08-31T17:07:44Z",
+      "updated": "2026-08-31T17:07:44Z",
+      "started_at": "2026-08-31T17:07:44Z"
     }
   ]
 }
