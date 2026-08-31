@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "trading-v3-receipt-recovery",
-      "title": "trading-v3-receipt-recovery",
+      "id": "capital-v3-receipt-recovery-final-review",
+      "title": "capital-v3-receipt-recovery-final-review",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "general",
-      "created": "2026-08-31T03:45:17Z",
-      "updated": "2026-08-31T03:45:17Z",
-      "started_at": "2026-08-31T03:45:17Z"
+      "created": "2026-08-31T03:46:18Z",
+      "updated": "2026-08-31T03:46:18Z",
+      "started_at": "2026-08-31T03:46:18Z"
     }
   ]
 }
