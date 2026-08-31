@@ -140,12 +140,12 @@
       "id": "verify-final-alpaca-diagnostic-health-identity-fix",
       "title": "Verify final Alpaca diagnostic health identity fix",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "alpaca_activation_review",
       "project": "trading-v3",
       "created": "2026-08-31T16:08:24Z",
-      "updated": "2026-08-31T16:08:24Z",
+      "updated": "2026-08-31T16:09:25Z",
       "started_at": "2026-08-31T16:08:24Z"
     }
   ]
