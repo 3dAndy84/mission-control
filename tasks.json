@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "capital-v3-collection-remediation-review",
+      "title": "capital-v3-collection-remediation-review",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-08-31T03:40:38Z",
+      "updated": "2026-08-31T03:40:38Z",
+      "started_at": "2026-08-31T03:40:38Z"
     }
   ]
 }
