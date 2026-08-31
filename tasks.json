@@ -140,13 +140,15 @@
       "id": "evaluator-role-percent-escape",
       "title": "evaluator-role-percent-escape",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-08-31T16:33:57Z",
-      "updated": "2026-08-31T16:33:57Z",
-      "started_at": "2026-08-31T16:33:57Z"
+      "updated": "2026-08-31T16:33:58Z",
+      "started_at": "2026-08-31T16:33:57Z",
+      "completed_at": "2026-08-31T16:33:58Z",
+      "proof": "--proof"
     }
   ]
 }
