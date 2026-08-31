@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "trading-v3-capital-evaluator-bootstrap-persistent-",
-      "title": "Trading v3 Capital evaluator bootstrap, persistent priority rate gate, and metadata supervisor",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Patch",
-      "project": "trading-command-center",
-      "created": "2026-08-31T06:19:00Z",
-      "updated": "2026-08-31T06:19:00Z",
-      "started_at": "2026-08-31T06:19:00Z"
     }
   ]
 }
