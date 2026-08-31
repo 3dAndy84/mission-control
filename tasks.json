@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "alpaca-health-identity-gap",
-      "title": "alpaca-health-identity-gap",
+      "id": "verify-final-alpaca-diagnostic-health-identity-fix",
+      "title": "Verify final Alpaca diagnostic health identity fix",
       "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "max",
-      "project": "general",
-      "created": "2026-08-31T16:07:09Z",
-      "updated": "2026-08-31T16:07:09Z",
-      "started_at": "2026-08-31T16:07:09Z",
-      "completed_at": "2026-08-31T16:07:09Z",
-      "proof": "--proof"
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "alpaca_activation_review",
+      "project": "trading-v3",
+      "created": "2026-08-31T16:08:24Z",
+      "updated": "2026-08-31T16:08:24Z",
+      "started_at": "2026-08-31T16:08:24Z"
     }
   ]
 }
