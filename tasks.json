@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "finish-trading-v3-capital-shadow-infrastructure",
-      "title": "Finish Trading v3 Capital shadow infrastructure",
+      "id": "fix-alpaca-v3-shadow-review",
+      "title": "Fix Alpaca v3 shadow review blockers",
       "description": "",
       "status": "in-progress",
       "priority": "high",
       "agent": "codex",
-      "project": "trading-command-center",
-      "created": "2026-08-31T06:23:20Z",
-      "updated": "2026-08-31T06:23:20Z",
-      "started_at": "2026-08-31T06:23:20Z"
-    },
-    {
-      "id": "complete-trading-v3-prospective-shadow",
-      "title": "Complete Trading v3 prospective shadow runtimes",
-      "description": "",
-      "status": "in-progress",
-      "priority": "HIGH",
-      "agent": "max",
-      "project": "trading-command-center",
-      "created": "2026-08-31T06:23:51Z",
-      "updated": "2026-08-31T06:23:51Z",
-      "started_at": "2026-08-31T06:23:51Z"
+      "project": "trading-v3",
+      "created": "2026-08-31T06:27:50Z",
+      "updated": "2026-08-31T06:27:50Z",
+      "started_at": "2026-08-31T06:27:50Z"
     }
   ]
 }
