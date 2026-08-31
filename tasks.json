@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "alpaca-indicative-diagnostic-runtime",
+      "title": "Implement Alpaca Basic indicative diagnostic-only runtime",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "trading-v3",
+      "created": "2026-08-31T15:05:46Z",
+      "updated": "2026-08-31T15:05:46Z",
+      "started_at": "2026-08-31T15:05:46Z"
     }
   ]
 }
