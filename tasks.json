@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "final-re-review-iltt-notice-guard-after-flaky-test",
-      "title": "Final re-review ILTT notice guard after flaky test fix",
-      "description": "",
-      "status": "done",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "automatexm",
-      "created": "2026-09-02T16:06:10Z",
-      "updated": "2026-09-02T16:06:56Z",
-      "started_at": "2026-09-02T16:06:10Z",
-      "completed_at": "2026-09-02T16:06:56Z",
-      "proof": "Scoped final re-review only. Diff shows same product logic as prior approved guard/retry patch plus test hardening. node --test tests/iltt-scheduled-notice-guard.test.js: 7/7 pass. npm --prefix automatexm/n8n/iltt-trends test: 58/58 pass. Generated workflow inspection: exactly four guarded sends have retryOnFail=false, maxTries absent, continueOnFail=false; non-guarded httpRequest retry fields unchanged."
     }
   ]
 }
