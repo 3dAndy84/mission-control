@@ -135,20 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-recurring-missing-final-summary-fallback-and-d",
-      "title": "Reverify and close recurring gateway watchdog fix",
-      "description": "",
-      "status": "done",
-      "priority": "high",
-      "agent": "infra",
-      "project": "infrastructure",
-      "created": "2026-09-02T17:03:36Z",
-      "updated": "2026-09-02T17:03:37Z",
-      "started_at": "2026-09-02T17:03:36Z",
-      "completed_at": "2026-09-02T17:03:37Z",
-      "proof": "Reverified 2026-09-02: commit f9693bf31d0e3229fd92153c4bd86d37693bb098 exists; tests/openclaw-watchdog.test.sh passes; http://127.0.0.1:18789/ returns 200; clawdbot-gateway.service active/running with NRestarts=0 since 2026-09-02 02:47:54 AST and sole listener PID 126779."
     }
   ]
 }
