@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-recurring-missing-final-summary-fallback-and-d",
+      "title": "Fix recurring missing-final-summary fallback and duplicate delivery",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-09-02T01:21:00Z",
+      "updated": "2026-09-02T01:21:00Z",
+      "started_at": "2026-09-02T01:21:00Z"
     }
   ]
 }
