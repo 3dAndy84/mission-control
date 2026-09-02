@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "repair-n8n-restart-watchdog-and-prevent-duplicate-",
+      "title": "Harden ILTT scheduled notice guard retry policy and integration proof",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "iltt",
+      "created": "2026-09-02T15:57:47Z",
+      "updated": "2026-09-02T15:57:47Z",
+      "started_at": "2026-09-02T15:57:47Z"
     }
   ]
 }
