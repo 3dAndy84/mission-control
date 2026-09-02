@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "repair-n8n-restart-watchdog-and-prevent-duplicate-",
+      "title": "Stabilize ILTT PostgreSQL claim integration test",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "iltt",
+      "created": "2026-09-02T16:03:18Z",
+      "updated": "2026-09-02T16:03:18Z",
+      "started_at": "2026-09-02T16:03:18Z"
     }
   ]
 }
