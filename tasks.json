@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "deploy-iltt-daily-notice-idempotency-guard",
-      "title": "Deploy ILTT outbound notice idempotency guard",
+      "id": "fix-recurring-missing-final-summary-fallback-and-d",
+      "title": "Reverify and close recurring gateway watchdog fix",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Infra",
-      "project": "general",
-      "created": "2026-09-02T16:11:06Z",
-      "updated": "2026-09-02T16:11:06Z",
-      "started_at": "2026-09-02T16:11:06Z"
+      "agent": "infra",
+      "project": "infrastructure",
+      "created": "2026-09-02T17:03:36Z",
+      "updated": "2026-09-02T17:03:36Z",
+      "started_at": "2026-09-02T17:03:36Z"
     }
   ]
 }
