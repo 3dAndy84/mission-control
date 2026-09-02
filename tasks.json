@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "diagnose-three-duplicate-iltt-bot-messages-sent-th",
-      "title": "Diagnose three duplicate ILTT bot messages sent this morning",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "iltt-sick-leave",
-      "created": "2026-09-02T12:16:24Z",
-      "updated": "2026-09-02T12:16:51Z",
-      "started_at": "2026-09-02T12:16:24Z"
     }
   ]
 }
