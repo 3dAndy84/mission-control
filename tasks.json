@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "diagnose-recurring-iltt-duplicate-sick-leave-notif",
-      "title": "Diagnose recurring ILTT duplicate sick-leave notifications after idempotency rollout",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "iltt-sick-leave",
-      "created": "2026-09-05T02:41:10Z",
-      "updated": "2026-09-05T02:41:29Z",
-      "started_at": "2026-09-05T02:41:10Z"
-    },
-    {
-      "id": "fix-openclaw-no-response-20260905",
-      "title": "Diagnose and restore unresponsive OpenClaw Telegram bot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "infra",
-      "project": "openclaw",
-      "created": "2026-09-05T02:41:41Z",
-      "updated": "2026-09-05T02:41:41Z",
-      "started_at": "2026-09-05T02:41:41Z"
     }
   ]
 }
