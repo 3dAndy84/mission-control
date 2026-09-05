@@ -147,6 +147,18 @@
       "created": "2026-09-05T02:41:10Z",
       "updated": "2026-09-05T02:41:29Z",
       "started_at": "2026-09-05T02:41:10Z"
+    },
+    {
+      "id": "fix-openclaw-no-response-20260905",
+      "title": "Diagnose and restore unresponsive OpenClaw Telegram bot",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "infra",
+      "project": "openclaw",
+      "created": "2026-09-05T02:41:41Z",
+      "updated": "2026-09-05T02:41:41Z",
+      "started_at": "2026-09-05T02:41:41Z"
     }
   ]
 }
