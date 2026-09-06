@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "back-up-and-update-n8n-to-latest-stable",
-      "title": "Back up and update n8n to latest stable",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "infrastructure",
-      "created": "2026-09-06T20:17:45Z",
-      "updated": "2026-09-06T20:17:45Z",
-      "started_at": "2026-09-06T20:17:45Z"
     }
   ]
 }
