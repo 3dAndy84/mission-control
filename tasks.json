@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-black-screen-on-n8n-website",
+      "title": "Fix black screen on n8n website",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-09-06T20:11:17Z",
+      "updated": "2026-09-06T20:11:17Z",
+      "started_at": "2026-09-06T20:11:17Z"
     }
   ]
 }
