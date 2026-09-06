@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "upgrade-n8n-postgresql-from-16-to-17-with-rollback",
+      "title": "Upgrade n8n PostgreSQL from 16 to 17 with rollback backup",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-09-06T20:31:40Z",
+      "updated": "2026-09-06T20:31:40Z",
+      "started_at": "2026-09-06T20:31:40Z"
     }
   ]
 }
