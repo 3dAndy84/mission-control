@@ -140,13 +140,15 @@
       "id": "implement-case-screening-postgresql-17-installer-a",
       "title": "Implement Case Screening PostgreSQL 17 installer and safe upgrades",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-09-07T18:27:07Z",
       "updated": "2026-09-07T18:27:07Z",
-      "started_at": "2026-09-07T18:27:07Z"
+      "started_at": "2026-09-07T18:27:07Z",
+      "completed_at": "2026-09-07T18:27:07Z",
+      "proof": "Local commit a1c1ce0; PG17 mandatory 359 Node + 25 installer + 38 OCR tests passed, zero required skips; full client installation/OCR/exports/restore/update/rollback/browser/session rehearsal passed; audit 0; 6 SBOMs; 18 gate controls; 135 transfer checksums verified. Evidence: case-screening-app/docs/postgresql-17.md and deliverables/case-screening-pg17-20260907. No deployment or Git push."
     }
   ]
 }
