@@ -137,28 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-client-release-documentation-only",
-      "title": "Case Screening client release documentation only",
+      "id": "case-screening-no-git-releases",
+      "title": "Add no-Git client releases for Case Screening",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "codex",
-      "project": "case-screening",
-      "created": "2026-09-07T20:13:17Z",
-      "updated": "2026-09-07T20:13:17Z",
-      "started_at": "2026-09-07T20:13:17Z"
-    },
-    {
-      "id": "read-only-full-review-case-screening-no-git-update",
-      "title": "Read-only FULL review: case-screening no-Git update engine",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
+      "priority": "high",
       "agent": "Codex",
-      "project": "case-screening-app",
-      "created": "2026-09-07T20:13:22Z",
-      "updated": "2026-09-07T20:13:22Z",
-      "started_at": "2026-09-07T20:13:22Z"
+      "project": "case-screening",
+      "created": "2026-09-07T20:41:21Z",
+      "updated": "2026-09-07T20:41:21Z",
+      "started_at": "2026-09-07T20:41:21Z"
     }
   ]
 }
