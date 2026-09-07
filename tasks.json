@@ -140,12 +140,12 @@
       "id": "case-screening-no-git-releases",
       "title": "Add no-Git client releases for Case Screening",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening",
       "created": "2026-09-07T20:41:21Z",
-      "updated": "2026-09-07T20:41:21Z",
+      "updated": "2026-09-07T20:41:33Z",
       "started_at": "2026-09-07T20:41:21Z"
     }
   ]
