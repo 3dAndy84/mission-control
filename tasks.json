@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "implement-case-screening-postgresql-17-installer-a",
+      "title": "Implement Case Screening PostgreSQL 17 installer and safe upgrades",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-09-07T17:23:03Z",
+      "updated": "2026-09-07T17:23:03Z",
+      "started_at": "2026-09-07T17:23:03Z"
     }
   ]
 }
