@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "create-new-codex-reauthentication-for-openai",
+      "title": "Create new Codex reauthentication for OpenAI",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "openclaw",
+      "created": "2026-09-07T16:31:24Z",
+      "updated": "2026-09-07T16:31:24Z",
+      "started_at": "2026-09-07T16:31:24Z"
     }
   ]
 }
