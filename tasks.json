@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-no-git-releases",
-      "title": "Add no-Git client releases for Case Screening",
+      "id": "implement-no-git-client-update-rollback-engine",
+      "title": "Implement no-Git client update rollback engine",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening",
-      "created": "2026-09-07T19:55:59Z",
-      "updated": "2026-09-07T19:55:59Z",
-      "started_at": "2026-09-07T19:55:59Z"
+      "priority": "medium",
+      "agent": "codex",
+      "project": "case-screening-app",
+      "created": "2026-09-07T19:58:21Z",
+      "updated": "2026-09-07T19:58:21Z",
+      "started_at": "2026-09-07T19:58:21Z"
     }
   ]
 }
