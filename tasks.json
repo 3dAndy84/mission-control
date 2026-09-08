@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "prevent-recurring-duplicate-codex-app-server-confl",
+      "title": "Prevent recurring duplicate Codex app-server conflict",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-09-08T16:49:11Z",
+      "updated": "2026-09-08T16:49:11Z",
+      "started_at": "2026-09-08T16:49:11Z"
     }
   ]
 }
