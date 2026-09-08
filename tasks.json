@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "clear-stale-codex-app-session-lock",
-      "title": "Clear stale Codex app session lock",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
-      "project": "infrastructure",
-      "created": "2026-09-08T14:59:18Z",
-      "updated": "2026-09-08T14:59:18Z",
-      "started_at": "2026-09-08T14:59:18Z"
     }
   ]
 }
