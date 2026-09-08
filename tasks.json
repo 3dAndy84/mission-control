@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-no-git-releases",
-      "title": "Add no-Git client releases for Case Screening",
+      "id": "clear-stale-codex-app-session-lock",
+      "title": "Clear stale Codex app session lock",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening",
-      "created": "2026-09-08T14:49:48Z",
-      "updated": "2026-09-08T14:49:48Z",
-      "started_at": "2026-09-08T14:49:48Z",
-      "completed_at": "2026-09-08T14:49:48Z",
-      "proof": "Checker fixed and reviewed: .agents commit 43745da, 25 regressions passed. App release commit 1b2064d; normal commit hook passed without bypass; updater39 and package19 checks passed. Verified client archive: deliverables/case-screening-no-git-0.1.1-20260908/case-screening-v0.1.1-transfer.tar.gz; SHA256 ef4650940933608dc0159672484187e04bd674b001b9782db08765c131b4e3f8; strict updater validation137 sourcefiles and all delivery checksums passed. No push/deploy; live services unchanged."
+      "agent": "Max",
+      "project": "infrastructure",
+      "created": "2026-09-08T14:59:18Z",
+      "updated": "2026-09-08T14:59:18Z",
+      "started_at": "2026-09-08T14:59:18Z"
     }
   ]
 }
