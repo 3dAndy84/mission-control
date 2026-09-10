@@ -140,7 +140,7 @@
       "id": "case-screening-host-bootstrap",
       "title": "Automate clean Ubuntu VM prerequisites for Case Screening",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening",
