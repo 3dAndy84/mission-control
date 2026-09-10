@@ -147,6 +147,18 @@
       "created": "2026-09-10T22:06:48Z",
       "updated": "2026-09-10T22:06:48Z",
       "started_at": "2026-09-10T22:06:48Z"
+    },
+    {
+      "id": "case-screening-internal-online-check",
+      "title": "Verify internal Case Screening installation with internet access",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Codex",
+      "project": "case-screening",
+      "created": "2026-09-10T22:07:47Z",
+      "updated": "2026-09-10T22:07:47Z",
+      "started_at": "2026-09-10T22:07:47Z"
     }
   ]
 }
