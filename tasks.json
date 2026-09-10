@@ -140,7 +140,7 @@
       "id": "case-screening-private-distribution",
       "title": "Prepare private client distribution for Case Screening",
       "description": "",
-      "status": "in-progress",
+      "status": "blocked",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening",
