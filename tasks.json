@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "case-screening-dependency-one-line-install",
-      "title": "Patch Case Screening upload/mail dependencies and verify one-command setup",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "case-screening",
-      "created": "2026-09-11T19:02:43Z",
-      "updated": "2026-09-11T19:02:43Z",
-      "started_at": "2026-09-11T19:02:43Z"
     }
   ]
 }
