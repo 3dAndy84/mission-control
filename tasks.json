@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "case-screening-host-bootstrap",
-      "title": "Automate clean Ubuntu VM prerequisites for Case Screening",
+      "id": "case-screening-dependency-one-line-install",
+      "title": "Patch Case Screening upload/mail dependencies and verify one-command setup",
       "description": "",
-      "status": "blocked",
+      "status": "in-progress",
       "priority": "high",
       "agent": "Codex",
       "project": "case-screening",
-      "created": "2026-09-10T22:51:28Z",
-      "updated": "2026-09-10T22:51:28Z",
-      "started_at": "2026-09-10T22:51:28Z"
+      "created": "2026-09-11T18:52:49Z",
+      "updated": "2026-09-11T18:52:49Z",
+      "started_at": "2026-09-11T18:52:49Z"
     }
   ]
 }
