@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "fix-semantic-memory-index-configuration",
+      "title": "Fix semantic memory index configuration",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "ops",
+      "project": "openclaw",
+      "created": "2026-09-12T18:30:18Z",
+      "updated": "2026-09-12T18:30:18Z",
+      "started_at": "2026-09-12T18:30:18Z"
     }
   ]
 }
