@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "fix-semantic-memory-index-configuration",
-      "title": "Fix semantic memory index configuration",
+      "id": "implement-saba-situational-awareness-dashboard-and",
+      "title": "Implement Saba situational awareness dashboard and Telegram briefing pilot with OpenAI Responses API",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "ops",
-      "project": "openclaw",
-      "created": "2026-09-12T18:30:18Z",
-      "updated": "2026-09-12T18:30:18Z",
-      "started_at": "2026-09-12T18:30:18Z"
+      "agent": "Max",
+      "project": "saba-awareness",
+      "created": "2026-09-16T23:15:44Z",
+      "updated": "2026-09-16T23:15:44Z",
+      "started_at": "2026-09-16T23:15:44Z"
     }
   ]
 }
