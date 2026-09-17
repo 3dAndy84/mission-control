@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "connect-and-activate-saba-n8n-automation-with-veri",
+      "title": "Connect and activate Saba n8n automation with verified private jobs",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "saba-awareness",
+      "created": "2026-09-17T02:02:11Z",
+      "updated": "2026-09-17T02:02:11Z",
+      "started_at": "2026-09-17T02:02:11Z"
     }
   ]
 }
