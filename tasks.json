@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "saba-seasonal-mission-control",
-      "title": "Refine Saba mission control, seasonal NHC coverage, briefing updates, and source reliability",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-17T13:29:42Z",
-      "updated": "2026-09-17T13:29:42Z",
-      "started_at": "2026-09-17T13:29:42Z"
     }
   ]
 }
