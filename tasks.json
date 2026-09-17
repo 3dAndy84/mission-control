@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "saba-yesterday-briefing",
+      "title": "Add 16 September briefing to Saba briefing archive",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "infra",
+      "project": "saba-awareness",
+      "created": "2026-09-17T23:29:01Z",
+      "updated": "2026-09-17T23:29:01Z",
+      "started_at": "2026-09-17T23:29:01Z"
     }
   ]
 }
