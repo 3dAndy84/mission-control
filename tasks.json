@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "saba-consolidate-fresh-source-filter",
-      "title": "Consolidate Saba n8n workflows and filter fresh relevant sources before AI",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-17T02:29:30Z",
-      "updated": "2026-09-17T02:29:30Z",
-      "started_at": "2026-09-17T02:29:30Z"
     }
   ]
 }
