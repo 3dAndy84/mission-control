@@ -140,13 +140,15 @@
       "id": "connect-and-activate-saba-n8n-automation-with-veri",
       "title": "Connect and activate Saba n8n automation with verified private jobs",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "saba-awareness",
       "created": "2026-09-17T02:26:20Z",
       "updated": "2026-09-17T02:26:20Z",
-      "started_at": "2026-09-17T02:26:20Z"
+      "started_at": "2026-09-17T02:26:20Z",
+      "completed_at": "2026-09-17T02:26:20Z",
+      "proof": "saba-awareness/ops/N8N-SETUP.md: 4 active Saba schedules; timer executions 18793 and 18794; 81 retained source records; duplicate run 18792 added 0; 33 tests and local mobile QA passed. AI blocked by exhausted OpenAI credits; Telegram delivery inactive pending dedicated bot; coverage limitations documented."
     }
   ]
 }
