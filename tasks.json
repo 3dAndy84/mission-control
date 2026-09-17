@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "fix-remaining-saba-awareness-p1-review-blockers",
-      "title": "Fix remaining SABA awareness P1 review blockers",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "Codex",
-      "project": "saba-awareness",
-      "created": "2026-09-17T00:04:01Z",
-      "updated": "2026-09-17T00:04:01Z",
-      "started_at": "2026-09-17T00:04:01Z"
     }
   ]
 }
