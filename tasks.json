@@ -141,12 +141,12 @@
       "title": "Connect and activate Saba n8n automation with verified private jobs",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "Max",
+      "priority": "medium",
+      "agent": "max",
       "project": "saba-awareness",
-      "created": "2026-09-17T02:02:11Z",
-      "updated": "2026-09-17T02:02:11Z",
-      "started_at": "2026-09-17T02:02:11Z"
+      "created": "2026-09-17T02:06:12Z",
+      "updated": "2026-09-17T02:06:12Z",
+      "started_at": "2026-09-17T02:06:12Z"
     }
   ]
 }
