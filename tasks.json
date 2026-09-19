@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-saba-source-registry-additions",
-      "title": "Review Saba source registry additions",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Codex",
-      "project": "saba-awareness",
-      "created": "2026-09-19T13:29:54Z",
-      "updated": "2026-09-19T13:29:54Z",
-      "started_at": "2026-09-19T13:29:54Z"
     }
   ]
 }
