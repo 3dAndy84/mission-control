@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "add-cura-ao-newspaper-sources",
+      "title": "Add Curaçao newspaper sources",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "saba-awareness",
+      "created": "2026-09-19T14:23:23Z",
+      "updated": "2026-09-19T14:23:23Z",
+      "started_at": "2026-09-19T14:23:23Z"
     }
   ]
 }
