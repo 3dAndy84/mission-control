@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "refresh-today-s-briefing-from-all-sources",
+      "title": "Refresh today's briefing from all sources",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "saba-awareness",
+      "created": "2026-09-19T14:33:46Z",
+      "updated": "2026-09-19T14:33:46Z",
+      "started_at": "2026-09-19T14:33:46Z"
     }
   ]
 }
