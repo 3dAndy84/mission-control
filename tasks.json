@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "assess-whether-jev-from-typesafe-ai-benefits-curre",
-      "title": "Assess whether Jev from TypeSafe AI benefits current apps",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Max",
-      "project": "architecture",
-      "created": "2026-09-19T23:26:13Z",
-      "updated": "2026-09-19T23:26:13Z",
-      "started_at": "2026-09-19T23:26:13Z"
     }
   ]
 }
