@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "add-cura-ao-newspaper-sources",
-      "title": "Add Curaçao newspaper sources",
+      "id": "review-cura-ao-source-additions",
+      "title": "Review Curaçao source additions",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
-      "agent": "max",
+      "agent": "Codex",
       "project": "saba-awareness",
-      "created": "2026-09-19T14:23:23Z",
-      "updated": "2026-09-19T14:23:23Z",
-      "started_at": "2026-09-19T14:23:23Z"
+      "created": "2026-09-19T14:25:22Z",
+      "updated": "2026-09-19T14:25:22Z",
+      "started_at": "2026-09-19T14:25:22Z"
     }
   ]
 }
