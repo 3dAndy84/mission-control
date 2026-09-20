@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "independent-review-release10-risk-aliases",
-      "title": "Classify bounded CI and release YAML basenames as critical",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "patch",
-      "project": "independent-review",
-      "created": "2026-09-20T06:41:31Z",
-      "updated": "2026-09-20T06:41:31Z",
-      "started_at": "2026-09-20T06:41:31Z"
     }
   ]
 }
