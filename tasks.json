@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "implement-independent-review-pipeline",
-      "title": "Implement independent review pipeline",
+      "id": "implement-risk-based-independent-review-pipeline-p",
+      "title": "Implement risk-based independent review pipeline pilot",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "max",
+      "agent": "Patch",
       "project": "workspace",
-      "created": "2026-09-20T03:23:40Z",
-      "updated": "2026-09-20T03:23:40Z",
-      "started_at": "2026-09-20T03:23:40Z"
+      "created": "2026-09-20T03:24:24Z",
+      "updated": "2026-09-20T03:24:24Z",
+      "started_at": "2026-09-20T03:24:24Z"
     }
   ]
 }
