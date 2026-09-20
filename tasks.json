@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "independent-review-github-gate-release-audit",
-      "title": "Independent review GitHub gate release audit",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "workspace",
-      "created": "2026-09-20T04:01:41Z",
-      "updated": "2026-09-20T04:01:41Z",
-      "started_at": "2026-09-20T04:01:41Z"
     }
   ]
 }
