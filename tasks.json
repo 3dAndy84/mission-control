@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "independent-review-release8-hardening",
+      "title": "Require singular reviewer identities and expand secret CI risk aliases",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "independent-review",
+      "created": "2026-09-20T06:14:58Z",
+      "updated": "2026-09-20T06:14:58Z",
+      "started_at": "2026-09-20T06:14:58Z"
     }
   ]
 }
