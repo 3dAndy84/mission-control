@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "independent-review-release11-git-evidence",
+      "title": "Derive risk paths from immutable Git trees",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "independent-review",
+      "created": "2026-09-20T06:48:45Z",
+      "updated": "2026-09-20T06:48:45Z",
+      "started_at": "2026-09-20T06:48:45Z"
     }
   ]
 }
