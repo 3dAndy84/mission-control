@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "independent-review-release14-auth-chains",
-      "title": "Bind push ledger to authenticated sender IDs and define cumulative review chain",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "patch",
-      "project": "independent-review",
-      "created": "2026-09-20T07:40:30Z",
-      "updated": "2026-09-20T07:40:30Z",
-      "started_at": "2026-09-20T07:40:30Z"
     }
   ]
 }
