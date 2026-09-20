@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "independent-review-release13-ledger-chain",
-      "title": "Redesign independent review participant ledger as cumulative branch mutation chain",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "patch",
-      "project": "independent-review",
-      "created": "2026-09-20T07:24:00Z",
-      "updated": "2026-09-20T07:24:00Z",
-      "started_at": "2026-09-20T07:24:00Z"
     }
   ]
 }
