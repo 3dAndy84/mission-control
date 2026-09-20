@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "independent-review-release5-hardening",
+      "title": "Harden review gate policy and enum validation",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "independent-review",
+      "created": "2026-09-20T05:26:14Z",
+      "updated": "2026-09-20T05:26:14Z",
+      "started_at": "2026-09-20T05:26:14Z"
     }
   ]
 }
