@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "implement-risk-based-independent-review-pipeline-p",
-      "title": "Implement risk-based independent review pipeline pilot",
+      "id": "independent-review-github-gate-release-audit",
+      "title": "Independent review GitHub gate release audit",
       "description": "",
       "status": "in-progress",
       "priority": "high",
-      "agent": "Patch",
+      "agent": "codex",
       "project": "workspace",
-      "created": "2026-09-20T03:24:24Z",
-      "updated": "2026-09-20T03:24:24Z",
-      "started_at": "2026-09-20T03:24:24Z"
+      "created": "2026-09-20T04:01:41Z",
+      "updated": "2026-09-20T04:01:41Z",
+      "started_at": "2026-09-20T04:01:41Z"
     }
   ]
 }
