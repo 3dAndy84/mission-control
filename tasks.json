@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "independent-final-release-sign-off-for-review-gate",
+      "title": "Independent final release sign-off for review gate",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Codex",
+      "project": "independent-review",
+      "created": "2026-09-20T05:09:18Z",
+      "updated": "2026-09-20T05:09:18Z",
+      "started_at": "2026-09-20T05:09:18Z"
     }
   ]
 }
