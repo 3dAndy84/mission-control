@@ -140,13 +140,15 @@
       "id": "compare-jev-with-saba-relevance-filter",
       "title": "Compare Jev with Saba relevance filter",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Max",
       "project": "saba-awareness",
       "created": "2026-09-20T02:59:11Z",
-      "updated": "2026-09-20T02:59:11Z",
-      "started_at": "2026-09-20T02:59:11Z"
+      "updated": "2026-09-20T03:00:12Z",
+      "started_at": "2026-09-20T02:59:11Z",
+      "completed_at": "2026-09-20T03:00:12Z",
+      "proof": "Compared Jev's typed probabilistic classification/confidence model against saba-awareness/scripts/source_filter.py and its tests. Verified npm test: 108 passed, 0 failed. Conclusion: keep Python as authoritative hard gate; Jev may be useful only as review-only semantic second opinion for near misses. Official docs: https://docs.typesafe.ai/introduction, https://docs.typesafe.ai/primitives, https://docs.typesafe.ai/confidence"
     }
   ]
 }
