@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "independent-review-release12-participant-ledger",
+      "title": "Add authoritative participant ledger and same-repo branch controls",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "independent-review",
+      "created": "2026-09-20T07:05:58Z",
+      "updated": "2026-09-20T07:05:58Z",
+      "started_at": "2026-09-20T07:05:58Z"
     }
   ]
 }
