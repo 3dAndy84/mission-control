@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "independent-review-release9-hardening",
+      "title": "Add immutable review metadata and PR state hardening",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "patch",
+      "project": "independent-review",
+      "created": "2026-09-20T06:28:37Z",
+      "updated": "2026-09-20T06:28:37Z",
+      "started_at": "2026-09-20T06:28:37Z"
     }
   ]
 }
