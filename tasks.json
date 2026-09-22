@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "download-and-install-official-chatgpt-desktop-app-",
+      "title": "Download and install official ChatGPT desktop app with Codex",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Patch",
+      "project": "workspace",
+      "created": "2026-09-22T17:38:38Z",
+      "updated": "2026-09-22T17:38:38Z",
+      "started_at": "2026-09-22T17:38:38Z"
     }
   ]
 }
