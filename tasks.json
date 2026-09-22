@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "review-jev-shadow-performance-for-saba-briefing",
-      "title": "Review Jev shadow performance for Saba briefing",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-22T20:21:55Z",
-      "updated": "2026-09-22T20:21:55Z",
-      "started_at": "2026-09-22T20:21:55Z"
     }
   ]
 }
