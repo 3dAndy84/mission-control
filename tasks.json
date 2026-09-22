@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "refresh-current-saba-briefing-and-verify-url",
+      "title": "Refresh current Saba briefing and verify URL",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "saba-awareness",
+      "created": "2026-09-22T20:04:56Z",
+      "updated": "2026-09-22T20:04:56Z",
+      "started_at": "2026-09-22T20:04:56Z"
     }
   ]
 }
