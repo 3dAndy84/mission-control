@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "add-saba-news-sources-and-jev-relevance-pilot",
-      "title": "Add Saba news sources and Jev relevance pilot",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-22T18:17:14Z",
-      "updated": "2026-09-22T18:17:14Z",
-      "started_at": "2026-09-22T18:17:14Z"
     }
   ]
 }
