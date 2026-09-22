@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "publish-saba-briefing-twice-daily",
-      "title": "Publish Saba briefing twice daily",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-22T20:25:15Z",
-      "updated": "2026-09-22T20:25:15Z",
-      "started_at": "2026-09-22T20:25:15Z"
     }
   ]
 }
