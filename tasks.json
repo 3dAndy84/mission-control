@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "saba-telegram-ai-summary",
+      "title": "Remove two limited Curacao sources and add source-grounded AI summary to Telegram briefings",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "saba-awareness",
+      "created": "2026-09-23T15:16:55Z",
+      "updated": "2026-09-23T15:16:55Z",
+      "started_at": "2026-09-23T15:16:55Z"
     }
   ]
 }
