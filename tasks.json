@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "remove-two-limited-cura-ao-sources-from-saba-colle",
-      "title": "Remove two limited Curaçao sources from Saba collection",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "remove_curacao_sources",
-      "project": "saba-awareness",
-      "created": "2026-09-23T15:18:32Z",
-      "updated": "2026-09-23T15:18:32Z",
-      "started_at": "2026-09-23T15:18:32Z"
     }
   ]
 }
