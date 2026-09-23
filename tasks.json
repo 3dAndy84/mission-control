@@ -140,13 +140,15 @@
       "id": "saba-telegram-summary-recovery",
       "title": "Record observed token usage on every Telegram summary retry failure",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "Codex",
       "project": "saba-awareness",
       "created": "2026-09-23T17:34:44Z",
-      "updated": "2026-09-23T17:34:44Z",
-      "started_at": "2026-09-23T17:34:44Z"
+      "updated": "2026-09-23T17:35:41Z",
+      "started_at": "2026-09-23T17:34:44Z",
+      "completed_at": "2026-09-23T17:35:41Z",
+      "proof": "All Telegram summary retry failures retain observed token usage and attempts; focused offline suite 65/65 passed"
     }
   ]
 }
