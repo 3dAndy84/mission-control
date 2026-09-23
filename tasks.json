@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "update-saba-dashboard-logo-colors",
-      "title": "Update Saba dashboard logo colors",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-23T00:47:29Z",
-      "updated": "2026-09-23T00:47:29Z",
-      "started_at": "2026-09-23T00:47:29Z"
     }
   ]
 }
