@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "diagnose-telegram-briefing-coverage-and-ai-setup",
-      "title": "Diagnose Telegram briefing coverage and AI setup",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "saba-awareness",
-      "created": "2026-09-23T01:23:22Z",
-      "updated": "2026-09-23T01:23:22Z",
-      "started_at": "2026-09-23T01:23:22Z"
     }
   ]
 }
