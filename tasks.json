@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "saba-telegram-briefing-weather-schedule",
+      "title": "Improve Saba Telegram briefing summaries, restore KNMI/NHC weather, and verify scheduled delivery",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "saba-awareness",
+      "created": "2026-09-24T16:47:59Z",
+      "updated": "2026-09-24T16:47:59Z",
+      "started_at": "2026-09-24T16:47:59Z"
     }
   ]
 }
