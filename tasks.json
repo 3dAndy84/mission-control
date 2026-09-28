@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "cron-41d76877-20260928",
-      "title": "Daily Trading Bot status audit 2026-09-28 08:00 AST",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "codex",
-      "project": "trading-bot",
-      "created": "2026-09-28T12:00:22Z",
-      "updated": "2026-09-28T12:00:22Z",
-      "started_at": "2026-09-28T12:00:22Z"
     }
   ]
 }
