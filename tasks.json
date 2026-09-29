@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "build-weapon-permit-request-app",
-      "title": "Build weapon permit request app",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "Patch",
-      "project": "weapon-permit-requests",
-      "created": "2026-09-29T16:47:46Z",
-      "updated": "2026-09-29T16:47:46Z",
-      "started_at": "2026-09-29T16:47:46Z"
     }
   ]
 }
