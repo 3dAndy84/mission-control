@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "build-weapon-permit-request-app",
+      "title": "Finalize weapon permit app local port setting",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "Patch",
+      "project": "weapon-permit-requests",
+      "created": "2026-09-29T17:46:32Z",
+      "updated": "2026-09-29T17:46:32Z",
+      "started_at": "2026-09-29T17:46:32Z"
     }
   ]
 }
