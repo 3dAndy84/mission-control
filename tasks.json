@@ -140,13 +140,15 @@
       "id": "build-weapon-permit-request-app",
       "title": "Finalize weapon permit app local port setting",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "Patch",
       "project": "weapon-permit-requests",
       "created": "2026-09-29T17:46:32Z",
-      "updated": "2026-09-29T17:46:32Z",
-      "started_at": "2026-09-29T17:46:32Z"
+      "updated": "2026-09-29T17:47:20Z",
+      "started_at": "2026-09-29T17:46:32Z",
+      "completed_at": "2026-09-29T17:47:20Z",
+      "proof": "weapon-permit-app: PostgreSQL acceptance suite passes after authorization/file validation changes; final default localhost port 3217 smoke returned HTTP 200 for / and healthz; app and test DB containers stopped with volumes intact."
     }
   ]
 }
