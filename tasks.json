@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "weapon-permit-vps-start",
-      "title": "Start weapon permit app on VPS and provide reachable login URL",
+      "id": "daily-trading-bot-status-update-2026-09-30",
+      "title": "Daily Trading Bot status update 2026-09-30",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
+      "priority": "high",
       "agent": "codex",
-      "project": "weapon-permit-app",
-      "created": "2026-09-29T17:58:10Z",
-      "updated": "2026-09-29T17:58:10Z",
-      "started_at": "2026-09-29T17:58:10Z"
+      "project": "trading-bot",
+      "created": "2026-09-30T12:00:40Z",
+      "updated": "2026-09-30T12:00:40Z",
+      "started_at": "2026-09-30T12:00:40Z"
     }
   ]
 }
