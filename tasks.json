@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "update-openclaw-latest-20260930",
+      "title": "Update OpenClaw to latest stable version and verify gateway, Telegram, and OpenAI model execution",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "codex",
+      "project": "infrastructure",
+      "created": "2026-09-30T18:10:40Z",
+      "updated": "2026-09-30T18:10:40Z",
+      "started_at": "2026-09-30T18:10:40Z"
     }
   ]
 }
