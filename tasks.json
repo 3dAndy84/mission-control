@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "daily-trading-bot-status-update-inspect-live-runti",
+      "title": "Daily Trading Bot status update — inspect live runtime, telemetry, demo account, audit gates",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "Max",
+      "project": "trading-bot",
+      "created": "2026-10-02T12:00:29Z",
+      "updated": "2026-10-02T12:00:29Z",
+      "started_at": "2026-10-02T12:00:29Z"
     }
   ]
 }
