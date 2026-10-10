@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "update-openclaw-telegram-20261010",
+      "title": "Update OpenClaw to latest stable and repair Telegram connectivity",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "infrastructure",
+      "created": "2026-10-10T17:32:52Z",
+      "updated": "2026-10-10T17:32:52Z",
+      "started_at": "2026-10-10T17:32:52Z"
     }
   ]
 }
