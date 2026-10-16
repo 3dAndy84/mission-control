@@ -140,12 +140,12 @@
       "id": "update-openclaw-telegram-20261010",
       "title": "Update OpenClaw to latest stable and repair Telegram connectivity",
       "description": "",
-      "status": "blocked",
+      "status": "in-progress",
       "priority": "high",
       "agent": "max",
       "project": "infrastructure",
       "created": "2026-10-10T17:32:52Z",
-      "updated": "2026-10-10T19:05:50Z",
+      "updated": "2026-10-16T13:05:02Z",
       "started_at": "2026-10-10T17:32:52Z"
     }
   ]
