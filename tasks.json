@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "set-simpler-j-sambre-range-booking-password",
+      "title": "Set simpler J.sambre Range Booking password",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "max",
+      "project": "general",
+      "created": "2026-10-16T16:25:49Z",
+      "updated": "2026-10-16T16:25:49Z",
+      "started_at": "2026-10-16T16:25:49Z"
     }
   ]
 }
