@@ -140,13 +140,15 @@
       "id": "update-openclaw-telegram-20261010",
       "title": "Update OpenClaw to latest stable and repair Telegram connectivity",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "max",
       "project": "infrastructure",
       "created": "2026-10-16T14:23:27Z",
-      "updated": "2026-10-16T14:23:27Z",
-      "started_at": "2026-10-16T14:23:27Z"
+      "updated": "2026-10-16T14:23:46Z",
+      "started_at": "2026-10-16T14:23:27Z",
+      "completed_at": "2026-10-16T14:23:46Z",
+      "proof": "OpenClaw 2026.10.4 running; Telegram live probe OK; strict readiness and model health OK; ops returned TELEGRAM_RUNTIME_OK on openai/gpt-5.6-sol without fallback. Evidence memory/task-evidence/update-openclaw-telegram-20261010.md SHA256 0359b62a65b02961269be96ae67e26b7d2f9893b1b2949119919d1ac05d27e67. Limits: fresh Telegram DM confirmation pending, Lossless Claw disabled with data preserved, full Doctor audit timed out."
     }
   ]
 }
