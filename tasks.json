@@ -140,13 +140,15 @@
       "id": "reset-kpsm-range-booking-levenstone-admin-password",
       "title": "Reset KPSM Range Booking Levenstone admin password",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "general",
       "created": "2026-10-16T15:51:10Z",
-      "updated": "2026-10-16T15:51:10Z",
-      "started_at": "2026-10-16T15:51:10Z"
+      "updated": "2026-10-16T15:52:18Z",
+      "started_at": "2026-10-16T15:51:10Z",
+      "completed_at": "2026-10-16T15:52:18Z",
+      "proof": "Reset E.levenstone password in range-postgres; verified live login endpoint returned success; delivered new credential privately to Andy."
     }
   ]
 }
