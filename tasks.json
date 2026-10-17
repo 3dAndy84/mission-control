@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "update-openclaw-telegram-20261010",
-      "title": "Restore Telegram replies after OpenClaw regression",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "infrastructure",
-      "created": "2026-10-17T02:54:31Z",
-      "updated": "2026-10-17T02:54:31Z",
-      "started_at": "2026-10-17T02:54:31Z"
     }
   ]
 }
