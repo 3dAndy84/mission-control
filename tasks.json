@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "set-simpler-j-sambre-range-booking-password",
-      "title": "Set simpler J.sambre Range Booking password",
+      "id": "update-openclaw-telegram-20261010",
+      "title": "Restore Telegram replies after OpenClaw regression",
       "description": "",
-      "status": "done",
-      "priority": "medium",
+      "status": "in-progress",
+      "priority": "high",
       "agent": "max",
-      "project": "general",
-      "created": "2026-10-16T16:25:49Z",
-      "updated": "2026-10-16T16:26:37Z",
-      "started_at": "2026-10-16T16:25:49Z",
-      "completed_at": "2026-10-16T16:26:37Z",
-      "proof": "Set simpler bcrypt password for J.sambre; verified live login endpoint returned success; delivered credential privately."
+      "project": "infrastructure",
+      "created": "2026-10-17T02:54:31Z",
+      "updated": "2026-10-17T02:54:31Z",
+      "started_at": "2026-10-17T02:54:31Z"
     }
   ]
 }
