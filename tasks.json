@@ -135,6 +135,18 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "update-openclaw-telegram-20261010",
+      "title": "Update OpenClaw and verify Telegram path",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "infrastructure",
+      "created": "2026-10-20T00:46:47Z",
+      "updated": "2026-10-20T00:46:47Z",
+      "started_at": "2026-10-20T00:46:47Z"
     }
   ]
 }
