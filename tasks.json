@@ -135,18 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "stack-selection-skills-20261022",
-      "title": "Update stack selection skills for project-specific languages",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "max",
-      "project": "workspace",
-      "created": "2026-10-22T18:28:51Z",
-      "updated": "2026-10-22T18:28:51Z",
-      "started_at": "2026-10-22T18:28:51Z"
     }
   ]
 }
