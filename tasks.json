@@ -140,13 +140,15 @@
       "id": "stack-language-choice-20261022",
       "title": "Record project language selection principle",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
       "created": "2026-10-22T18:18:59Z",
-      "updated": "2026-10-22T18:18:59Z",
-      "started_at": "2026-10-22T18:18:59Z"
+      "updated": "2026-10-22T18:19:07Z",
+      "started_at": "2026-10-22T18:18:59Z",
+      "completed_at": "2026-10-22T18:19:07Z",
+      "proof": "AGENTS.md sha256 8bc03a07411a571ae19a4937e11778fb7270c6c38629b28d81bc0d6314a1b2ed; memory/preferences/project-stack-recommendations-2026-04-05.md sha256 f39804aa1821afdc2aace720e34bbd64068dd30f0c0a0c0e8a03439e808ccb1b; scoped diff reviewed; git diff --check passed; ClawVault retrieval not verified because qmd native module Node version mismatch"
     }
   ]
 }
