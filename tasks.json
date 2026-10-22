@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "update-openclaw-telegram-20261010",
-      "title": "Update OpenClaw and verify Telegram path",
+      "id": "stack-language-choice-20261022",
+      "title": "Record project language selection principle",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
+      "priority": "medium",
       "agent": "max",
-      "project": "infrastructure",
-      "created": "2026-10-20T00:46:47Z",
-      "updated": "2026-10-20T00:46:47Z",
-      "started_at": "2026-10-20T00:46:47Z"
+      "project": "workspace",
+      "created": "2026-10-22T18:17:00Z",
+      "updated": "2026-10-22T18:17:00Z",
+      "started_at": "2026-10-22T18:17:00Z"
     }
   ]
 }
