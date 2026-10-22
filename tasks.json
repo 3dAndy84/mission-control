@@ -137,18 +137,28 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "commit-stack-choice-skills-20261022",
-      "title": "Commit focused stack selection skill changes",
+      "id": "cve-remediation-2026-10-22",
+      "title": "Remediate confirmed CVE findings across live stack",
       "description": "",
-      "status": "done",
-      "priority": "medium",
+      "status": "in-progress",
+      "priority": "high",
       "agent": "max",
-      "project": "workspace",
-      "created": "2026-10-22T18:45:20Z",
-      "updated": "2026-10-22T18:45:21Z",
-      "started_at": "2026-10-22T18:45:20Z",
-      "completed_at": "2026-10-22T18:45:21Z",
-      "proof": "Commit 1a07023b5a0faf668ca5c987fc9fbe267ed1576d tree 215f0d1efe2f580ce7593364c95e02d663075017 in /home/clawd/.agents; exact candidate review PASS by /root/commit_review_final2 run commit-stack-choice-20261022-3; three skill validators and git diff --check exit 0; five intended files only; unrelated worktree edits left unstaged"
+      "project": "security",
+      "created": "2026-10-22T23:50:10Z",
+      "updated": "2026-10-22T23:50:10Z",
+      "started_at": "2026-10-22T23:50:10Z"
+    },
+    {
+      "id": "keycloak-cve-remediation-20261022",
+      "title": "Prepare Keycloak CVE remediation with backup and rollback proof",
+      "description": "",
+      "status": "in-progress",
+      "priority": "critical",
+      "agent": "max",
+      "project": "hr-cyclus",
+      "created": "2026-10-22T23:50:51Z",
+      "updated": "2026-10-22T23:50:51Z",
+      "started_at": "2026-10-22T23:50:51Z"
     }
   ]
 }
