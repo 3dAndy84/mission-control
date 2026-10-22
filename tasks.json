@@ -140,13 +140,15 @@
       "id": "commit-stack-choice-skills-20261022",
       "title": "Commit focused stack selection skill changes",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
       "created": "2026-10-22T18:45:20Z",
-      "updated": "2026-10-22T18:45:20Z",
-      "started_at": "2026-10-22T18:45:20Z"
+      "updated": "2026-10-22T18:45:21Z",
+      "started_at": "2026-10-22T18:45:20Z",
+      "completed_at": "2026-10-22T18:45:21Z",
+      "proof": "Commit 1a07023b5a0faf668ca5c987fc9fbe267ed1576d tree 215f0d1efe2f580ce7593364c95e02d663075017 in /home/clawd/.agents; exact candidate review PASS by /root/commit_review_final2 run commit-stack-choice-20261022-3; three skill validators and git diff --check exit 0; five intended files only; unrelated worktree edits left unstaged"
     }
   ]
 }
