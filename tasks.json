@@ -135,30 +135,6 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
-    },
-    {
-      "id": "cve-remediation-2026-10-22",
-      "title": "Remediate confirmed CVE findings across live stack",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "security",
-      "created": "2026-10-22T23:50:10Z",
-      "updated": "2026-10-22T23:50:10Z",
-      "started_at": "2026-10-22T23:50:10Z"
-    },
-    {
-      "id": "keycloak-cve-remediation-20261022",
-      "title": "Prepare Keycloak CVE remediation with backup and rollback proof",
-      "description": "",
-      "status": "in-progress",
-      "priority": "critical",
-      "agent": "max",
-      "project": "hr-cyclus",
-      "created": "2026-10-22T23:50:51Z",
-      "updated": "2026-10-22T23:50:51Z",
-      "started_at": "2026-10-22T23:50:51Z"
     }
   ]
 }
