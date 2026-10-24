@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "review-cloudflare-security-skill-20261024",
-      "title": "Review Cloudflare security skill",
+      "id": "research-dessa-flutter-stack-20261024",
+      "title": "Research Dessa voice agent and Flutter stack fit",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
-      "created": "2026-10-24T15:07:50Z",
-      "updated": "2026-10-24T15:07:50Z",
-      "started_at": "2026-10-24T15:07:50Z",
-      "completed_at": "2026-10-24T15:07:50Z",
-      "proof": "Read-only review completed: public ChatGPT listing inspected; plugin search found no Cloudflare result and exact plugin ID is not_installed; local skill search found only cloudflare-crawl; official Cloudflare skills and MCP docs reviewed. No installation or Cloudflare account mutation."
+      "created": "2026-10-24T16:59:39Z",
+      "updated": "2026-10-24T16:59:39Z",
+      "started_at": "2026-10-24T16:59:39Z"
     }
   ]
 }
