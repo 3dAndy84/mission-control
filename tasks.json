@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "record-hr-minio-isolated-restore-proof-in-cve-evid",
-      "title": "Record HR MinIO isolated restore proof in CVE evidence",
+      "id": "review-cloudflare-security-skill-20261024",
+      "title": "Review Cloudflare security skill",
       "description": "",
       "status": "in-progress",
       "priority": "medium",
       "agent": "max",
-      "project": "security-remediation",
-      "created": "2026-10-23T19:10:17Z",
-      "updated": "2026-10-23T19:10:17Z",
-      "started_at": "2026-10-23T19:10:17Z"
+      "project": "workspace",
+      "created": "2026-10-24T15:04:35Z",
+      "updated": "2026-10-24T15:04:35Z",
+      "started_at": "2026-10-24T15:04:35Z"
     }
   ]
 }
