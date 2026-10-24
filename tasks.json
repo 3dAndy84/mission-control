@@ -137,18 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "research-dessa-flutter-stack-20261024",
-      "title": "Research Dessa voice agent and Flutter stack fit",
+      "id": "add-flutter-stack-option-20261024",
+      "title": "Add Flutter as stack option",
       "description": "",
-      "status": "done",
+      "status": "in-progress",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
-      "created": "2026-10-24T17:01:04Z",
-      "updated": "2026-10-24T17:01:05Z",
-      "started_at": "2026-10-24T17:01:04Z",
-      "completed_at": "2026-10-24T17:01:05Z",
-      "proof": "Read-only research: reviewed Block announcement and LinkedIn post, official Flutter architecture and web FAQ, local skill routing and manifests. Dessa is research preview with no verified public integration; Flutter fits project-specific app frontend. No product or stack changes made."
+      "created": "2026-10-24T17:03:25Z",
+      "updated": "2026-10-24T17:03:25Z",
+      "started_at": "2026-10-24T17:03:25Z"
     }
   ]
 }
