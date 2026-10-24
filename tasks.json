@@ -140,13 +140,15 @@
       "id": "add-flutter-stack-option-20261024",
       "title": "Add Flutter as stack option",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
       "created": "2026-10-24T17:05:30Z",
-      "updated": "2026-10-24T17:05:30Z",
-      "started_at": "2026-10-24T17:05:30Z"
+      "updated": "2026-10-24T17:05:31Z",
+      "started_at": "2026-10-24T17:05:30Z",
+      "completed_at": "2026-10-24T17:05:31Z",
+      "proof": "Flutter guidance added to AGENTS.md, stack preference memory, stack inventory, and canonical stack-selector skill. Coordinator reviewed focused diffs; git diff --check passed in both repositories. Existing unrelated changes preserved; no product code or deployment changed."
     }
   ]
 }
