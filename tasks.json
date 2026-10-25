@@ -140,13 +140,15 @@
       "id": "commit-flutter-stack-guidance-20261025",
       "title": "Commit Flutter stack guidance",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
       "created": "2026-10-25T15:35:59Z",
       "updated": "2026-10-25T15:35:59Z",
-      "started_at": "2026-10-25T15:35:59Z"
+      "started_at": "2026-10-25T15:35:59Z",
+      "completed_at": "2026-10-25T15:35:59Z",
+      "proof": "Committed reviewed Flutter-only changes: workspace 88a45780b164c79ba98f5653f625d7cf984a6d61 and skills f46fc91f0109a6201199d7134ef33efe4853a1d9. Verified git show contains only four intended files; unrelated staged token and other working-tree edits remain excluded."
     }
   ]
 }
