@@ -140,13 +140,15 @@
       "id": "add-k6-load-testing-standard-to-canonical-default-",
       "title": "Add k6 load-testing standard to canonical default stack documentation",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "medium",
       "agent": "max",
       "project": "workspace",
       "created": "2026-10-30T23:01:46Z",
-      "updated": "2026-10-30T23:01:46Z",
-      "started_at": "2026-10-30T23:01:46Z"
+      "updated": "2026-10-30T23:03:51Z",
+      "started_at": "2026-10-30T23:01:46Z",
+      "completed_at": "2026-10-30T23:03:51Z",
+      "proof": "AGENTS.md load-testing policy committed as eb69ae624eff5953e4bc1e5d51924e3e85178dd3; git show confirms only 11-line Load Testing Standard; git diff --check passed"
     }
   ]
 }
