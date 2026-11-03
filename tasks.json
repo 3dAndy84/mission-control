@@ -154,13 +154,15 @@
       "id": "add-explicit-owasp-asvs-gates-to-dev-workflow-and-",
       "title": "Add explicit OWASP/ASVS gates to dev-workflow and ship-check",
       "description": "",
-      "status": "in-progress",
+      "status": "done",
       "priority": "high",
       "agent": "max",
       "project": "agent-skills",
       "created": "2026-11-03T17:46:07Z",
-      "updated": "2026-11-03T17:46:07Z",
-      "started_at": "2026-11-03T17:46:07Z"
+      "updated": "2026-11-03T17:51:06Z",
+      "started_at": "2026-11-03T17:46:07Z",
+      "completed_at": "2026-11-03T17:51:06Z",
+      "proof": "Updated dev-workflow + ship-check with mandatory candidate-bound OWASP Top 10/ASVS evidence gate; added validator, intentionally-blocked template, and 4 regression tests. Proof: unittest 4/4 PASS; bash -n PASS; py_compile PASS; template rejected rc=1; full missing-evidence run rc=1; independent Codex re-review PASS; hashes captured in session."
     }
   ]
 }
