@@ -149,6 +149,18 @@
       "started_at": "2026-10-30T23:01:46Z",
       "completed_at": "2026-10-30T23:03:51Z",
       "proof": "AGENTS.md load-testing policy committed as eb69ae624eff5953e4bc1e5d51924e3e85178dd3; git show confirms only 11-line Load Testing Standard; git diff --check passed"
+    },
+    {
+      "id": "add-explicit-owasp-asvs-gates-to-dev-workflow-and-",
+      "title": "Add explicit OWASP/ASVS gates to dev-workflow and ship-check",
+      "description": "",
+      "status": "in-progress",
+      "priority": "high",
+      "agent": "max",
+      "project": "agent-skills",
+      "created": "2026-11-03T17:46:07Z",
+      "updated": "2026-11-03T17:46:07Z",
+      "started_at": "2026-11-03T17:46:07Z"
     }
   ]
 }
