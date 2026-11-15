@@ -40,7 +40,7 @@
     {
       "id": "clawvault-custom-observation-routes",
       "title": "ClawVault: custom observation routes",
-      "description": "Configure routing rules so topic patterns get categorized correctly (topic 197→dominica, 99→coastguard, etc.)",
+      "description": "Configure routing rules so topic patterns get categorized correctly (topic 197\u2192dominica, 99\u2192coastguard, etc.)",
       "status": "done",
       "priority": "low",
       "agent": "max",
@@ -161,18 +161,6 @@
       "created": "2026-11-15T10:21:39Z",
       "updated": "2026-11-15T10:21:39Z",
       "started_at": "2026-11-15T10:21:39Z"
-    },
-    {
-      "id": "princess-promenade-2026-11",
-      "title": "Fix Princess Promenade November invoice and send email",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "infra",
-      "project": "n8n",
-      "created": "2026-11-15T14:17:59Z",
-      "updated": "2026-11-15T14:17:59Z",
-      "started_at": "2026-11-15T14:17:59Z"
     }
   ]
 }
