@@ -137,16 +137,16 @@
       "updated": "2026-03-07"
     },
     {
-      "id": "visitor-desk-kpsm-live-refresh",
-      "title": "Visitor Desk KPSM branding and live reception refresh",
+      "id": "native-child-delivery-repair",
+      "title": "Repair native child completion delivery and recovery",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
-      "agent": "patch",
-      "project": "visitor-desk",
-      "created": "2026-11-06T14:49:30Z",
-      "updated": "2026-11-06T14:49:30Z",
-      "started_at": "2026-11-06T14:49:30Z"
+      "priority": "high",
+      "agent": "infra",
+      "project": "openclaw",
+      "created": "2026-11-15T05:24:58Z",
+      "updated": "2026-11-15T05:24:58Z",
+      "started_at": "2026-11-15T05:24:58Z"
     }
   ]
 }
