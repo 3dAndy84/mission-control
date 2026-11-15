@@ -135,6 +135,44 @@
       "project": "n8n",
       "created": "2026-03-05",
       "updated": "2026-03-07"
+    },
+    {
+      "id": "skill-upstream-improvements-20261115",
+      "title": "Reconcile completed upstream skill improvements",
+      "description": "",
+      "status": "done",
+      "priority": "medium",
+      "agent": "patch",
+      "project": "skills",
+      "created": "2026-11-15T10:21:39Z",
+      "updated": "2026-11-15T10:21:39Z",
+      "started_at": "2026-11-15T10:21:39Z",
+      "completed_at": "2026-11-15T10:21:39Z",
+      "proof": "ops/inbox/skill-improvements-report.md; snapshot 4b7fadfbe02cf03fde94c573cf94915f4ec492a23b4d770dd2caeb92050e3bd2; 16 live files rehashed unchanged; four validators PASS and independent review PASS"
+    },
+    {
+      "id": "native-child-delivery-repair",
+      "title": "Activate and verify native child completion repair",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "infra",
+      "project": "infrastructure",
+      "created": "2026-11-15T10:21:39Z",
+      "updated": "2026-11-15T10:21:39Z",
+      "started_at": "2026-11-15T10:21:39Z"
+    },
+    {
+      "id": "princess-promenade-2026-11",
+      "title": "Fix Princess Promenade November invoice and send email",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "infra",
+      "project": "n8n",
+      "created": "2026-11-15T14:17:59Z",
+      "updated": "2026-11-15T14:17:59Z",
+      "started_at": "2026-11-15T14:17:59Z"
     }
   ]
 }
