@@ -164,15 +164,15 @@
     },
     {
       "id": "openclaw-update-2026-11-21",
-      "title": "Fix SQLite backup timeout and complete OpenClaw update",
+      "title": "Complete OpenClaw update using durable privileged maintenance",
       "description": "",
       "status": "in-progress",
-      "priority": "medium",
+      "priority": "high",
       "agent": "infra",
       "project": "infrastructure",
-      "created": "2026-11-21T12:21:36Z",
-      "updated": "2026-11-21T12:21:36Z",
-      "started_at": "2026-11-21T12:21:36Z"
+      "created": "2026-11-21T13:40:59Z",
+      "updated": "2026-11-21T13:40:59Z",
+      "started_at": "2026-11-21T13:40:59Z"
     }
   ]
 }
