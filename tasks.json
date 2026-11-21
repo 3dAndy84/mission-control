@@ -40,7 +40,7 @@
     {
       "id": "clawvault-custom-observation-routes",
       "title": "ClawVault: custom observation routes",
-      "description": "Configure routing rules so topic patterns get categorized correctly (topic 197\u2192dominica, 99\u2192coastguard, etc.)",
+      "description": "Configure routing rules so topic patterns get categorized correctly (topic 197→dominica, 99→coastguard, etc.)",
       "status": "done",
       "priority": "low",
       "agent": "max",
@@ -161,6 +161,18 @@
       "created": "2026-11-15T10:21:39Z",
       "updated": "2026-11-15T10:21:39Z",
       "started_at": "2026-11-15T10:21:39Z"
+    },
+    {
+      "id": "openclaw-update-2026-11-21",
+      "title": "Update OpenClaw 2026-11-21",
+      "description": "",
+      "status": "in-progress",
+      "priority": "medium",
+      "agent": "infra",
+      "project": "infrastructure",
+      "created": "2026-11-21T12:12:00Z",
+      "updated": "2026-11-21T12:12:00Z",
+      "started_at": "2026-11-21T12:12:00Z"
     }
   ]
 }
