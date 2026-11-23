@@ -163,16 +163,16 @@
       "started_at": "2026-11-15T10:21:39Z"
     },
     {
-      "id": "openclaw-update-2026-11-21",
-      "title": "Complete OpenClaw update using durable privileged maintenance",
+      "id": "render-sxm-temporary-traffic-changes-video",
+      "title": "Render SXM temporary traffic changes video",
       "description": "",
       "status": "in-progress",
-      "priority": "high",
-      "agent": "infra",
-      "project": "infrastructure",
-      "created": "2026-11-21T13:40:59Z",
-      "updated": "2026-11-21T13:40:59Z",
-      "started_at": "2026-11-21T13:40:59Z"
+      "priority": "medium",
+      "agent": "max",
+      "project": "sxm-traffic",
+      "created": "2026-11-23T20:01:42Z",
+      "updated": "2026-11-23T20:01:42Z",
+      "started_at": "2026-11-23T20:01:42Z"
     }
   ]
 }
