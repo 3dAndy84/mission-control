@@ -163,16 +163,16 @@
       "started_at": "2026-11-15T10:21:39Z"
     },
     {
-      "id": "sxm-natural-voice",
-      "title": "Replace SXM traffic narration with premium natural American voice",
-      "description": "",
-      "status": "in-progress",
-      "priority": "high",
-      "agent": "max",
-      "project": "sxm-traffic",
-      "created": "2026-11-23T21:04:47Z",
-      "updated": "2026-11-23T21:04:47Z",
-      "started_at": "2026-11-23T21:04:47Z"
+      "id": "delete-sxm-cams-all-data",
+      "title": "Delete SXM Cams and all owned data; coordinator review pending",
+      "description": "Explicit project decommission. Evidence: ops/memory/task-evidence/delete-sxm-cams-all-data.md. Remote DNS/GitHub deletion blocked by authorization; do not mark done before coordinator review.",
+      "status": "blocked",
+      "priority": "medium",
+      "agent": "infra",
+      "project": "sxm-cams",
+      "created": "2026-11-29T15:37:56Z",
+      "updated": "2026-11-29T15:45:25Z",
+      "started_at": "2026-11-29T15:37:56Z"
     }
   ]
 }
