@@ -173,18 +173,6 @@
       "created": "2026-11-29T15:37:56Z",
       "updated": "2026-11-29T15:45:25Z",
       "started_at": "2026-11-29T15:37:56Z"
-    },
-    {
-      "id": "weekly-setup-memory-repair-20261206",
-      "title": "Repair weekly setup review and infra memory search",
-      "description": "",
-      "status": "in-progress",
-      "priority": "medium",
-      "agent": "infra",
-      "project": "infrastructure",
-      "created": "2026-12-06T12:53:10Z",
-      "updated": "2026-12-06T12:53:10Z",
-      "started_at": "2026-12-06T12:53:10Z"
     }
   ]
 }
